@@ -17,7 +17,7 @@ function display(item){
 }
 function filter(selected){
   const words=query.value.trim().split(/\s+/).map(norm);
-  hits=all.filter(x=>(mode===0||mode===1&&x.table||mode===2&&x.warn)&&words.every(w=>x.text.includes(w)));
+  hits=all.filter(x=>(mode===0||mode===1&&x.form||mode===2&&x.table||mode===3&&x.warn)&&words.every(w=>/^(sv|svc|svo|svoo|svoc)$/.test(w)&&x.form ? x.form.toLowerCase()===w : x.text.includes(w)));
   tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
   document.querySelector('#count').textContent=hits.length+' / '+all.length+' 項目';
   tree.replaceChildren();
@@ -32,7 +32,8 @@ function filter(selected){
   }
   display(selected||hits[0]);
 }
-function follow(){
+function follow(event){
+  if(event && event.newURL!==location.href)return;
   const item=all.find(x=>x.id===location.hash.slice(1));
   if(!item){query.value='';mode=0;filter();return}
   if(!hits.includes(item)){mode=0;query.value='';filter(item)}else display(item);
@@ -42,7 +43,7 @@ function reset(){history.replaceState(null,'',location.pathname+location.search)
 fetch('curriculum.json').then(r=>r.json()).then(data=>{
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
-    return {...x,text:norm([x.chapter,x.group,x.title,el.textContent,x.id].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
+    return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
   });
   query.oninput=reset;
   tabs.forEach((b,i)=>b.onclick=()=>{mode=i;reset()});

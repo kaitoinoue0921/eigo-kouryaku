@@ -1,5 +1,55 @@
 [
  {
+  "chapter": "基本5文型",
+  "group": "例文を文の要素に分ける",
+  "id": "pattern-1",
+  "title": "第1文型　SV",
+  "body": "<div class=\"focus\">主語と動詞だけで文が成立する。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>Birds</span><span><b>V 動詞</b>sing</span><span><b>M 修飾語</b>in the morning.</span></div><p>鳥は朝にさえずる。</p><p>in the morning は時を表す修飾語。文型を決めるときは外す。</p><p class=\"warn\"><b>見分け方</b>　sing a song のように目的語を取ると、同じ sing でも第3文型になる。</p><a href=\"#vs-vt-vi\">関連する解説を読む →</a>",
+  "source": "",
+  "form": "SV",
+  "alias": "第一文型 Birds sing in the morning."
+ },
+ {
+  "chapter": "基本5文型",
+  "group": "例文を文の要素に分ける",
+  "id": "pattern-2",
+  "title": "第2文型　SVC",
+  "body": "<div class=\"focus\">補語が主語の性質や状態を表す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>She</span><span><b>V 動詞</b>looks</span><span><b>C 補語</b>happy.</span></div><p>彼女は幸せそうだ。</p><p>happy は She の状態。She is happy. と言い換えて関係を確かめよう。</p><p class=\"warn\"><b>見分け方</b>　She looks at me. の at me は前置詞句。me が彼女の状態を表すわけではない。</p><a href=\"#ref-basics\">関連する解説を読む →</a>",
+  "source": "",
+  "form": "SVC",
+  "alias": "第二文型 She looks happy."
+ },
+ {
+  "chapter": "基本5文型",
+  "group": "例文を文の要素に分ける",
+  "id": "pattern-3",
+  "title": "第3文型　SVO",
+  "body": "<div class=\"focus\">動作の対象を目的語で示す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>She</span><span><b>V 動詞</b>reads</span><span><b>O 目的語</b>a book.</span></div><p>彼女は本を読む。</p><p>何を読むかの答えが a book。主語 She と a book は別のもの。</p><p class=\"warn\"><b>見分け方</b>　She listens to music. の music は前置詞 to の目的語。動詞の直後に目的語がある場合と区別する。</p><a href=\"#vs-vt-vi\">関連する解説を読む →</a>",
+  "source": "",
+  "form": "SVO",
+  "alias": "第三文型 She reads a book."
+ },
+ {
+  "chapter": "基本5文型",
+  "group": "例文を文の要素に分ける",
+  "id": "pattern-4",
+  "title": "第4文型　SVOO",
+  "body": "<div class=\"focus\">人と物など、目的語が2つある。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>I</span><span><b>V 動詞</b>made</span><span><b>O 目的語</b>her</span><span><b>O 目的語</b>a cake.</span></div><p>私は彼女にケーキを作った。</p><p>her は受け手、a cake は作った物。I made a cake for her. とも言える。</p><p class=\"warn\"><b>見分け方</b>　I made her happy. の happy は彼女の状態を表す補語なので第5文型。</p><a href=\"#ref-objects\">関連する解説を読む →</a>",
+  "source": "",
+  "form": "SVOO",
+  "alias": "第四文型 I made her a cake."
+ },
+ {
+  "chapter": "基本5文型",
+  "group": "例文を文の要素に分ける",
+  "id": "pattern-5",
+  "title": "第5文型　SVOC",
+  "body": "<div class=\"focus\">補語が目的語の状態・身分・動作を表す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>I</span><span><b>V 動詞</b>made</span><span><b>O 目的語</b>her</span><span><b>C 補語</b>happy.</span></div><p>私は彼女を喜ばせた。</p><p>her と happy の間に She became happy. という関係がある。</p><p class=\"warn\"><b>見分け方</b>　We call him Ken. の Ken も補語。名詞が2つ並んでも、同じ人を指す場合は第4文型と区別する。</p><a href=\"#vs-svoc\">関連する解説を読む →</a>",
+  "source": "",
+  "form": "SVOC",
+  "alias": "第五文型 I made her happy."
+ },
+ {
   "chapter": "文の基本",
   "group": "文型・品詞・時制",
   "id": "ref-basics",

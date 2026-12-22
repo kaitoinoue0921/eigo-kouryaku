@@ -28,3 +28,10 @@ mark{background:#ffe6a6;color:inherit}
 .tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;text-align:left;border:1px solid #dce4df;min-width:6em}th{background:#edf5f1}
 footer{border-top:1px solid #ddd;margin-top:24px;padding-top:16px;font-size:14px}
 @media(max-width:720px){.grid{display:block}nav{position:static;max-height:40vh;margin-bottom:16px}main{padding-top:16px}button{padding:8px 10px}header a{font-size:12px}.bar{margin-bottom:10px}}
+.parts{display:flex;flex-wrap:wrap;gap:6px}
+.parts span{background:#edf2f7;border-radius:8px;padding:8px 12px;font:22px Georgia,serif}
+.parts b{display:block;font:600 13px/2 system-ui;color:#275474}
+.parts span:nth-child(2){background:#ffefca}
+.parts span:nth-child(2) b{color:#805200}
+#tabs{display:flex;flex-wrap:wrap}
+@media(max-width:390px){button{padding:10px 7px;font-size:13px}}
