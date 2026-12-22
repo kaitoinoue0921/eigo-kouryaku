@@ -30,7 +30,13 @@ for n, key in enumerate(chapters):
             body=body.split('</header>')[1].split('<label')[0].strip()
             body=re.sub(r'href="(?:[\w-]+.html)?#','href="#',body)
             items.append(dict(chapter=name,group=group,id=id_,title=title,body=body,source=file+'#'+id_))
-assert len({i['id'] for i in items})==len(items)>=155
+# 記号ページからは、使い分けの項目だけを載せる。
+s=Path('symbols.html').read_text()
+body=re.search(r'<article class="item" [^>]*id="symbol-choice">(.*?)</article>',s,re.S)[1]
+title=re.search('<h3>(.*?)</h3>',body)[1]
+body=body.split('</header>')[1].split('<label')[0].strip().replace('href="symbols.html#','href="../symbols.html#')
+items.append(dict(chapter='記号',group='文をつなぐ記号・注の印',id='symbol-choice',title=title,body=body,source='symbols.html#symbol-choice',alias='コロン セミコロン アスタリスク 米印 句読点'))
+assert len({i['id'] for i in items})==len(items)>=156
 # Keep annotations tied to the legacy article ID and verify against source examples.
 import html
 by_id={x['id']:x for x in items}

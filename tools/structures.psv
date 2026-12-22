@@ -370,3 +370,6 @@ md-quasi-rel|t|use|SVO|S:We|V:use|O:the same textbook as they do.
 cl-correlative|t|swim|SV|S:Both Tom and Jane|V:can swim.
 ng-question|t|like|SVO|V:Don't|S:you|V:like|O:tea?
 ng-question|t|like|SVO|S:You|V:like|O:tea,|X:don't you?
+symbol-choice|0|buy|SVO|S:She|V:bought|O:three things: milk, eggs, and bread.
+symbol-choice|1|like|SVO|S:Some people|V:like|O:coffee;|S:others|V:prefer|O:tea.
+symbol-choice|2|suffer|SV|S:He|V:suffers|M:from insomnia*.
