@@ -5,6 +5,7 @@
 
 ## 構成（公開物はHTML/CSS/JSのみ。ビルドは手元でPython）
 - `index.html` トップ（3段階の線引き・学ぶ順・使い方）
+- `guide.html` 使い方（手書きHTML。ボタン名や機能を変えたら、ここも直す）
 - `symbols.html` 記号の役割（手書きHTML）
 - `grammar.html` 文法リファレンス（手書きHTML）
 - `patterns.html` 構文ライブラリの入口（**自動生成**）
