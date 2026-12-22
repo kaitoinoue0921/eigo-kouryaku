@@ -5,6 +5,7 @@ p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(12000);
 await p.goto(process.argv[2] || "http://localhost:8000/reference/",{timeout:35000});await p.waitForSelector('h2');
 let q=p.locator('input'),nav=p.locator('nav a');
 assert.equal(await nav.count(),156);
+assert(await p.evaluate(()=>all.every(x=>x.source)));
 const check=await p.evaluate(()=>{
 let overflow=[],missing=[];
 for(const x of all){display(x);if(document.documentElement.scrollWidth>innerWidth)overflow.push(x.id);

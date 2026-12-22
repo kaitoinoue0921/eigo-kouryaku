@@ -10,7 +10,7 @@ const go=u=>p.goto(B+u,{waitUntil:'load'}),ls=k=>p.evaluate(k=>JSON.parse(localS
 await go('index.html');await p.evaluate(()=>{localStorage.setItem('eiko:quiz','{"symbols.html:0":1}');localStorage.setItem('eiko:done:sym-comma-list','1')});
 await go('index.html');A((await p.textContent('.home-go')).includes('ここから始める'));
 A.match(await p.textContent('.lv-badge'),/15 XP/);
-A.match(await p.getAttribute('.home-go','href'),/symbols\.html#comma-end/);
+A.match(await p.getAttribute('.home-go','href'),/basics\.html#pattern-1/);
 await go('toc.html');A(await p.$eval('li[data-id="comma-list"]',x=>x.classList.contains('done')));
 // 問題の採点
 await go('symbols.html');A.equal(await p.locator('.item .iq').count(),11);
