@@ -15,7 +15,7 @@ from content import order, modifier, clause, verbal, compare, negation, subj, ve
 PATTERN_PAGES = [order, modifier, clause, verbal, compare, negation, subj, verbs]
 TIER_LABEL = {"must": "必須", "core": "差がつく", "skip": "ここまで不要"}
 
-NAV = [("index.html", "トップ"), ("toc.html", "目次"), ("symbols.html", "記号"), ("grammar.html", "文法"),
+NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("symbols.html", "記号"), ("grammar.html", "文法"),
        ("patterns.html", "構文"), ("before-reading.html", "長文の前に"),
        ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("progress.html", "記録")]
 
@@ -54,6 +54,16 @@ TOOLBAR = """  <div class="toolbar"><div class="wrap"><div class="filter" role="
     <span class="prog" id="prog"></span>
   </div></div></div>
 """
+
+
+def write_generated(fname, text):
+    """生成ページを書き出す。既存ページの <!-- seo-boost --> 〜 </head>（検索・共有用の設定）は引き継ぐ。"""
+    p = ROOT / fname
+    if p.exists() and "<!-- seo-boost -->" not in text:
+        m = re.search(r"<!-- seo-boost -->.*?(?=</head>)", p.read_text(encoding="utf-8"), re.S)
+        if m:
+            text = text.replace("</head>", m.group(0) + "</head>", 1)
+    p.write_text(text, encoding="utf-8")
 
 
 def esc_attr(s):
@@ -123,7 +133,7 @@ def build_category(idx):
         links.append('<a href="before-reading.html">次は「長文の前に」へ →</a>')
     parts.append("  <footer>\n    <p>%s</p>\n  </footer>\n" % "　／　".join(links))
     parts.append(FOOT)
-    (ROOT / P["file"]).write_text("\n".join(parts), encoding="utf-8")
+    write_generated(P["file"], "\n".join(parts))
     return n
 
 
@@ -160,7 +170,7 @@ def build_hub():
              '  <p class="note">本文では、下線で構造を示す。ノートに書くときも、同じ記法で統一すると、あとで見直しやすい。</p>',
              "  <footer>\n    <p>まず「必須」だけを表示して、各分野を一通り読み、そのあと「差がつく」に進むのがおすすめ。</p>\n  </footer>",
              FOOT]
-    (ROOT / "patterns.html").write_text("\n".join(parts), encoding="utf-8")
+    write_generated("patterns.html", "\n".join(parts))
     return total, tiers
 
 
@@ -281,6 +291,8 @@ def build_search():
     for m in PATTERN_PAGES:
         P = m.PAGE
         docs.append({"id": "", "p": P["file"], "pn": "構文ライブラリ", "t": "", "ti": P["name"] + "（分野）", "x": P["summary"] + " " + P["lead"]})
+    guide = (ROOT / "guide.html").read_text(encoding="utf-8")
+    docs.append({"id": "", "p": "guide.html", "pn": "使い方", "t": "", "ti": "このサイトの使い方", "x": _plain(re.search(r"<main.*?</main>", guide, re.S).group(0))})
     skip = (ROOT / "skip-list.html").read_text(encoding="utf-8")
     main = re.search(r"<main.*?</main>", skip, re.S)
     docs.append({"id": "", "p": "skip-list.html", "pn": "不要リスト", "t": "", "ti": "ここまでは不要（一覧）", "x": _plain(main.group(0))[:6000] if main else ""})
@@ -521,19 +533,21 @@ def build_toc_page():
         sec.append('    <details class="tocp" data-page="%s">\n      <summary><span class="tp-name">%s</span><span class="count"></span></summary>\n      <p class="note"><a href="%s">%sのページを開く →</a>%s</p>\n%s\n    </details>' % (
             fname, label, fname, label, ("　" + summ) if summ else "", "\n".join(parts)))
     others = ('    <section class="tocp-other">\n      <h2>そのほか</h2>\n      <ul>\n'
+              '        <li><a href="guide.html">このサイトの使い方</a></li>\n'
               '        <li><a href="patterns.html">構文ライブラリ（8分野の入口）</a></li>\n'
               '        <li><a href="skip-list.html">ここまでは不要（一覧）</a></li>\n'
               '        <li><a href="progress.html">記録（レベル・トロフィー）</a></li>\n'
               '        <li><a href="privacy.html">プライバシーポリシー</a></li>\n      </ul>\n    </section>')
     page = [HEAD.format(title="目次", desc="受験英語 完全攻略ノートの全項目の目次。ページごとの項目一覧から、読みたい項目にすぐ移動できる。"),
             "  <h1>目次</h1>",
+            '  <p><a href="reference/">総合文法書 → 単元目次・比較表・例外を検索</a></p>',
             '  <p class="lead">全ページの項目の一覧。読みたい項目をクリックすると、その項目に移動する。<b>キーワードで探すときは、右上の「検索」</b>（または <kbd>/</kbd> キー）を使う。</p>',
             '  <p class="note">↓ 目次の下に、<a href="#map">英語構文マップ</a>（文の設計図・分野別の全構文）があります。</p>',
             '  <p class="toc-ctl"><button type="button" id="toc-all" class="hd">すべて開く</button></p>',
             "  <div class=\"tocs\">", "\n".join(sec), others, "  </div>",
             build_map_html(),
             "  <footer>\n    <p><a href=\"index.html\">← トップへ戻る</a></p>\n  </footer>", FOOT]
-    (ROOT / "toc.html").write_text("\n".join(page), encoding="utf-8")
+    write_generated("toc.html", "\n".join(page))
 
 
 if __name__ == "__main__":
