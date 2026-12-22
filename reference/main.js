@@ -108,7 +108,8 @@ function setMode(n,value){
 function route(){
   let key;
   try{key=decodeURIComponent(location.hash.slice(1))}catch{key=''}
-  if(key==='guide'||key==='quiz'){
+  if(key==='howto'){setMode(0);howto()}
+  else if(key==='guide'||key==='quiz'){
     setMode(0);document.title=(key==='guide'?'文型判別':'判別演習')+'｜総合文法書';
     key==='guide'?guide():practice();
   }else if(key.startsWith('verb-')&&verbs.includes(key.slice(5)))setMode(2,key.slice(5));

@@ -23,5 +23,11 @@ await click('文型の見分け方');await p.waitForSelector('#step');for(const 
 await click('判別演習 10問');await p.waitForSelector('#answers');
 for(let n of [1,3,0,4,2,4,0,1,3,2]){await p.locator('#answers button').nth(n).click();await p.waitForSelector('section .parts');if((await p.locator('section button').textContent())==='次の問題')await click('次の問題')}
 assert((await p.locator('section').textContent()).includes('10 / 10'));await click('もう一度');assert.equal(await p.evaluate(()=>localStorage.length),0);
+await click('構成と使い方');await p.waitForSelector('.howto .anatomy li');
+assert.equal(await p.locator('.paper .pin').count(),9);
+assert.equal(await p.evaluate(()=>howtoLayers.flatMap(l=>l[2]).sort().join()),await p.evaluate(()=>[...new Set(all.map(x=>x.chapter))].sort().join()));
+assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+assert.equal(await p.locator('.anatomy path').count(),width>=1000?9:0);
+await q.fill('make');assert.equal(await p.locator('.howto').count(),0);assert(await p.locator('nav').isVisible());
 assert.deepEqual(errors,[]);console.log('PASS',width);await p.close()
 }}finally{await b.close()}})()
