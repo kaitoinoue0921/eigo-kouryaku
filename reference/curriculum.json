@@ -7,7 +7,45 @@
   "body": "<div class=\"focus\">主語と動詞だけで文が成立する。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>Birds</span><span><b>V 動詞</b>sing</span><span><b>M 修飾語</b>in the morning.</span></div><p>鳥は朝にさえずる。</p><p>in the morning は時を表す修飾語。文型を決めるときは外す。</p><p class=\"warn\"><b>見分け方</b>　sing a song のように目的語を取ると、同じ sing でも第3文型になる。</p><a href=\"#vs-vt-vi\">関連する解説を読む →</a>",
   "source": "",
   "form": "SV",
-  "alias": "第一文型 Birds sing in the morning."
+  "alias": "第一文型 Birds sing in the morning.",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "sing"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:Birds",
+     "V:sing",
+     "M:in the morning."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "sleep"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The baby",
+     "V:slept",
+     "M:quietly."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "sing"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:Birds",
+     "V:sing",
+     "M:in spring."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本5文型",
@@ -17,7 +55,57 @@
   "body": "<div class=\"focus\">補語が主語の性質や状態を表す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>She</span><span><b>V 動詞</b>looks</span><span><b>C 補語</b>happy.</span></div><p>彼女は幸せそうだ。</p><p>happy は She の状態。She is happy. と言い換えて関係を確かめよう。</p><p class=\"warn\"><b>見分け方</b>　She looks at me. の at me は前置詞句。me が彼女の状態を表すわけではない。</p><a href=\"#ref-basics\">関連する解説を読む →</a>",
   "source": "",
   "form": "SVC",
-  "alias": "第二文型 She looks happy."
+  "alias": "第二文型 She looks happy.",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:looks",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "look"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:looks",
+     "M:at me."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "taste"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The soup",
+     "V:tastes",
+     "C:good."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本5文型",
@@ -27,7 +115,120 @@
   "body": "<div class=\"focus\">動作の対象を目的語で示す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>She</span><span><b>V 動詞</b>reads</span><span><b>O 目的語</b>a book.</span></div><p>彼女は本を読む。</p><p>何を読むかの答えが a book。主語 She と a book は別のもの。</p><p class=\"warn\"><b>見分け方</b>　She listens to music. の music は前置詞 to の目的語。動詞の直後に目的語がある場合と区別する。</p><a href=\"#vs-vt-vi\">関連する解説を読む →</a>",
   "source": "",
   "form": "SVO",
-  "alias": "第三文型 She reads a book."
+  "alias": "第三文型 She reads a book.",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "read"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:reads",
+     "O:a book."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "listen"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:listens",
+     "M:to music."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:a cake."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "give"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:gave",
+     "O:a book",
+     "M:to her."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "send"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:sent",
+     "O:a photo",
+     "M:to me."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "buy"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:bought",
+     "O:a notebook",
+     "M:for her."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "keep"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:We",
+     "V:kept",
+     "O:the letter."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "taste"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:tasted",
+     "O:the soup."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "sing"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:sang",
+     "O:a song."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本5文型",
@@ -37,7 +238,61 @@
   "body": "<div class=\"focus\">人と物など、目的語が2つある。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>I</span><span><b>V 動詞</b>made</span><span><b>O 目的語</b>her</span><span><b>O 目的語</b>a cake.</span></div><p>私は彼女にケーキを作った。</p><p>her は受け手、a cake は作った物。I made a cake for her. とも言える。</p><p class=\"warn\"><b>見分け方</b>　I made her happy. の happy は彼女の状態を表す補語なので第5文型。</p><a href=\"#ref-objects\">関連する解説を読む →</a>",
   "source": "",
   "form": "SVOO",
-  "alias": "第四文型 I made her a cake."
+  "alias": "第四文型 I made her a cake.",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:her",
+     "O:a cake."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "give"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:I",
+     "V:gave",
+     "O:her",
+     "O:a book."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "send"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:She",
+     "V:sent",
+     "O:me",
+     "O:a photo."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "buy"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:I",
+     "V:bought",
+     "O:her",
+     "O:a notebook."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本5文型",
@@ -47,7 +302,47 @@
   "body": "<div class=\"focus\">補語が目的語の状態・身分・動作を表す。</div><div class=\"parts\" lang=\"en\"><span><b>S 主語</b>I</span><span><b>V 動詞</b>made</span><span><b>O 目的語</b>her</span><span><b>C 補語</b>happy.</span></div><p>私は彼女を喜ばせた。</p><p>her と happy の間に She became happy. という関係がある。</p><p class=\"warn\"><b>見分け方</b>　We call him Ken. の Ken も補語。名詞が2つ並んでも、同じ人を指す場合は第4文型と区別する。</p><a href=\"#vs-svoc\">関連する解説を読む →</a>",
   "source": "",
   "form": "SVOC",
-  "alias": "第五文型 I made her happy."
+  "alias": "第五文型 I made her happy.",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:her",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "become"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:became",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "call"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:We",
+     "V:call",
+     "O:him",
+     "C:Ken."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -55,7 +350,33 @@
   "id": "ref-basics",
   "title": "品詞と文型",
   "body": "<div class=\"focus\">主語の性質を表す補語と、動作の対象になる目的語を区別する。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>SVC</td><td>She looks happy.</td><td>彼女は幸せそうだ。</td></tr><tr><td>SVO</td><td>She likes music.</td><td>彼女は音楽が好きだ。</td></tr></table></div><p class=\"warn\"><b>注意</b>：look at the map の at the map は前置詞句。look happy の happy と役割が違う。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:looks",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:likes",
+     "O:music."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -63,7 +384,48 @@
   "id": "ref-objects",
   "title": "第4文型と第5文型",
   "body": "<div class=\"focus\">動詞の後の2要素が「人に物を」か「人がある状態に」かを考える。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>SVOO</td><td>I made her tea.</td><td>彼女にお茶を入れた。</td></tr><tr><td>SVOC</td><td>I made her happy.</td><td>彼女を喜ばせた。</td></tr></table></div><p class=\"warn\"><b>注意</b>：名詞が2つでも We elected him captain. は「彼が主将」という関係なので第5文型。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:her",
+     "O:tea."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:her",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "elect"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:We",
+     "V:elected",
+     "O:him",
+     "C:captain."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -71,7 +433,33 @@
   "id": "ref-articles",
   "title": "冠詞 a・an と the",
   "body": "<div class=\"focus\">聞き手がどれか特定できるかを考える。初出でも状況から特定できれば the を使う。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>不特定</td><td>I bought a book.</td><td>本を1冊買った。</td></tr><tr><td>特定</td><td>The book was short.</td><td>その本は短かった。</td></tr></table></div><p class=\"warn\"><b>注意</b>：a と an はつづりでなく直後の音で決まる。an hour、a university。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "buy"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:bought",
+     "O:a book."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The book",
+     "V:was",
+     "C:short."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -79,7 +467,35 @@
   "id": "ref-count",
   "title": "可算名詞と不可算名詞",
   "body": "<div class=\"focus\">数える単位があるかに注目する。複数の個体には many、量には much を使う。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>個数</td><td>How many chairs do we need?</td><td>椅子は何脚必要？</td></tr><tr><td>量</td><td>How much furniture do we need?</td><td>家具はどれくらい必要？</td></tr></table></div><p class=\"warn\"><b>注意</b>：coffee は飲み物としては不可算だが、注文では two coffees で「コーヒー2杯」。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "need"
+    ],
+    "form": "SVO",
+    "parts": [
+     "O:How many chairs",
+     "V:do",
+     "S:we",
+     "V:need?"
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "need"
+    ],
+    "form": "SVO",
+    "parts": [
+     "O:How much furniture",
+     "V:do",
+     "S:we",
+     "V:need?"
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -87,7 +503,41 @@
   "id": "ref-pronouns",
   "title": "代名詞 it と one",
   "body": "<div class=\"focus\">同じ物を指すなら it、同じ種類の別の1つを指すなら one。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>同一</td><td>I found my pen and used it.</td><td>自分のペンを見つけて使った。</td></tr><tr><td>同種</td><td>I lost my pen and bought a new one.</td><td>ペンをなくして新しいものを買った。</td></tr></table></div><p class=\"warn\"><b>注意</b>：不可算名詞の代用に通常 one は使わない。水をもう少しなら some more water。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "find",
+     "use"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:found",
+     "O:my pen",
+     "X:and",
+     "V:used",
+     "O:it."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "lose",
+     "buy"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:lost",
+     "O:my pen",
+     "X:and",
+     "V:bought",
+     "O:a new one."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -95,7 +545,33 @@
   "id": "ref-tense",
   "title": "現在形と現在進行形",
   "body": "<div class=\"focus\">習慣か、今進行中の動作かを区別する。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>習慣</td><td>I walk to school.</td><td>歩いて通学する。</td></tr><tr><td>進行中</td><td>I am walking to school.</td><td>今、学校へ歩いている。</td></tr></table></div><p class=\"warn\"><b>注意</b>：状態を表す know は通常進行形にしない。think は「考え中」なら進行形も使える。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "walk"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:walk",
+     "M:to school."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "walk"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:am walking",
+     "M:to school."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -103,7 +579,33 @@
   "id": "ref-past",
   "title": "過去形と過去完了",
   "body": "<div class=\"focus\">過去の基準時を決め、そこからさらに前の出来事を had ＋ 過去分詞で表す。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>過去</td><td>The train left when I arrived.</td><td>着いたときに列車が出た。</td></tr><tr><td>過去完了</td><td>The train had left when I arrived.</td><td>着いたときには列車は出ていた。</td></tr></table></div><p class=\"warn\"><b>注意</b>：before などで前後が明らかなら、両方を過去形で表せる場合もある。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "leave"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The train",
+     "V:left",
+     "M:when I arrived."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "leave"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The train",
+     "V:had left",
+     "M:when I arrived."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -111,7 +613,33 @@
   "id": "ref-future",
   "title": "時・条件の副詞節と名詞節",
   "body": "<div class=\"focus\">未来の予定でも「〜したら」という時の副詞節では普通、現在形を使う。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>副詞節</td><td>Call me when he arrives.</td><td>彼が着いたら電話して。</td></tr><tr><td>名詞節</td><td>I wonder when he will arrive.</td><td>彼はいつ着くのだろう。</td></tr></table></div><p class=\"warn\"><b>注意</b>：when の後が常に現在形になるわけではない。「いつ〜か」が目的語なら未来の will も使う。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "call"
+    ],
+    "form": "SVO",
+    "parts": [
+     "V:Call",
+     "O:me",
+     "M:when he arrives."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "wonder"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:wonder",
+     "O:when he will arrive."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -119,7 +647,33 @@
   "id": "ref-adverb",
   "title": "形容詞と副詞",
   "body": "<div class=\"focus\">名詞や主語の性質を述べるのか、動作の仕方を述べるのかを見る。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>形容詞</td><td>She is careful.</td><td>彼女は慎重だ。</td></tr><tr><td>副詞</td><td>She drives carefully.</td><td>彼女は慎重に運転する。</td></tr></table></div><p class=\"warn\"><b>注意</b>：fast は形容詞にも副詞にもなる。hardly は「ほとんど〜ない」で hard と意味が違う。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:careful."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "drive"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:drives",
+     "M:carefully."
+    ]
+   }
+  ]
  },
  {
   "chapter": "文の基本",
@@ -127,7 +681,35 @@
   "id": "ref-prep",
   "title": "前置詞と接続詞",
   "body": "<div class=\"focus\">前置詞の後は名詞相当のまとまり、従属接続詞の後は節が基本。</div><div class=\"tablewrap\"><table><tr><th>区別</th><th>例文</th><th>意味</th></tr><tr><td>前置詞</td><td>We stayed home because of the rain.</td><td>雨のため家にいた。</td></tr><tr><td>接続詞</td><td>We stayed home because it rained.</td><td>雨が降ったので家にいた。</td></tr></table></div><p class=\"warn\"><b>注意</b>：before は before lunch と before we eat の両方で使える。後続の形で判断する。</p>",
-  "source": ""
+  "source": "",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:We",
+     "V:stayed",
+     "M:home",
+     "M:because of the rain."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:We",
+     "V:stayed",
+     "M:home",
+     "M:because it rained."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -135,7 +717,58 @@
   "id": "present-perfect",
   "title": "現在完了（have ＋ 過去分詞）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>過去の出来事が「今」につながっているか。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>用法</th><th>意味</th><th>目印になる語</th><th>例</th></tr>\n      <tr><td>完了</td><td>（もう）〜した</td><td>just, already, yet</td><td>I have just finished it.</td></tr>\n      <tr><td>結果</td><td>〜してしまった（今もその状態）</td><td>—</td><td>She has lost her key.</td></tr>\n      <tr><td>経験</td><td>〜したことがある</td><td>ever, never, before, twice</td><td>I have never seen it.</td></tr>\n      <tr><td>継続</td><td>ずっと〜している</td><td>for, since, how long</td><td>I have lived here for ten years.</td></tr>\n    </table></div>\n    <p class=\"warn\"><b>注意</b>：<b>yesterday / ago / when</b> など、はっきり過去を示す語とは一緒に使えない。</p>",
-  "source": "grammar.html#present-perfect"
+  "source": "grammar.html#present-perfect",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "finish"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have just finished",
+     "O:it."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "lose"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:has lost",
+     "O:her key."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have never seen",
+     "O:it."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "live"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:have lived",
+     "M:here",
+     "M:for ten years."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -143,7 +776,22 @@
   "id": "modal-perfect",
   "title": "助動詞 ＋ have ＋ 過去分詞（過去についての推量・後悔）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>助動詞の後ろに have p.p. が来たら、「過去のこと」を言っている。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>形</th><th>意味</th></tr>\n      <tr><td>must have p.p.</td><td>〜したにちがいない</td></tr>\n      <tr><td>may / might have p.p.</td><td>〜したかもしれない</td></tr>\n      <tr><td>cannot have p.p.</td><td>〜したはずがない</td></tr>\n      <tr><td>should have p.p.</td><td>〜すべきだったのに（しなかった）</td></tr>\n      <tr><td>need not have p.p.</td><td>〜する必要はなかったのに（してしまった）</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">He should have checked the answers again.</p><p class=\"ja\">彼は答えをもう一度見直すべきだったのに。</p></div>",
-  "source": "grammar.html#modal-perfect"
+  "source": "grammar.html#modal-perfect",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "check"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:should have checked",
+     "O:the answers",
+     "M:again."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -151,7 +799,21 @@
   "id": "passive",
   "title": "受動態（be ＋ 過去分詞）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>主語は「〜される側」。動作をした人は by 〜 に回る（省略も多い）。</span></div>\n    <ul>\n      <li><b>助動詞と一緒</b>：can be solved（解決されうる）</li>\n      <li><b>完了形</b>：has been shown（示されてきた）</li>\n      <li><b>進行形</b>：is being built（建設中だ）</li>\n      <li><b>群動詞</b>：is looked at / is taken care of（前置詞を落とさない）</li>\n    </ul>\n    <div class=\"ex\"><p class=\"en\">It has been shown that sleep improves memory.</p><p class=\"ja\">睡眠が記憶を高めることが示されている。</p></div>\n    <p class=\"tip\"><b>読み方</b>：受動態は「誰が」が書かれないことが多い。<b>一般の人々・研究者</b>などを補って訳すと自然になる。</p>",
-  "source": "grammar.html#passive"
+  "source": "grammar.html#passive",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "show"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:It",
+     "V:has been shown",
+     "S:that sleep improves memory."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -159,7 +821,33 @@
   "id": "participle-adj",
   "title": "分詞の形容詞的用法（-ing と p.p. の使い分け）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>修飾される名詞と、分詞の関係が「する側」か「される側」か。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>形</th><th>関係</th><th>例</th></tr>\n      <tr><td>現在分詞（-ing）</td><td>「〜している」（能動・進行）</td><td>a <b>sleeping</b> baby（眠っている赤ちゃん）</td></tr>\n      <tr><td>過去分詞（p.p.）</td><td>「〜された」（受動・完了）</td><td>a <b>broken</b> window（割られた窓）</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">The boy <mark>standing there</mark> is my brother. ／ The book <mark>written by him</mark> is popular.</p><p class=\"ja\">そこに立っている少年は私の弟だ。／ 彼が書いた本は人気がある。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：分詞に<b>語句がつくと、名詞の後ろから</b>修飾する（後置修飾）。関係詞＋be を省略した形と考えると、意味がとりやすい。</p>",
-  "source": "grammar.html#participle-adj"
+  "source": "grammar.html#participle-adj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The boy standing there",
+     "V:is",
+     "C:my brother."
+    ]
+   },
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The book written by him",
+     "V:is",
+     "C:popular."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -167,7 +855,46 @@
   "id": "to-infinitive",
   "title": "to 不定詞の3用法",
   "body": "<div class=\"focus\"><b>着眼点</b><span>to 不定詞が、文の中で「名詞」「形容詞」「副詞」のどれの役をしているか。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>用法</th><th>意味</th><th>見抜き方</th><th>例</th></tr>\n      <tr><td>名詞的</td><td>〜すること</td><td>S・O・C になる</td><td>To read fast is useful.</td></tr>\n      <tr><td>形容詞的</td><td>〜するための／〜すべき</td><td>名詞の後ろにつく</td><td>I have a report <b>to write</b>.</td></tr>\n      <tr><td>副詞的</td><td>目的（〜するために）／原因・結果・判断の根拠</td><td>動詞・形容詞・文全体を修飾</td><td>He studied hard <b>to pass</b> the exam.</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：迷ったら、<b>「名詞にかかるなら形容詞的」「文の要素なら名詞的」「それ以外は副詞的」</b>の順で決める。</p>",
-  "source": "grammar.html#to-infinitive"
+  "source": "grammar.html#to-infinitive",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:To read fast",
+     "V:is",
+     "C:useful."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have",
+     "O:a report to write."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "study"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:studied",
+     "M:hard",
+     "M:to pass the exam."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -175,7 +902,33 @@
   "id": "gerund-inf",
   "title": "動名詞と不定詞のどちらをとるか",
   "body": "<div class=\"tablewrap\"><table>\n      <tr><th>目的語の形</th><th>主な動詞</th></tr>\n      <tr><td>動名詞（-ing）だけ</td><td>enjoy, finish, avoid, mind, give up, consider, deny, practice</td></tr>\n      <tr><td>不定詞（to do）だけ</td><td>want, hope, decide, plan, agree, refuse, promise, manage</td></tr>\n      <tr><td>両方とれて意味が変わる</td><td>remember / forget / stop / try / regret</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">She stopped <mark>to check</mark> the map. ／ She stopped <mark>checking</mark> the map.</p><p class=\"ja\">彼女は地図を確認するために立ち止まった。／ 彼女は地図を確認するのをやめた。</p></div>\n    <p class=\"tip\"><b>覚え方</b>：<b>-ing は「すでにやっていること・過去」、to do は「これからのこと・未来」</b>。remember to do（忘れずに〜する）／ remember -ing（〜したのを覚えている）。<b>stop to do の to do は、stop の目的語ではなく「〜するために」</b>（副詞的用法）。</p>",
-  "source": "grammar.html#gerund-inf"
+  "source": "grammar.html#gerund-inf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "stop"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:stopped",
+     "M:to check the map."
+    ]
+   },
+   {
+    "pos": "0",
+    "verbs": [
+     "stop"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:stopped",
+     "O:checking the map."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -183,7 +936,21 @@
   "id": "relative-adverb",
   "title": "関係副詞（where / when / why / how）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の後ろが「完全な文」か「欠けた文」か。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>関係詞</th><th>先行詞</th><th>後ろの形</th></tr>\n      <tr><td>関係代名詞（who, which, that）</td><td>人・もの</td><td><b>欠けている</b>（S・O・前置詞の目的語などがない）</td></tr>\n      <tr><td>関係副詞（where, when, why）</td><td>場所・時・理由</td><td><b>完全</b>（文の要素が欠けていない）</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">This is the town <mark>where I was born</mark>.</p><p class=\"ja\">ここが私の生まれた町だ。</p></div>\n    <p class=\"warn\"><b>注意</b>：先行詞が the reason のとき、why は省略されることが多い。<b>the way how</b> は不可（the way か how のどちらか一方）。</p>",
-  "source": "grammar.html#relative-adverb"
+  "source": "grammar.html#relative-adverb",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the town where I was born."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -191,7 +958,45 @@
   "id": "subjunctive-that",
   "title": "要求・提案・必要の that 節（動詞は原形）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>suggest / insist / demand / recommend / propose ＋ that 節。that 節の動詞が原形になっていないか。</span></div>\n    <div class=\"ex\"><p class=\"en\">The teacher insisted that he <mark>take</mark> the test again.</p><p class=\"ja\">先生は、彼が試験を受け直すよう強く主張した。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>It is important / necessary / essential that S 原形</b> も同じ型。<b>should</b> が入ることもある。</p>\n    <p class=\"warn\"><b>注意</b>：insist が「事実を主張する」意味のときは、原形にならない。<i>He insisted that he was innocent.</i>（彼は無実だと言い張った）。suggest が「示唆する」の意味のときも同様（<i>The data suggest that sleep is important.</i>）。</p>",
-  "source": "grammar.html#subjunctive-that"
+  "source": "grammar.html#subjunctive-that",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "insist"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The teacher",
+     "V:insisted",
+     "O:that he take the test again."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "insist"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:insisted",
+     "O:that he was innocent."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "suggest"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The data",
+     "V:suggest",
+     "O:that sleep is important."
+    ]
+   }
+  ]
  },
  {
   "chapter": "基本の文法",
@@ -199,7 +1004,21 @@
   "id": "grammar-exceptions",
   "title": "文法書の「例外・注・詳細」をすべて覚える",
   "body": "<p>文法書の注記や、まれな例外（特殊な語順、古い用法、細かい可算・不可算の一覧）。</p>\n    <p class=\"line\"><b>線引き</b>：まず本文の基本ルールと、上の必須・差がつく項目を固める。例外は、<b>過去問や問題集で出会ったときに、その場で足す</b>。最初から全部を暗記しなくてよい。</p>",
-  "source": "grammar.html#grammar-exceptions"
+  "source": "grammar.html#grammar-exceptions",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "order"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:We",
+     "V:ordered",
+     "O:two coffees."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -207,7 +1026,21 @@
   "id": "od-long-subject",
   "title": "主語が長い（節が主語になる）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞の直前までが、主語のかたまり。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>What matters most in reading</mark> is knowing where the sentence ends.</p><p class=\"ja\">読解でいちばん大切なのは、文がどこで終わるかを知ることだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：What / How / That などで始まる節が文頭に来たら、<b>その節が丸ごと主語</b>。節の終わりは、<b>次に来る動詞（is）の直前</b>。</p>",
-  "source": "p-order.html#od-long-subject"
+  "source": "p-order.html#od-long-subject",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:What matters most in reading",
+     "V:is",
+     "C:knowing where the sentence ends."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -215,7 +1048,23 @@
   "id": "od-insertion",
   "title": "挿入で主語と動詞が離れている",
   "body": "<div class=\"focus\"><b>着眼点</b><span>コンマ2つ・ダッシュ2本・カッコではさまれた部分を外す。</span></div>\n    <div class=\"ex\"><p class=\"en\">The results, <mark>as the authors admit</mark>, are still uncertain.</p><p class=\"ja\">その結果は、著者たちも認めているように、まだ確かではない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：はさまれた部分を外して<b>S＋V を先に確定</b>。挿入の内容は、あとから足す。</p>",
-  "source": "p-order.html#od-insertion"
+  "source": "p-order.html#od-insertion",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The results,",
+     "M:as the authors admit,",
+     "V:are",
+     "M:still",
+     "C:uncertain."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -223,7 +1072,37 @@
   "id": "od-dummy-object",
   "title": "形式目的語 it（find / make it 〜 to do）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>find / make / think / consider の直後に <b>it ＋形容詞・名詞</b>が来たら、it は後ろの to 不定詞・that 節の代わり。</span></div>\n    <div class=\"ex\"><p class=\"en\">I found <mark>it</mark> difficult <mark>to answer the question quickly</mark>.</p><p class=\"ja\">その質問にすばやく答えるのは難しいとわかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">Modern technology makes <mark>it</mark> possible <mark>for us to work from home</mark>.</p><p class=\"ja\">現代の技術のおかげで、私たちは在宅で働くことができる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：it は訳さなくてよい。<b>「to 以下（真の目的語）が C だと思う／わかる」</b>と、後ろから訳す。SVOC の O が it、C が形容詞・名詞。</p>",
-  "source": "p-order.html#od-dummy-object"
+  "source": "p-order.html#od-dummy-object",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "find"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:found",
+     "O:it",
+     "C:difficult",
+     "O:to answer the question quickly."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:Modern technology",
+     "V:makes",
+     "O:it",
+     "C:possible",
+     "O:for us to work from home."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -231,7 +1110,46 @@
   "id": "od-wh-to",
   "title": "疑問詞＋to 不定詞と、間接疑問の語順",
   "body": "<div class=\"focus\"><b>着眼点</b><span>what / where / how / when ＋ to do は「〜すべきか」。疑問詞の後ろが S V の語順なら間接疑問。</span></div>\n    <div class=\"ex\"><p class=\"en\">I don't know <mark>what to do</mark> next.</p><p class=\"ja\">次に何をすべきかわからない。</p></div>\n    <div class=\"ex\"><p class=\"en\">Tell me <mark>where he lives</mark>.</p><p class=\"ja\">彼がどこに住んでいるか教えて。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：間接疑問は<b>疑問詞＋S＋V の語順</b>（疑問文の語順にならない）。全体で名詞節として、動詞の目的語などになる。</p>\n    <p class=\"warn\"><b>注意</b>：× Tell me where does he live. は誤り。Do you know where he lives? のように、文全体が疑問文でも、間接疑問の部分は S V の語順。</p>",
-  "source": "p-order.html#od-wh-to"
+  "source": "p-order.html#od-wh-to",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:don't know",
+     "O:what to do next."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "tell"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "V:Tell",
+     "O:me",
+     "O:where he lives."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "V:Do",
+     "S:you",
+     "V:know",
+     "O:where he lives?"
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -239,7 +1157,21 @@
   "id": "od-appositive",
   "title": "同格（名詞を言い換える・説明する）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>名詞のあとに、その名詞と「イコール」の関係の語句が来ていないか。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>形</th><th>例</th><th>訳</th></tr>\n      <tr><td>名詞＋that 節</td><td>the fact <b>that he left</b></td><td>彼が去ったという事実</td></tr>\n      <tr><td>名詞＋of ＋動名詞</td><td>the habit <b>of getting up early</b></td><td>早起きの習慣</td></tr>\n      <tr><td>名詞, 名詞,</td><td>Tokyo, <b>the capital of Japan</b>,</td><td>日本の首都である東京</td></tr>\n      <tr><td>名詞＋: / ―</td><td>one goal: <b>to win</b></td><td>1つの目標、つまり勝つこと</td></tr>\n      <tr><td>the city of 〜</td><td>the city <b>of Kyoto</b></td><td>京都という都市</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：同格の that 節が続く名詞は決まっている：<b>fact, idea, belief, news, rumor, hope, possibility, evidence, claim</b> など。that の後ろが<b>完全な文</b>なら同格。</p>",
-  "source": "p-order.html#od-appositive"
+  "source": "p-order.html#od-appositive",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "surprise"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The fact that he left",
+     "V:surprised",
+     "O:me."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -247,7 +1179,56 @@
   "id": "od-neg-inversion",
   "title": "否定語が文頭に出る倒置",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭に <b>Never / Hardly / Scarcely / Rarely / Seldom / Little / Not only / No sooner / Nowhere</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Never have I</mark> seen such a beautiful sunset.</p><p class=\"ja\">こんなに美しい夕焼けは見たことがない。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Not only did she</mark> pass the exam, but she also got the top score.</p><p class=\"ja\">彼女は試験に合格しただけでなく、最高点も取った。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Little did he</mark> know that his life was about to change.</p><p class=\"ja\">彼は、自分の人生がまもなく変わるとは夢にも思わなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：倒置＝<b>疑問文の語順</b>（助動詞／be ＋ S ＋ 動詞）。訳は普通の語順に戻して、否定語の意味を強める。</p>\n    <p class=\"warn\"><b>注意</b>：Not only A but also B では、倒置するのは<b>Not only が文頭に来た側の節だけ</b>。but also 以下は普通の語順。</p>",
-  "source": "p-order.html#od-neg-inversion"
+  "source": "p-order.html#od-neg-inversion",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Never",
+     "V:have",
+     "S:I",
+     "V:seen",
+     "O:such a beautiful sunset."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "pass"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Not only",
+     "V:did",
+     "S:she",
+     "V:pass",
+     "O:the exam,",
+     "X:but",
+     "S:she",
+     "M:also",
+     "V:got",
+     "O:the top score."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Little",
+     "V:did",
+     "S:he",
+     "V:know",
+     "O:that his life was about to change."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -255,7 +1236,49 @@
   "id": "od-only",
   "title": "Only ＋副詞（句・節）が文頭の倒置",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭の <b>Only ＋ 副詞（句・節）</b>のあとが、疑問文の語順になる。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Only when I moved abroad did I realize</mark> how much I depended on my family.</p><p class=\"ja\">海外に引っ越して初めて、私はいかに家族に頼っていたかに気づいた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Only in this way can we</mark> solve the problem.</p><p class=\"ja\">この方法でしか、私たちはその問題を解決できない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜して初めて…」「〜でしか…ない」</b>と訳す。only の後ろの副詞（句・節）が、倒置の合図。</p>\n    <p class=\"warn\"><b>注意</b>：Only ＋ <b>主語</b>のときは倒置しない：Only Tom knew the answer.（トムだけが答えを知っていた）。</p>",
-  "source": "p-order.html#od-only"
+  "source": "p-order.html#od-only",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "realize"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Only when I moved abroad",
+     "V:did",
+     "S:I",
+     "V:realize",
+     "O:how much I depended on my family."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "solve"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Only in this way",
+     "V:can",
+     "S:we",
+     "V:solve",
+     "O:the problem."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Only Tom",
+     "V:knew",
+     "O:the answer."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -263,7 +1286,50 @@
   "id": "od-so-neither",
   "title": "So do I / Neither do I（Sもそうだ）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>会話文やその一部に、<b>So ＋ 助動詞 ＋ S</b>／<b>Neither ＋ 助動詞 ＋ S</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">“I like coffee.” “<mark>So do I</mark>.”</p><p class=\"ja\">「コーヒーが好きだ」「私もそうだ」</p></div>\n    <div class=\"ex\"><p class=\"en\">“I can't swim.” “<mark>Neither can I</mark>.”</p><p class=\"ja\">「泳げない」「私もだ」</p></div>\n    <p class=\"tip\"><b>ポイント</b>：肯定なら <b>So ＋助動詞＋S</b>、否定なら <b>Neither / Nor ＋助動詞＋S</b>。助動詞は前の文の動詞に合わせる（like → do、can't → can）。</p>\n    <p class=\"warn\"><b>注意</b>：<i>So I do.</i>（語順は S V）は「本当にそうだ」と、相手の発言を確認する別の意味。</p>",
-  "source": "p-order.html#od-so-neither"
+  "source": "p-order.html#od-so-neither",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:“I",
+     "V:like",
+     "O:coffee.”",
+     "M:“So",
+     "V:do",
+     "S:I.”"
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "swim"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:“I",
+     "V:can't swim.”",
+     "M:“Neither",
+     "V:can",
+     "S:I.”"
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "do"
+    ],
+    "form": "特殊",
+    "parts": [
+     "M:So",
+     "S:I",
+     "V:do."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -271,7 +1337,57 @@
   "id": "od-c-inversion",
   "title": "補語・場所を表す語句の倒置",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭に<b>補語や場所・方向の副詞（句）</b>があり、動詞が主語の前にある。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Here comes</mark> the bus.</p><p class=\"ja\">ほら、バスが来た。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Happy are</mark> those who can find joy in small things.</p><p class=\"ja\">小さなことに喜びを見いだせる人は幸せだ。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>On the hill stands</mark> an old church.</p><p class=\"ja\">丘の上に古い教会が建っている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>主語は動詞のあと</b>にある。動詞の形は、後ろの主語に合わせる（stands ← an old church）。</p>\n    <p class=\"warn\"><b>注意</b>：主語が代名詞のときは倒置しない：Here <b>it</b> comes.</p>",
-  "source": "p-order.html#od-c-inversion"
+  "source": "p-order.html#od-c-inversion",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "come"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Here",
+     "V:comes",
+     "S:the bus."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "C:Happy",
+     "V:are",
+     "S:those who can find joy in small things."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "stand"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:On the hill",
+     "V:stands",
+     "S:an old church."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "come"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Here",
+     "S:it",
+     "V:comes."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -279,7 +1395,35 @@
   "id": "od-concessive-inv",
   "title": "譲歩の倒置（形容詞・名詞・副詞・動詞＋as＋S＋V）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>形容詞・名詞・副詞・動詞の原形が as / though の前に出ている</b>形。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Young as he was</mark>, he led the team.</p><p class=\"ja\">彼は若かったけれども、チームを率いた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Try as he might</mark>, he could not open the door.</p><p class=\"ja\">どんなに頑張っても、彼はドアを開けられなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜だけれども」</b>と訳す。本来の語順は Although he was young。名詞のときは冠詞が消える（Child as he was, 〜）。</p>",
-  "source": "p-order.html#od-concessive-inv"
+  "source": "p-order.html#od-concessive-inv",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "lead"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Young as he was,",
+     "S:he",
+     "V:led",
+     "O:the team."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "open"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Try as he might,",
+     "S:he",
+     "V:could not open",
+     "O:the door."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -287,7 +1431,73 @@
   "id": "od-cleft",
   "title": "強調構文（It is A that 〜）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>It is ＋ 強調したい語句 ＋ that ＋ 欠けた文</b>。強調された語句を元の位置に戻せるか。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It was the teacher that</mark> solved the problem.</p><p class=\"ja\">その問題を解いたのは、先生だった。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It is in the morning that</mark> I study best.</p><p class=\"ja\">私がいちばんよく勉強するのは、朝だ。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It was because of the rain that</mark> the game was canceled.</p><p class=\"ja\">試合が中止になったのは、雨のためだった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>強調された語句を、that 以下の文の元の位置に戻すと、完全な文になる</b>のが強調構文（The teacher solved the problem.）。強調できるのは、主語・目的語・副詞（句・節）。「〜なのは…だ」と訳す。</p>\n    <p class=\"warn\"><b>注意</b>：形式主語の <b>It is 形容詞 that S V</b>（It is true that he left.）は、that 以下が<b>それだけで完全な文</b>で、戻す語句がない。<a href=\"#cl-not-until\">It is not until ... that 〜</a> も強調構文の形。</p>",
-  "source": "p-order.html#od-cleft"
+  "source": "p-order.html#od-cleft",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:It",
+     "V:was",
+     "C:the teacher",
+     "X:that solved the problem."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:It",
+     "V:is",
+     "M:in the morning",
+     "X:that I study best."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:It",
+     "V:was",
+     "M:because of the rain",
+     "X:that the game was canceled."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "solve"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The teacher",
+     "V:solved",
+     "O:the problem."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:true",
+     "S:that he left."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -295,7 +1505,46 @@
   "id": "od-emphasis",
   "title": "強調の do・very・再帰代名詞",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞の前の <b>do / does / did</b>、名詞の前の <b>the very</b>、名詞の直後または文末の <b>-self</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">He <mark>did</mark> say so.</p><p class=\"ja\">彼は確かにそう言った。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is <mark>the very</mark> book I was looking for.</p><p class=\"ja\">これこそ私が探していた本だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">She did it <mark>herself</mark>.</p><p class=\"ja\">彼女は自分でそれをやった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：肯定文の <b>do ＋ 原形</b>は「確かに〜」。後ろの動詞は原形で、時制は do に出る。-self を取っても文は成り立つ。</p>",
-  "source": "p-order.html#od-emphasis"
+  "source": "p-order.html#od-emphasis",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:did say",
+     "O:so."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the very book I was looking for."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "do"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:did",
+     "O:it",
+     "M:herself."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -303,7 +1552,33 @@
   "id": "od-rhetorical",
   "title": "修辞疑問文（疑問文の形で、反対の意味を言う）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>答えを求めていない疑問文。<b>Who knows 〜? / What is the use of 〜?</b></span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Who knows</mark> what will happen tomorrow?</p><p class=\"ja\">明日何が起こるか、だれにもわからない。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>What is the use of</mark> worrying?</p><p class=\"ja\">心配して何になるだろうか（何にもならない）。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>Who knows 〜? ＝ Nobody knows 〜</b>。「〜だろうか、いや〜ない」と、否定の断定に読む。Who can ... ? も同じ。</p>",
-  "source": "p-order.html#od-rhetorical"
+  "source": "p-order.html#od-rhetorical",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Who",
+     "V:knows",
+     "O:what will happen tomorrow?"
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "C:What",
+     "V:is",
+     "S:the use of worrying?"
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -311,7 +1586,85 @@
   "id": "od-what-idioms",
   "title": "what を使う慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span>what が、疑問詞・関係詞の意味ではなく、<b>決まり文句</b>として出てくる。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th><th>例</th></tr>\n      <tr><td>what is called / what we call</td><td>いわゆる</td><td>He is what is called a bookworm.</td></tr>\n      <tr><td>what is more / what is worse</td><td>その上／さらに悪いことに</td><td>What is worse, it began to rain.</td></tr>\n      <tr><td>what S is / what S was</td><td>Sの人柄（現在・過去の姿）</td><td>She is not what she was ten years ago.</td></tr>\n      <tr><td>what S has</td><td>Sの財産</td><td>You should not judge people by what they have.</td></tr>\n      <tr><td>what with A and (what with) B</td><td>AやBのせいで</td><td>What with the rain and the cold, I stayed home.</td></tr>\n      <tr><td>A is to B what C is to D</td><td>AのBに対する関係は、CのDに対する関係と同じ</td><td>Reading is to the mind what food is to the body.</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：表全体を「かたまり」として覚える。最後の型は、<b>読書：精神＝食べ物：体</b>のように、比率の関係で訳す。</p>",
-  "source": "p-order.html#od-what-idioms"
+  "source": "p-order.html#od-what-idioms",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:what is called a bookworm."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "begin"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:What is worse,",
+     "S:it",
+     "V:began",
+     "O:to rain."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is not",
+     "C:what she was ten years ago."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "judge"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:should not judge",
+     "O:people",
+     "M:by what they have."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:What with the rain and the cold,",
+     "S:I",
+     "V:stayed",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:Reading",
+     "V:is",
+     "M:to the mind",
+     "C:what food is to the body."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -319,7 +1672,41 @@
   "id": "od-common-ellipsis",
   "title": "共通する語句の省略",
   "body": "<div class=\"focus\"><b>着眼点</b><span>前と同じ語句（動詞など）が、後ろでは<b>省かれている</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">Some people prefer tea, <mark>while others (prefer)</mark> coffee.</p><p class=\"ja\">紅茶が好きな人もいれば、コーヒーが好きな人もいる。</p></div>\n    <div class=\"ex\"><p class=\"en\">Tom likes tennis, and Mary (likes) golf.</p><p class=\"ja\">トムはテニスが好きで、メアリーはゴルフが好きだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：コンマで区切られて動詞がない側は、<b>前の動詞を補って読む</b>。and / but / while のあとに多い。</p>",
-  "source": "p-order.html#od-common-ellipsis"
+  "source": "p-order.html#od-common-ellipsis",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "prefer"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Some people",
+     "V:prefer",
+     "O:tea,",
+     "X:while",
+     "S:others",
+     "V:(prefer)",
+     "O:coffee."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Tom",
+     "V:likes",
+     "O:tennis,",
+     "X:and",
+     "S:Mary",
+     "V:(likes)",
+     "O:golf."
+    ]
+   }
+  ]
  },
  {
   "chapter": "語順・特殊な構造",
@@ -327,7 +1714,21 @@
   "id": "od-literary",
   "title": "文語的な倒置（Such is life / So great was 〜）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>Such is life.</b>／<b>So great was his surprise that 〜.</b> など、格式のある文章で使われる倒置。</span></div>\n    <p class=\"line\"><b>線引き</b>：出題は少ない。出会ったら、<b>「Such is 〜＝それは〜だ」「So 形容詞 was S that 〜＝Sはとても〜だったので…」</b>と、通常の語順に戻して読めれば十分。</p>",
-  "source": "p-order.html#od-literary"
+  "source": "p-order.html#od-literary",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "C:Such",
+     "V:is",
+     "S:life."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -335,7 +1736,61 @@
   "id": "vs-svoc",
   "title": "SVOC（make / find / keep / leave / call / name）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞のあとに、<b>O ＋ C</b>（O ＝ C の関係）。</span></div>\n    <div class=\"ex\"><p class=\"en\">The news made <mark>us happy</mark>.</p><p class=\"ja\">その知らせは私たちを幸せにした。</p></div>\n    <div class=\"ex\"><p class=\"en\">I found <mark>the book interesting</mark>.</p><p class=\"ja\">その本はおもしろいとわかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">They named <mark>the baby Emma</mark>.</p><p class=\"ja\">彼らは赤ちゃんをエマと名づけた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>O ＝ C の関係（us ＝ happy）</b>。C は形容詞・名詞・分詞。<b>make / keep / leave / find / call / name / consider</b> がよく使われる。</p>",
-  "source": "p-verbs.html#vs-svoc"
+  "source": "p-verbs.html#vs-svoc",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:The news",
+     "V:made",
+     "O:us",
+     "C:happy."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "find"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:found",
+     "O:the book",
+     "C:interesting."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "name"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:They",
+     "V:named",
+     "O:the baby",
+     "C:Emma."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "keep"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "M:Please",
+     "V:keep",
+     "O:the door",
+     "C:open."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -343,7 +1798,74 @@
   "id": "vs-causative",
   "title": "使役動詞（make / let / have / get）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>make / let / have ＋ O ＋ 原形</b>、<b>get ＋ O ＋ to do</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">The teacher <mark>made</mark> the students <mark>read</mark> the text aloud.</p><p class=\"ja\">先生は生徒に本文を音読させた。</p></div>\n    <div class=\"ex\"><p class=\"en\">My mother <mark>let</mark> me <mark>go</mark>.</p><p class=\"ja\">母は私が行くのを許してくれた。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>had</mark> my hair <mark>cut</mark>.</p><p class=\"ja\">私は髪を切ってもらった。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>got</mark> him <mark>to fix</mark> my bike.</p><p class=\"ja\">私は彼に自転車を直してもらった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>make（強制）／let（許可）／have（依頼）</b>の違い。<b>have ＋ O ＋ p.p. ＝ Oを〜してもらう／〜される</b>。</p>\n    <p class=\"warn\"><b>注意</b>：<b>make の受動態は be made to do</b>（to が復活する）。<b>help ＋ O ＋ (to) do</b> は to を省略できる。</p>",
-  "source": "p-verbs.html#vs-causative"
+  "source": "p-verbs.html#vs-causative",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:The teacher",
+     "V:made",
+     "O:the students",
+     "C:read the text aloud."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "let"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:My mother",
+     "V:let",
+     "O:me",
+     "C:go."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:had",
+     "O:my hair",
+     "C:cut."
+    ]
+   },
+   {
+    "pos": "3",
+    "verbs": [
+     "get"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:got",
+     "O:him",
+     "C:to fix my bike."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "make"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:made",
+     "O:him",
+     "C:study."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -351,7 +1873,48 @@
   "id": "vs-perception",
   "title": "知覚動詞（see / hear / feel / watch ＋ O ＋ 原形・-ing・p.p.）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>O のあとの形で、<b>見え方・聞こえ方</b>が変わる。</span></div>\n    <div class=\"ex\"><p class=\"en\">I saw him <mark>cross</mark> the street.</p><p class=\"ja\">私は彼が通りを渡るのを（最初から最後まで）見た。</p></div>\n    <div class=\"ex\"><p class=\"en\">I saw him <mark>crossing</mark> the street.</p><p class=\"ja\">私は彼が通りを渡っているところを見た。</p></div>\n    <div class=\"ex\"><p class=\"en\">I heard my name <mark>called</mark>.</p><p class=\"ja\">私は自分の名前が呼ばれるのを聞いた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>原形 ＝ 動作の全体</b>、<b>-ing ＝ 進行中</b>、<b>p.p. ＝ 〜される（受け身）</b>。</p>",
-  "source": "p-verbs.html#vs-perception"
+  "source": "p-verbs.html#vs-perception",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:saw",
+     "O:him",
+     "C:cross the street."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:saw",
+     "O:him",
+     "C:crossing the street."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "hear"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:heard",
+     "O:my name",
+     "C:called."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -359,7 +1922,35 @@
   "id": "vs-svo-to",
   "title": "SVO to do（O が〜するよう…する）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞のあとが <b>O ＋ to 不定詞</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>want you to come</mark>.</p><p class=\"ja\">私はあなたに来てほしい。</p></div>\n    <div class=\"ex\"><p class=\"en\">The rain <mark>forced us to cancel</mark> the game.</p><p class=\"ja\">雨のせいで、私たちは試合を中止せざるをえなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>want / ask / tell / order / advise / allow / permit / enable / force / encourage / persuade / expect / cause</b> など。「Oが〜するように…する」と訳す。</p>\n    <p class=\"warn\"><b>注意</b>：<b>suggest / propose / demand</b> は O ＋ to do の形をとれない（× suggest him to go）。that 節を使う（suggest that he go）。</p>",
-  "source": "p-verbs.html#vs-svo-to"
+  "source": "p-verbs.html#vs-svo-to",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "want"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:I",
+     "V:want",
+     "O:you",
+     "C:to come."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "force"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:The rain",
+     "V:forced",
+     "O:us",
+     "C:to cancel the game."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -367,7 +1958,35 @@
   "id": "vs-from-ing",
   "title": "prevent / stop / keep A from -ing（Aが〜するのを妨げる）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>動詞 ＋ A ＋ from ＋ -ing</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">The heavy rain <mark>prevented us from going</mark> out.</p><p class=\"ja\">大雨のせいで、私たちは外出できなかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">Nothing can <mark>stop you from succeeding</mark>.</p><p class=\"ja\">何もあなたの成功を妨げられない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>prevent / stop / keep / prohibit / discourage / hinder / ban ＋ A ＋ from -ing</b>。無生物主語なら、<b>「〜のせいでAは〜できない」</b>と訳す。</p>",
-  "source": "p-verbs.html#vs-from-ing"
+  "source": "p-verbs.html#vs-from-ing",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "prevent"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The heavy rain",
+     "V:prevented",
+     "O:us",
+     "M:from going out."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "stop"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Nothing",
+     "V:can stop",
+     "O:you",
+     "M:from succeeding."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -375,7 +1994,48 @@
   "id": "vs-of",
   "title": "rob / deprive / inform / remind A of B（AからBを…する）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>動詞 ＋ A ＋ of ＋ B</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">The accident <mark>deprived him of</mark> his sight.</p><p class=\"ja\">その事故で、彼は視力を失った。</p></div>\n    <div class=\"ex\"><p class=\"en\">The photo <mark>reminds me of</mark> my hometown.</p><p class=\"ja\">その写真を見ると、私は故郷を思い出す。</p></div>\n    <div class=\"ex\"><p class=\"en\">She <mark>informed me of</mark> the change.</p><p class=\"ja\">彼女は私にその変更を知らせた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>rob / deprive / cure / clear / relieve（奪う・取り除く）</b>、<b>inform / remind / convince / warn（知らせる）</b>。A に人・場所、B にものやことが来る（clear the road of snow のような形もある）。</p>",
-  "source": "p-verbs.html#vs-of"
+  "source": "p-verbs.html#vs-of",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "deprive"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The accident",
+     "V:deprived",
+     "O:him",
+     "M:of his sight."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "remind"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The photo",
+     "V:reminds",
+     "O:me",
+     "M:of my hometown."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "inform"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:informed",
+     "O:me",
+     "M:of the change."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -383,7 +2043,34 @@
   "id": "vs-with",
   "title": "provide / supply / equip A with B（AにBを与える）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>動詞 ＋ A ＋ with ＋ B</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">The school <mark>provides students with</mark> laptops.</p><p class=\"ja\">学校は生徒にノートパソコンを提供している。</p></div>\n    <div class=\"ex\"><p class=\"en\">The room is <mark>equipped with</mark> air conditioning.</p><p class=\"ja\">その部屋にはエアコンが備わっている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>provide / supply / equip / present / fill A with B</b>。<b>provide B for A</b> と書き換えられる。</p>",
-  "source": "p-verbs.html#vs-with"
+  "source": "p-verbs.html#vs-with",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "provide"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The school",
+     "V:provides",
+     "O:students",
+     "M:with laptops."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "equip"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The room",
+     "V:is equipped",
+     "M:with air conditioning."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -391,7 +2078,35 @@
   "id": "vs-as",
   "title": "regard / see / think of A as B（AをBとみなす）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>動詞 ＋ A ＋ as ＋ B</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">Many people <mark>regard him as</mark> a genius.</p><p class=\"ja\">多くの人が彼を天才だとみなしている。</p></div>\n    <div class=\"ex\"><p class=\"en\">The report <mark>describes the city as</mark> a hub of trade.</p><p class=\"ja\">その報告書は、その都市を貿易の中心地と述べている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>regard / see / look on / think of / take / describe / refer to / define A as B</b>。as は「として」。受動態は <b>be regarded as</b>。</p>",
-  "source": "p-verbs.html#vs-as"
+  "source": "p-verbs.html#vs-as",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "regard"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:Many people",
+     "V:regard",
+     "O:him",
+     "C:as a genius."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "describe"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:The report",
+     "V:describes",
+     "O:the city",
+     "C:as a hub of trade."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -399,7 +2114,48 @@
   "id": "vs-inanimate",
   "title": "無生物主語構文（副詞的に訳す）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>人ではないもの</b>が主語で、動詞が <b>make / enable / allow / prevent / lead / bring / take / show</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>This app allows users</mark> to review words on the train.</p><p class=\"ja\">このアプリのおかげで、利用者は電車内で単語を復習できる。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>A few minutes' walk will take you</mark> to the station.</p><p class=\"ja\">数分歩けば、駅に着く。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>What brought you</mark> here?</p><p class=\"ja\">なぜここに来たのですか。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>主語を「〜のおかげで・〜によって・〜すると」と副詞的に訳し</b>、目的語（人）を主語のように扱う。</p>",
-  "source": "p-verbs.html#vs-inanimate"
+  "source": "p-verbs.html#vs-inanimate",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "allow"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:This app",
+     "V:allows",
+     "O:users",
+     "C:to review words on the train."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:A few minutes' walk",
+     "V:will take",
+     "O:you",
+     "M:to the station."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "bring"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:What",
+     "V:brought",
+     "O:you",
+     "M:here?"
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -407,7 +2163,21 @@
   "id": "vs-passive-note",
   "title": "受動態の注意（by 以外の前置詞など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>受動態のあとに <b>by 以外の前置詞</b>が来る形。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>be known to 〜 / for 〜 / as 〜</td><td>〜に知られている／〜で有名だ／〜として知られている</td></tr>\n      <tr><td>be made of 〜 / from 〜</td><td>〜でできている（材料）／〜からできている（原料）</td></tr>\n      <tr><td>be surprised at 〜</td><td>〜に驚く</td></tr>\n      <tr><td>be interested in 〜</td><td>〜に興味がある</td></tr>\n      <tr><td>be satisfied with 〜</td><td>〜に満足している</td></tr>\n      <tr><td>be laughed at（群動詞の受動：前置詞 at を残す）</td><td>笑われる</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">The mountain <mark>is covered with</mark> snow.</p><p class=\"ja\">その山は雪でおおわれている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>感情を表す受動態</b>は、by ではなく別の前置詞をとることが多い。<b>群動詞は、前置詞を残したまま</b>受動態にする。</p>",
-  "source": "p-verbs.html#vs-passive-note"
+  "source": "p-verbs.html#vs-passive-note",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "cover"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The mountain",
+     "V:is covered",
+     "M:with snow."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -415,7 +2185,32 @@
   "id": "vs-vt-vi",
   "title": "自動詞と他動詞の区別",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>目的語を直接とるか</b>、前置詞が必要か。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>間違えやすい動詞</th><th>正しい形</th></tr>\n      <tr><td>discuss</td><td>discuss <b>the problem</b>（× discuss about）</td></tr>\n      <tr><td>marry</td><td>marry <b>her</b>（× marry with）</td></tr>\n      <tr><td>enter / reach</td><td>enter <b>the room</b>／reach <b>Tokyo</b></td></tr>\n      <tr><td>rise（自動詞）／raise（他動詞）</td><td>The sun <b>rises</b>. ／ He <b>raised</b> his hand.</td></tr>\n      <tr><td>lie（自動詞）／lay（他動詞）</td><td>lie down ／ lay the book on the desk</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>他動詞の後ろに前置詞は不要</b>（discuss, marry, mention, resemble, attend, approach, enter, reach）。</p>",
-  "source": "p-verbs.html#vs-vt-vi"
+  "source": "p-verbs.html#vs-vt-vi",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "rise"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The sun",
+     "V:rises."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "raise"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:raised",
+     "O:his hand."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -423,7 +2218,22 @@
   "id": "vs-reflexive",
   "title": "再帰代名詞（-self）を使う表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span>主語と目的語が<b>同じ人・もの</b>。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>enjoy oneself</td><td>楽しむ</td></tr>\n      <tr><td>help oneself to 〜</td><td>〜を自由に取って食べる</td></tr>\n      <tr><td>make oneself at home</td><td>くつろぐ</td></tr>\n      <tr><td>by oneself</td><td>1人で</td></tr>\n      <tr><td>for oneself</td><td>自分で・自分のために</td></tr>\n      <tr><td>in itself</td><td>それ自体</td></tr>\n      <tr><td>beside oneself</td><td>我を忘れて</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">Please <mark>help yourself to</mark> the cake.</p><p class=\"ja\">どうぞケーキを召し上がってください。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>by oneself ＝ 1人で・独力で</b>、<b>for oneself ＝ 自分のために・自分で</b>。</p>",
-  "source": "p-verbs.html#vs-reflexive"
+  "source": "p-verbs.html#vs-reflexive",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "help"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Please",
+     "V:help",
+     "O:yourself",
+     "M:to the cake."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -431,7 +2241,35 @@
   "id": "vs-it-pattern",
   "title": "It を使う構文のまとめ",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭の <b>It</b> が、後ろの節・不定詞を受けている。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>形</th><th>意味</th></tr>\n      <tr><td>It takes 人 時間 to do</td><td>人が〜するのに…（時間）かかる</td></tr>\n      <tr><td>It is 形容詞 for / of A to do</td><td>Aが〜することは…だ</td></tr>\n      <tr><td>It seems / appears that 〜</td><td>〜のようだ</td></tr>\n      <tr><td>It is said / believed that 〜</td><td>〜と言われている／信じられている</td></tr>\n      <tr><td>It turns out that 〜</td><td>〜だとわかる</td></tr>\n      <tr><td>It goes without saying that 〜</td><td>〜は言うまでもない</td></tr>\n      <tr><td>It occurs to 人 that 〜</td><td>人に〜という考えが浮かぶ</td></tr>\n      <tr><td>It is no use -ing</td><td>〜しても無駄だ</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It takes</mark> me an hour <mark>to get</mark> to school.</p><p class=\"ja\">私が学校に着くまで、1時間かかる。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It turned out that</mark> he was right.</p><p class=\"ja\">結局、彼が正しいとわかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>It は仮の主語</b>。<b>It is said that S V ＝ S is said to V</b>（Sは〜と言われている）と書き換えられる。</p>",
-  "source": "p-verbs.html#vs-it-pattern"
+  "source": "p-verbs.html#vs-it-pattern",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVOO",
+    "parts": [
+     "S:It",
+     "V:takes",
+     "O:me",
+     "O:an hour",
+     "S:to get to school."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "turn out"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:It",
+     "V:turned out",
+     "S:that he was right."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -439,7 +2277,45 @@
   "id": "vs-there",
   "title": "There 構文（存在・出現）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>There ＋ be / seem / remain / exist ＋ 名詞</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>There remains</mark> a lot to be done.</p><p class=\"ja\">やるべきことがたくさん残っている。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>There seems to be</mark> a mistake.</p><p class=\"ja\">間違いがあるようだ。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>There is no telling</mark> what will happen.</p><p class=\"ja\">何が起こるかは、わからない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>There が主語の位置にあるが、本当の主語は後ろの名詞</b>。<b>There is no -ing ＝ 〜することはできない</b>。</p>",
-  "source": "p-verbs.html#vs-there"
+  "source": "p-verbs.html#vs-there",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "remain"
+    ],
+    "form": "特殊",
+    "parts": [
+     "X:There",
+     "V:remains",
+     "S:a lot to be done."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "seem"
+    ],
+    "form": "特殊",
+    "parts": [
+     "X:There",
+     "V:seems to be",
+     "S:a mistake."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "X:There",
+     "V:is",
+     "S:no telling what will happen."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -447,7 +2323,21 @@
   "id": "vs-phrasal",
   "title": "群動詞（句動詞）の見抜き方",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>動詞 ＋ 副詞・前置詞</b>で、意味が変わる。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>群動詞</th><th>意味</th></tr>\n      <tr><td>look for / look after / look into</td><td>探す／世話をする／調べる</td></tr>\n      <tr><td>put off / put up with</td><td>延期する／我慢する</td></tr>\n      <tr><td>carry out / make up for</td><td>実行する／埋め合わせる</td></tr>\n      <tr><td>take after / come up with</td><td>似ている／思いつく</td></tr>\n      <tr><td>run out of / catch up with</td><td>使い果たす／追いつく</td></tr>\n      <tr><td>come across / look up to</td><td>偶然出会う／尊敬する</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">The committee <mark>looked into</mark> the matter.</p><p class=\"ja\">委員会はその件を調べた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>直訳せず、かたまりで意味を覚える</b>。<b>動詞＋副詞型</b>（put off, carry out, look up）で目的語が代名詞のときは<b>動詞＋代名詞＋副詞</b>の語順（put it off）。<b>動詞＋前置詞型</b>（look for, look after, look into）は<b>look for it</b> のまま。</p>",
-  "source": "p-verbs.html#vs-phrasal"
+  "source": "p-verbs.html#vs-phrasal",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "look into"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The committee",
+     "V:looked into",
+     "O:the matter."
+    ]
+   }
+  ]
  },
  {
   "chapter": "動詞の型・語法",
@@ -455,7 +2345,59 @@
   "id": "vs-tense",
   "title": "時制の使い分け（過去完了・現在完了進行・時制の一致）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞の形が、<b>いつのことか</b>を決める。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>By the time</mark> I arrived, the meeting <mark>had already started</mark>.</p><p class=\"ja\">私が着いたときには、会議はもう始まっていた。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>have been waiting</mark> for an hour.</p><p class=\"ja\">私は1時間ずっと待っている。</p></div>\n    <div class=\"ex\"><p class=\"en\">She said that she <mark>was</mark> tired.</p><p class=\"ja\">彼女は疲れていると言った。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>過去完了 ＝ 過去のある時点より前</b>、<b>現在完了進行 ＝ ずっと〜している</b>。<b>時制の一致</b>：主節が過去なら、従属節の「現在」は過去に、「過去」は過去完了になる。<b>不変の真理・現在も続く事実・歴史的事実</b>は、時制の一致を受けない（He said that the earth goes round the sun.）。</p>",
-  "source": "p-verbs.html#vs-tense"
+  "source": "p-verbs.html#vs-tense",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "start"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:By the time I arrived,",
+     "S:the meeting",
+     "V:had",
+     "M:already",
+     "V:started."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "wait"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:have been waiting",
+     "M:for an hour."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:said",
+     "O:that she was tired."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:said",
+     "O:that the earth goes round the sun."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -463,7 +2405,36 @@
   "id": "vb-sub-inf",
   "title": "不定詞の意味上の主語（for A to do / of A to do）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>to 不定詞の前に <b>for A</b> または <b>of A</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">It is important <mark>for students to read</mark> carefully.</p><p class=\"ja\">学生が注意深く読むことは大切だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">It is kind <mark>of you to help</mark> me.</p><p class=\"ja\">私を助けてくれるとは、あなたは親切だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>for A to do ＝ A が〜すること</b>。<b>人の性質を表す形容詞</b>（kind, wise, careless, polite, rude, foolish）のときは <b>of A</b>。</p>",
-  "source": "p-verbal.html#vb-sub-inf"
+  "source": "p-verbal.html#vb-sub-inf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:important",
+     "S:for students to read carefully."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:kind",
+     "M:of you",
+     "S:to help me."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -471,7 +2442,45 @@
   "id": "vb-perf-inf",
   "title": "完了不定詞（to have p.p.）と受動（to be p.p.）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>to の後ろが <b>have p.p.</b> または <b>be p.p.</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">He seems <mark>to have made</mark> a mistake.</p><p class=\"ja\">彼は間違えたようだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">She is said <mark>to have been</mark> a singer.</p><p class=\"ja\">彼女は昔、歌手だったと言われている。</p></div>\n    <div class=\"ex\"><p class=\"en\">This problem is <mark>to be solved</mark> soon.</p><p class=\"ja\">この問題はまもなく解決されることになっている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>to have p.p.</b> は、<b>主節の動詞より前</b>の出来事。<b>seem / appear / be said / be believed ＋ to 不定詞</b>の形で多い。</p>",
-  "source": "p-verbal.html#vb-perf-inf"
+  "source": "p-verbal.html#vb-perf-inf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "seem"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:seems",
+     "C:to have made a mistake."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is said",
+     "C:to have been a singer."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "solve"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:This problem",
+     "V:is to be solved",
+     "M:soon."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -479,7 +2488,71 @@
   "id": "vb-be-to",
   "title": "be to 構文（予定・義務・可能・運命・意図）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>be 動詞のあとに <b>to 不定詞</b>が続く（受動態や進行形ではない）。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>意味</th><th>例</th></tr>\n      <tr><td>予定（〜することになっている）</td><td>The meeting <b>is to</b> be held next week.</td></tr>\n      <tr><td>義務・命令（〜すべきだ）</td><td>You <b>are to</b> finish it today.</td></tr>\n      <tr><td>可能（〜できる）※否定文が多い</td><td>Not a star <b>was to</b> be seen.</td></tr>\n      <tr><td>運命（〜する運命だ）</td><td>He <b>was never to</b> see his home again.</td></tr>\n      <tr><td>意図（〜するつもりなら）※if節内</td><td><b>If you are to</b> succeed, you must work hard.</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>文脈で意味を決める</b>。if 節の中なら意図、過去形で<b>never</b>があれば運命が多い。</p>",
-  "source": "p-verbal.html#vb-be-to"
+  "source": "p-verbal.html#vb-be-to",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "hold"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:The meeting",
+     "V:is to be held",
+     "M:next week."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "finish"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:are to finish",
+     "O:it",
+     "M:today."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "see"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:Not a star",
+     "V:was to be seen."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:was never to see",
+     "O:his home",
+     "M:again."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "work"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If you are to succeed,",
+     "S:you",
+     "V:must work",
+     "M:hard."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -487,7 +2560,22 @@
   "id": "vb-indep-inf",
   "title": "独立不定詞（文全体にかかる慣用表現）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭・文中の <b>to 〜</b> が、文全体を修飾する。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>to tell the truth</td><td>実を言うと</td></tr>\n      <tr><td>to be honest / to be frank</td><td>正直に言うと</td></tr>\n      <tr><td>to begin with</td><td>まず第一に</td></tr>\n      <tr><td>needless to say</td><td>言うまでもなく</td></tr>\n      <tr><td>so to speak</td><td>いわば</td></tr>\n      <tr><td>to make matters worse</td><td>さらに悪いことに</td></tr>\n      <tr><td>not to mention 〜</td><td>〜は言うまでもなく</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\"><mark>To be honest</mark>, I didn't like the plan.</p><p class=\"ja\">正直に言うと、私はその計画が好きではなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：決まった形なので、<b>かたまりで覚える</b>。構造を分析せず、訳をあてはめれば足りる。</p>",
-  "source": "p-verbal.html#vb-indep-inf"
+  "source": "p-verbal.html#vb-indep-inf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:To be honest,",
+     "S:I",
+     "V:didn't like",
+     "O:the plan."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -495,7 +2583,45 @@
   "id": "vb-too-enough",
   "title": "too ... to / ... enough to",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>too ＋形容詞・副詞 ＋ to do</b>、<b>形容詞 ＋ enough ＋ to do</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">She is <mark>too young to travel</mark> alone.</p><p class=\"ja\">彼女は若すぎて、1人で旅行できない。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>old enough to vote</mark>.</p><p class=\"ja\">彼は投票できる年齢だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">He was <mark>kind enough to help</mark> me.</p><p class=\"ja\">彼は親切にも私を助けてくれた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>too ... to ＝ 「〜すぎて…できない」</b>（否定的）。<b>enough to ＝ 「…するのに十分〜」</b>。<b>too ... for A to do</b> で意味上の主語を示す。</p>\n    <p class=\"warn\"><b>注意</b>：<b>only too 〜</b>（とても〜だ）、<b>cannot ... too 〜</b>（いくら〜しても…しすぎない）と混同しない。<b>too heavy for me to carry</b> のように、to 不定詞の目的語が主語と同じものなら、it は入れない（× to carry it）。<b>so ... as to</b> は<a href=\"#cl-result\">結果・程度</a>を参照。</p>",
-  "source": "p-verbal.html#vb-too-enough"
+  "source": "p-verbal.html#vb-too-enough",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:too young to travel alone."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:old enough to vote."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:was",
+     "C:kind enough to help me."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -503,7 +2629,47 @@
   "id": "vb-purpose-result",
   "title": "目的・結果の不定詞",
   "body": "<div class=\"focus\"><b>着眼点</b><span>to 不定詞が<b>「〜するために」</b>か<b>「その結果〜」</b>かを決める。</span></div>\n    <div class=\"ex\"><p class=\"en\">He studied hard <mark>in order to pass</mark> the exam.</p><p class=\"ja\">彼は試験に合格するために、熱心に勉強した。</p></div>\n    <div class=\"ex\"><p class=\"en\">She grew up <mark>to be</mark> a doctor.</p><p class=\"ja\">彼女は成長して医者になった。</p></div>\n    <div class=\"ex\"><p class=\"en\">He rushed to the station, <mark>only to find</mark> the train gone.</p><p class=\"ja\">彼は駅へ急いだが、電車はもう出たあとだった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>in order to / so as to ＝ 目的</b>（否定は in order not to / so as not to）。<b>grow up to / live to / only to / never to ＝ 結果</b>（〜して、その結果…）。</p>",
-  "source": "p-verbal.html#vb-purpose-result"
+  "source": "p-verbal.html#vb-purpose-result",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "study"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:studied",
+     "M:hard",
+     "M:in order to pass the exam."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "grow"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:grew up",
+     "M:to be a doctor."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "rush"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:rushed",
+     "M:to the station,",
+     "M:only to find the train gone."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -511,7 +2677,57 @@
   "id": "vb-bare-inf",
   "title": "原形不定詞を使う慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>to のない不定詞</b>（原形）を後ろにとる表現。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味・例</th></tr>\n      <tr><td>had better do</td><td>〜したほうがよい：You had better see a doctor.</td></tr>\n      <tr><td>would rather do (than do)</td><td>むしろ〜したい：I would rather stay home.</td></tr>\n      <tr><td>do nothing but do</td><td>〜ばかりする：He did nothing but complain.</td></tr>\n      <tr><td>cannot but do</td><td>〜せざるをえない：I cannot but admire her.</td></tr>\n      <tr><td>help O (to) do</td><td>Oが〜するのを助ける</td></tr>\n      <tr><td>Why not do 〜?</td><td>〜したらどうか</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>助動詞的な表現の後ろは原形</b>（to を入れない）。ただし <b>help O (to) do</b> は、to があってもなくてもよい。</p>",
-  "source": "p-verbal.html#vb-bare-inf"
+  "source": "p-verbal.html#vb-bare-inf",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:had better see",
+     "O:a doctor."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:would rather stay",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "do"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:did",
+     "O:nothing but complain."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "admire"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:cannot but admire",
+     "O:her."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -519,7 +2735,34 @@
   "id": "vb-substitute-inf",
   "title": "代不定詞と、不定詞の否定",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文の最後が <b>to だけ</b>になっている、または <b>not to do</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">You may go if you <mark>want to</mark>.</p><p class=\"ja\">行きたければ、行ってもよい。（to の後ろの go が省略）</p></div>\n    <div class=\"ex\"><p class=\"en\">He told me <mark>not to be</mark> late.</p><p class=\"ja\">彼は私に遅れないようにと言った。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>to だけが残る</b>のは、同じ動詞の繰り返しを避けているから（代不定詞）。<b>否定は to の直前</b>に not / never を置く。</p>",
-  "source": "p-verbal.html#vb-substitute-inf"
+  "source": "p-verbal.html#vb-substitute-inf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:You",
+     "V:may go",
+     "M:if you want to."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "tell"
+    ],
+    "form": "SVOC",
+    "parts": [
+     "S:He",
+     "V:told",
+     "O:me",
+     "C:not to be late."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -527,7 +2770,45 @@
   "id": "vb-gerund-subj",
   "title": "動名詞の意味上の主語・否定・完了",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動名詞の<b>前</b>や<b>形</b>に、追加の情報がある。</span></div>\n    <div class=\"ex\"><p class=\"en\">I don't mind <mark>his staying</mark> here.</p><p class=\"ja\">彼がここにいても構わない。</p></div>\n    <div class=\"ex\"><p class=\"en\">She is proud of <mark>having won</mark> the prize.</p><p class=\"ja\">彼女はその賞を取ったことを誇りに思っている。</p></div>\n    <div class=\"ex\"><p class=\"en\">He regrets <mark>not having studied</mark> harder.</p><p class=\"ja\">彼はもっと勉強しなかったことを後悔している。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>所有格（his）／目的格（him）</b>が意味上の主語。<b>having p.p.</b> は主節より前のこと。<b>否定は not ＋ -ing</b>。</p>",
-  "source": "p-verbal.html#vb-gerund-subj"
+  "source": "p-verbal.html#vb-gerund-subj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "mind"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:don't mind",
+     "O:his staying here."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:proud of having won the prize."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "regret"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:regrets",
+     "O:not having studied harder."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -535,7 +2816,21 @@
   "id": "vb-gerund-idioms",
   "title": "動名詞を使う慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>前置詞の to ＋ -ing</b> や、決まった型に注目。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>It is no use -ing</td><td>〜しても無駄だ</td></tr>\n      <tr><td>be worth -ing</td><td>〜する価値がある</td></tr>\n      <tr><td>cannot help -ing</td><td>〜せずにはいられない</td></tr>\n      <tr><td>feel like -ing</td><td>〜したい気がする</td></tr>\n      <tr><td>look forward to -ing</td><td>〜を楽しみに待つ</td></tr>\n      <tr><td>be used to -ing</td><td>〜に慣れている</td></tr>\n      <tr><td>object to -ing</td><td>〜に反対する</td></tr>\n      <tr><td>when it comes to -ing</td><td>〜のことになると</td></tr>\n      <tr><td>on -ing</td><td>〜するとすぐに</td></tr>\n      <tr><td>There is no -ing</td><td>〜することはできない</td></tr>\n      <tr><td>be busy -ing</td><td>〜するのに忙しい</td></tr>\n      <tr><td>spend 時間 -ing</td><td>〜して時間を過ごす</td></tr>\n      <tr><td>keep / stop / prevent A from -ing</td><td>Aが〜するのを妨げる</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">This book is <mark>worth reading</mark> twice.</p><p class=\"ja\">この本は2回読む価値がある。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>この to は前置詞</b>（look forward to, be used to, object to）。だから後ろは動名詞。to 不定詞との見分けがポイント。</p>\n    <p class=\"warn\"><b>注意</b>：<b>used to do（以前は〜した）</b>と<b>be used to -ing（〜に慣れている）</b>を混同しない。</p>",
-  "source": "p-verbal.html#vb-gerund-idioms"
+  "source": "p-verbal.html#vb-gerund-idioms",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This book",
+     "V:is",
+     "C:worth reading twice."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -543,7 +2838,35 @@
   "id": "vb-participle-basic",
   "title": "分詞構文の基本",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭（または文中）の <b>-ing ＋語句 ,</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Walking along the street</mark>, I met an old friend.</p><p class=\"ja\">通りを歩いていると、旧友に会った。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Not knowing what to do</mark>, she asked for help.</p><p class=\"ja\">どうしたらよいかわからなかったので、彼女は助けを求めた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>意味上の主語は、主節の主語</b>。訳は<b>時（〜して・〜しながら）・理由・付帯状況・条件・譲歩</b>のうち、文脈で決める。接続詞を補って読むとわかりやすい。</p>",
-  "source": "p-verbal.html#vb-participle-basic"
+  "source": "p-verbal.html#vb-participle-basic",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "meet"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Walking along the street,",
+     "S:I",
+     "V:met",
+     "O:an old friend."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "ask"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Not knowing what to do,",
+     "S:she",
+     "V:asked",
+     "M:for help."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -551,7 +2874,48 @@
   "id": "vb-participle-perf-pass",
   "title": "完了・受動の分詞構文",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>Having p.p.</b> または <b>(Being) p.p.</b> で始まる。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Having finished</mark> the work, he went home.</p><p class=\"ja\">仕事を終えてから、彼は帰宅した。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>(Being) written</mark> in simple English, the book is easy to read.</p><p class=\"ja\">やさしい英語で書かれているので、その本は読みやすい。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Seen from the sky</mark>, the island looks like a heart.</p><p class=\"ja\">空から見ると、その島はハートの形に見える。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>Having p.p. ＝ 主節より前の出来事</b>。<b>Being は省略される</b>ことが多く、文頭が p.p. のときは<b>「〜されて」</b>の受動の分詞構文。</p>",
-  "source": "p-verbal.html#vb-participle-perf-pass"
+  "source": "p-verbal.html#vb-participle-perf-pass",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Having finished the work,",
+     "S:he",
+     "V:went",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:(Being) written in simple English,",
+     "S:the book",
+     "V:is",
+     "C:easy to read."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:Seen from the sky,",
+     "S:the island",
+     "V:looks",
+     "C:like a heart."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -559,7 +2923,35 @@
   "id": "vb-absolute",
   "title": "独立分詞構文（主語が主節と違う）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>分詞の<b>前に、別の主語</b>がついている。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Weather permitting</mark>, we will go camping.</p><p class=\"ja\">天気が良ければ、私たちはキャンプに行く。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It being Sunday</mark>, the shop was closed.</p><p class=\"ja\">日曜日だったので、店は閉まっていた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：分詞の主語が主節と違うときは、<b>分詞の前に主語を置く</b>。<b>Weather permitting ＝ If the weather permits</b>のような定型もある。</p>",
-  "source": "p-verbal.html#vb-absolute"
+  "source": "p-verbal.html#vb-absolute",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Weather permitting,",
+     "S:we",
+     "V:will go",
+     "M:camping."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:It being Sunday,",
+     "S:the shop",
+     "V:was",
+     "C:closed."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -567,7 +2959,46 @@
   "id": "vb-with-oc",
   "title": "with ＋ O ＋ C（付帯状況）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>with ＋ 名詞 ＋ 分詞・形容詞・副詞・前置詞句</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">She was sitting <mark>with her legs crossed</mark>.</p><p class=\"ja\">彼女は脚を組んで座っていた。</p></div>\n    <div class=\"ex\"><p class=\"en\">He listened <mark>with his eyes closed</mark>.</p><p class=\"ja\">彼は目を閉じて聞いていた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>With the sun rising</mark>, the birds began to sing.</p><p class=\"ja\">太陽が昇る中、鳥たちが鳴き始めた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜しながら」「〜のままで」</b>。O と C は<b>主語と述語の関係</b>：C が -ing なら「〜している」、p.p. なら「〜されて」。</p>",
-  "source": "p-verbal.html#vb-with-oc"
+  "source": "p-verbal.html#vb-with-oc",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "sit"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:was sitting",
+     "M:with her legs crossed."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "listen"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:listened",
+     "M:with his eyes closed."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "begin"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:With the sun rising,",
+     "S:the birds",
+     "V:began",
+     "O:to sing."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -575,7 +3006,22 @@
   "id": "vb-participle-idiom",
   "title": "分詞構文の慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span>主語が決まっておらず、<b>文全体を修飾する</b>表現。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>generally speaking</td><td>一般的に言えば</td></tr>\n      <tr><td>judging from 〜</td><td>〜から判断すると</td></tr>\n      <tr><td>considering 〜 / given 〜</td><td>〜を考えると</td></tr>\n      <tr><td>speaking of 〜</td><td>〜といえば</td></tr>\n      <tr><td>taking 〜 into account</td><td>〜を考慮に入れると</td></tr>\n      <tr><td>providing / provided (that) 〜</td><td>もし〜ならば</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Judging from</mark> the look of the sky, it will rain soon.</p><p class=\"ja\">空模様から判断すると、まもなく雨が降る。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：主語との関係を考えずに、<b>かたまりで訳す</b>。</p>",
-  "source": "p-verbal.html#vb-participle-idiom"
+  "source": "p-verbal.html#vb-participle-idiom",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "rain"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Judging from the look of the sky,",
+     "S:it",
+     "V:will rain",
+     "M:soon."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -583,7 +3029,35 @@
   "id": "vb-conj-participle",
   "title": "接続詞つきの分詞構文",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>when / while / if / though ＋ -ing / p.p.</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>While walking</mark> in the park, I found a wallet.</p><p class=\"ja\">公園を歩いていて、財布を見つけた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>When asked</mark> about the plan, he refused to answer.</p><p class=\"ja\">その計画について聞かれたとき、彼は答えるのを断った。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：意味をはっきりさせるため、接続詞が残っている。<b>接続詞＋（S be）の省略</b>と考えてもよい。主語は、主節の主語と同じ。</p>",
-  "source": "p-verbal.html#vb-conj-participle"
+  "source": "p-verbal.html#vb-conj-participle",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "find"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:While walking in the park,",
+     "S:I",
+     "V:found",
+     "O:a wallet."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "refuse"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:When asked about the plan,",
+     "S:he",
+     "V:refused",
+     "O:to answer."
+    ]
+   }
+  ]
  },
  {
   "chapter": "準動詞（不定詞・動名詞・分詞）",
@@ -591,7 +3065,33 @@
   "id": "vb-participle-adj",
   "title": "感情を表す分詞形容詞（interesting / interested）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>-ing</b> と <b>p.p.</b> で、意味が逆になる。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>-ing（〜させる）</th><th>p.p.（〜させられる＝感じる）</th></tr>\n      <tr><td>exciting（わくわくさせる）</td><td>excited（わくわくしている）</td></tr>\n      <tr><td>boring（退屈させる）</td><td>bored（退屈している）</td></tr>\n      <tr><td>surprising（驚くべき）</td><td>surprised（驚いた）</td></tr>\n      <tr><td>tiring（疲れさせる）</td><td>tired（疲れた）</td></tr>\n      <tr><td>disappointing（がっかりさせる）</td><td>disappointed（がっかりした）</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">The result was <mark>surprising</mark>.</p><p class=\"ja\">その結果は驚くべきものだった。</p></div>\n    <div class=\"ex\"><p class=\"en\">I was <mark>surprised</mark> at the result.</p><p class=\"ja\">私はその結果に驚いた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>感情を「与える」側（もの・こと）が -ing、「受ける」側（人）が p.p.</b>。主語が人か、ものかで決める。</p>",
-  "source": "p-verbal.html#vb-participle-adj"
+  "source": "p-verbal.html#vb-participle-adj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The result",
+     "V:was",
+     "C:surprising."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:I",
+     "V:was",
+     "C:surprised at the result."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -599,7 +3099,21 @@
   "id": "md-rel-basic",
   "title": "関係代名詞（主格・目的格・所有格）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の<b>後ろに何が欠けているか</b>を見る。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>格</th><th>後ろの形</th><th>例</th></tr>\n      <tr><td>主格 who / which / that</td><td><b>主語が欠けている</b></td><td>the student <b>who</b> won the prize</td></tr>\n      <tr><td>目的格 whom / which / that</td><td><b>目的語が欠けている</b></td><td>the book <b>which</b> I bought</td></tr>\n      <tr><td>所有格 whose</td><td><b>名詞</b>が続く（〜の）</td><td>the man <b>whose</b> car was stolen</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：先行詞が<b>人なら who、ものなら which</b>（that はどちらにも使える）。関係詞節の中で、関係詞が S・O・所有のどれをしているかを決める。</p>",
-  "source": "p-modifier.html#md-rel-basic"
+  "source": "p-modifier.html#md-rel-basic",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The student who won the prize",
+     "V:is",
+     "C:my friend."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -607,7 +3121,46 @@
   "id": "md-prep-rel",
   "title": "前置詞＋関係代名詞（in which / with whom）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の<b>前に前置詞</b>があるとき、後ろは<b>完全な文</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">This is the house <mark>in which</mark> he was born.</p><p class=\"ja\">これは彼が生まれた家だ。（＝ the house which he was born in）</p></div>\n    <div class=\"ex\"><p class=\"en\">The people <mark>with whom</mark> I work are kind.</p><p class=\"ja\">私が一緒に働いている人たちは親切だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">There were fifty students, <mark>most of whom</mark> passed the exam.</p><p class=\"ja\">50人の学生がいて、そのほとんどが試験に合格した。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：前置詞は、関係詞節の動詞・名詞との結びつきで決まる（born <b>in</b> / work <b>with</b>）。<b>some / most / all / none of whom（which）</b>は「そのうちの〜」。</p>\n    <p class=\"warn\"><b>注意</b>：前置詞の直後に <b>that は置けない</b>（× in that）。人なら whom、ものなら which。</p>",
-  "source": "p-modifier.html#md-prep-rel"
+  "source": "p-modifier.html#md-prep-rel",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the house in which he was born."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The people with whom I work",
+     "V:are",
+     "C:kind."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:There",
+     "V:were",
+     "S:fifty students,",
+     "M:most of whom passed the exam."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -615,7 +3168,45 @@
   "id": "md-rel-adverb",
   "title": "関係副詞（where / when / why / how）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>先行詞が場所・時・理由・方法で、関係詞の後ろが<b>完全な文</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">This is the town <mark>where</mark> I grew up.</p><p class=\"ja\">ここは私が育った町だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">I remember the day <mark>when</mark> we first met.</p><p class=\"ja\">私たちが初めて会った日を覚えている。</p></div>\n    <div class=\"ex\"><p class=\"en\">That is <mark>why</mark> he was late.</p><p class=\"ja\">そういうわけで、彼は遅れたのだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>That is why 〜 ＝ それが〜の理由だ（結果を述べる）</b>、<b>That is because 〜 ＝ それは〜だからだ（理由を述べる）</b>。「理由」と「結果」の向きに注意。</p>\n    <p class=\"warn\"><b>注意</b>：<b>the reason why</b> は正しい形で、why は省略もできる（the reason he left）。<b>the way how は不可</b>で、<b>the way（か how のどちらか一方）</b>にする。また、先行詞が場所でも、<b>後ろが不完全なら関係代名詞 which</b>（the town which I visited）。</p>",
-  "source": "p-modifier.html#md-rel-adverb"
+  "source": "p-modifier.html#md-rel-adverb",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the town where I grew up."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "remember"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:remember",
+     "O:the day when we first met."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:That",
+     "V:is",
+     "C:why he was late."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -623,7 +3214,45 @@
   "id": "md-rel-omit",
   "title": "関係詞の省略",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>名詞の後ろに S＋V が続いている</b>形。</span></div>\n    <div class=\"ex\"><p class=\"en\">The book <mark>(that) I read yesterday</mark> was interesting.</p><p class=\"ja\">私が昨日読んだ本はおもしろかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">The girl <mark>(who is) standing there</mark> is my sister.</p><p class=\"ja\">そこに立っている女の子は私の妹だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>目的格の関係詞</b>は省略できる。名詞が2つ並んだら（the book I read）、間に関係詞を補う。「関係詞＋be」も省略され、分詞や形容詞句の後置修飾になる。</p>\n    <p class=\"warn\"><b>注意</b>：<b>主格の関係代名詞は、ふつう省略しない</b>（× The man lives next door is a doctor. ○ The man <b>who</b> lives next door is a doctor.）。ただし<a href=\"#md-chain-rel\">連鎖関係詞節</a>（the man I think is honest）は、I think を挟むので省略できる。</p>",
-  "source": "p-modifier.html#md-rel-omit"
+  "source": "p-modifier.html#md-rel-omit",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The book (that) I read yesterday",
+     "V:was",
+     "C:interesting."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The girl (who is) standing there",
+     "V:is",
+     "C:my sister."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The man who lives next door",
+     "V:is",
+     "C:a doctor."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -631,7 +3260,35 @@
   "id": "md-nonrestrictive",
   "title": "非制限用法（コンマ＋関係詞）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の<b>前にコンマ</b>がある。</span></div>\n    <div class=\"ex\"><p class=\"en\">My brother, <mark>who lives in Osaka</mark>, is a doctor.</p><p class=\"ja\">私の兄は大阪に住んでいて、医者をしている。</p></div>\n    <div class=\"ex\"><p class=\"en\">He said nothing, <mark>which</mark> made her angry.</p><p class=\"ja\">彼は何も言わず、そのことが彼女を怒らせた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：先行詞に<b>あとから補足</b>する。「そして」「〜だが」と後ろに流して訳す。コンマがあると<b>先行詞は1つに決まっている</b>（兄は1人）。<b>, which は前の文全体</b>を受けることもある。</p>\n    <p class=\"warn\"><b>注意</b>：非制限用法では <b>that は使えない</b>。</p>",
-  "source": "p-modifier.html#md-nonrestrictive"
+  "source": "p-modifier.html#md-nonrestrictive",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:My brother,",
+     "M:who lives in Osaka,",
+     "V:is",
+     "C:a doctor."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:said",
+     "O:nothing,",
+     "M:which made her angry."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -639,7 +3296,33 @@
   "id": "md-what",
   "title": "関係代名詞 what（〜するもの・こと）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>先行詞がなく</b>、後ろに何かが欠けている。名詞節をつくる。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>What she said</mark> surprised everyone.</p><p class=\"ja\">彼女が言ったことは、皆を驚かせた。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is <mark>what I wanted</mark>.</p><p class=\"ja\">これが私がほしかったものだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>what ＝ the thing(s) which</b>。名詞節として S・O・C になる。「〜すること／もの」と訳す。</p>",
-  "source": "p-modifier.html#md-what"
+  "source": "p-modifier.html#md-what",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "surprise"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:What she said",
+     "V:surprised",
+     "O:everyone."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:what I wanted."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -647,7 +3330,33 @@
   "id": "md-that-what",
   "title": "that と what の見分け",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の前に<b>先行詞があるか</b>、後ろが<b>完全か欠けているか</b>。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>形</th><th>先行詞</th><th>後ろ</th><th>例</th></tr>\n      <tr><td>関係代名詞 that</td><td>あり</td><td>欠ける</td><td>the thing <b>that</b> he wants</td></tr>\n      <tr><td>接続詞 that</td><td>（なし）</td><td>完全</td><td>I know <b>that</b> he wants it</td></tr>\n      <tr><td>同格の that</td><td>あり（fact / idea / belief など）</td><td>完全</td><td>the fact <b>that</b> he left（<a href=\"#od-appositive\">同格</a>）</td></tr>\n      <tr><td>関係代名詞 what</td><td>なし（含む）</td><td>欠ける</td><td>I know <b>what</b> he wants</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>What は「〜のもの」自体が先行詞</b>を含むので、前に名詞は置かない。後ろの形で迷ったら、「欠けている（→関係詞）」か「完全（→接続詞）」を先に判断する。</p>",
-  "source": "p-modifier.html#md-that-what"
+  "source": "p-modifier.html#md-that-what",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:know",
+     "O:what he wants."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:know",
+     "O:that he wants a bike."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -655,7 +3364,46 @@
   "id": "md-compound-rel",
   "title": "複合関係詞（whatever / whoever / however など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>wh- に <b>-ever</b> がついた語。名詞節と副詞節、両方の働きがある。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>語</th><th>名詞節（〜するものは何でも）</th><th>副詞節（たとえ〜でも）</th></tr>\n      <tr><td>whatever</td><td>何でも</td><td>何が／何を〜しようと</td></tr>\n      <tr><td>whoever</td><td>だれでも</td><td>だれが〜しようと</td></tr>\n      <tr><td>whichever</td><td>どちらでも</td><td>どちらが〜しようと</td></tr>\n      <tr><td>whenever / wherever</td><td>〜するときはいつでも／〜するところはどこでも</td><td>いつ／どこで〜しようと</td></tr>\n      <tr><td>however ＋形容詞・副詞</td><td>—</td><td>どんなに〜でも</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">You can choose <mark>whatever you like</mark>.</p><p class=\"ja\">好きなものは何でも選べる。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Whatever happens</mark>, I will support you.</p><p class=\"ja\">何が起ころうと、私はあなたを支持する。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Whenever I see him</mark>, he is smiling.</p><p class=\"ja\">彼に会うときはいつも、彼は笑っている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：動詞の目的語や主語なら名詞節、<b>コンマで主節に続くなら副詞節（譲歩）</b>。譲歩の意味のときは、no matter ＋ wh- と言い換えられる。<b>whenever / wherever</b> は「〜するときはいつでも」の意味でもよく使う。</p>",
-  "source": "p-modifier.html#md-compound-rel"
+  "source": "p-modifier.html#md-compound-rel",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "choose"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:can choose",
+     "O:whatever you like."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "support"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Whatever happens,",
+     "S:I",
+     "V:will support",
+     "O:you."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "smile"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Whenever I see him,",
+     "S:he",
+     "V:is smiling."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -663,7 +3411,33 @@
   "id": "md-chain-rel",
   "title": "連鎖関係詞節（who I think is 〜）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>関係詞の直後に、<b>I think / he said / we believe</b> のような S＋V が割り込んでいる。</span></div>\n    <div class=\"ex\"><p class=\"en\">He is the man <mark>who</mark> <u>I think</u> <mark>is the best candidate</mark>.</p><p class=\"ja\">彼は、私が最も適任だと思う男性だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">The idea <mark>that</mark> <u>I thought</u> <mark>was impossible</mark> turned out to work.</p><p class=\"ja\">私が不可能だと思っていた案は、うまくいくことがわかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>I think / I thought を外して読む</b>。関係詞（who）は、外した後ろの動詞（is）の主語になる。挿入と同じ処理。</p>\n    <p class=\"warn\"><b>注意</b>：主格なので <b>who</b>。× the man <b>whom</b> I think is honest は誤り（I think を外して考える）。</p>",
-  "source": "p-modifier.html#md-chain-rel"
+  "source": "p-modifier.html#md-chain-rel",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:the man who I think is the best candidate."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "turn out"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The idea that I thought was impossible",
+     "V:turned out",
+     "C:to work."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -671,7 +3445,21 @@
   "id": "md-quasi-rel",
   "title": "疑似関係代名詞（as / than / but）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>such A as 〜</b>、<b>the same A as 〜</b>、<b>as</b> が関係代名詞のように働く形。</span></div>\n    <p class=\"line\"><b>線引き</b>：出題は稀。<b>such A as 〜 ＝ 〜のようなA</b>、<b>the same A as 〜 ＝ 〜と同じA</b>として読めれば十分。<b>as is often the case（よくあることだが）</b>のような慣用句も、そのまま覚える。</p>",
-  "source": "p-modifier.html#md-quasi-rel"
+  "source": "p-modifier.html#md-quasi-rel",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "use"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:We",
+     "V:use",
+     "O:the same textbook as they do."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -679,7 +3467,33 @@
   "id": "md-participle-post",
   "title": "分詞の後置修飾",
   "body": "<div class=\"focus\"><b>着眼点</b><span>名詞のすぐ後ろに <b>-ing / p.p.＋語句</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">The boy <mark>standing there</mark> is my brother.</p><p class=\"ja\">そこに立っている少年は私の弟だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">The language <mark>spoken in Brazil</mark> is Portuguese.</p><p class=\"ja\">ブラジルで話されている言語はポルトガル語だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>関係詞＋be の省略</b>と考える。名詞との関係が<b>「する」なら -ing、「される」なら p.p.</b>。</p>",
-  "source": "p-modifier.html#md-participle-post"
+  "source": "p-modifier.html#md-participle-post",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The boy standing there",
+     "V:is",
+     "C:my brother."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The language spoken in Brazil",
+     "V:is",
+     "C:Portuguese."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -687,7 +3501,46 @@
   "id": "md-adj-post",
   "title": "形容詞の後置修飾",
   "body": "<div class=\"focus\"><b>着眼点</b><span>形容詞が<b>名詞の後ろ</b>に来ている。</span></div>\n    <div class=\"ex\"><p class=\"en\">I want <mark>something cold</mark> to drink.</p><p class=\"ja\">何か冷たい飲み物がほしい。</p></div>\n    <div class=\"ex\"><p class=\"en\">There is <mark>nothing important</mark> in this document.</p><p class=\"ja\">この書類には重要なことは何もない。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is the best solution <mark>possible</mark>.</p><p class=\"ja\">これは可能な限り最善の解決策だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>-thing / -one / -body ＋形容詞</b>、<b>最上級・only ＋ -able / -ible の形容詞</b>は、後ろに置くこともある（the best possible solution のように前に置く形も普通）。形容詞に語句が付くと（a man kind to everyone）後置される。</p>",
-  "source": "p-modifier.html#md-adj-post"
+  "source": "p-modifier.html#md-adj-post",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "want"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:want",
+     "O:something cold to drink."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:There",
+     "V:is",
+     "S:nothing important",
+     "M:in this document."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the best solution possible."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -695,7 +3548,57 @@
   "id": "md-to-adj",
   "title": "名詞を説明する to 不定詞（the first ... to do など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>名詞のあとに <b>to 不定詞</b>。名詞との関係を確かめる。</span></div>\n    <div class=\"ex\"><p class=\"en\">She was <mark>the first woman to win</mark> the prize.</p><p class=\"ja\">彼女は、その賞を取った最初の女性だった。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>the last person to tell</mark> a lie.</p><p class=\"ja\">彼は決して嘘をつくような人ではない。</p></div>\n    <div class=\"ex\"><p class=\"en\">I have <mark>no chance to see</mark> him.</p><p class=\"ja\">私は彼に会う機会がない。</p></div>\n    <div class=\"ex\"><p class=\"en\">I need <mark>a house to live in</mark>.</p><p class=\"ja\">私は住む家が必要だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>the last ... to do ＝ 「最も〜しそうにない（決して〜しない）」</b>。<b>the first / second / only ... to do</b> は、名詞が不定詞の意味上の主語。ability / chance / way などは同格的に説明する。<b>a house to live in / someone to talk with</b> のように、前置詞が後ろに残る形にも注意。</p>",
-  "source": "p-modifier.html#md-to-adj"
+  "source": "p-modifier.html#md-to-adj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:was",
+     "C:the first woman to win the prize."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:the last person to tell a lie."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have",
+     "O:no chance to see him."
+    ]
+   },
+   {
+    "pos": "3",
+    "verbs": [
+     "need"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:need",
+     "O:a house to live in."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -703,7 +3606,34 @@
   "id": "md-prep-phrase",
   "title": "前置詞句が、どこにかかるか",
   "body": "<div class=\"focus\"><b>着眼点</b><span>前置詞句（of 〜 / in 〜 / with 〜）が、<b>名詞</b>と<b>動詞</b>のどちらを修飾するか。</span></div>\n    <div class=\"ex\"><p class=\"en\">He saw the man <mark>with a telescope</mark>.</p><p class=\"ja\">彼は望遠鏡を持った男を見た。／彼は望遠鏡で男を見た。（2通りに読める）</p></div>\n    <div class=\"ex\"><p class=\"en\">The results <mark>of the study</mark> <mark>on sleep</mark> <mark>in older adults</mark> were surprising.</p><p class=\"ja\">高齢者の睡眠に関する研究の結果は、驚くべきものだった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：基本は<b>直前の名詞にかかる</b>が、意味が通らなければ動詞にかかる。<b>前置詞句が連続</b>するときは、それぞれ<b>すぐ前の名詞</b>を修飾していくことが多い。</p>",
-  "source": "p-modifier.html#md-prep-phrase"
+  "source": "p-modifier.html#md-prep-phrase",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:saw",
+     "O:the man",
+     "M:with a telescope."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The results of the study on sleep in older adults",
+     "V:were",
+     "C:surprising."
+    ]
+   }
+  ]
  },
  {
   "chapter": "修飾（関係詞・後置修飾）",
@@ -711,7 +3641,33 @@
   "id": "md-noun-construction",
   "title": "名詞構文（名詞を動詞に戻して訳す）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>動詞から作られた名詞（destruction, arrival, decision など）が主語になっている。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>His arrival</mark> surprised us.</p><p class=\"ja\">彼が到着したことが、私たちを驚かせた。→ 彼が着いたので、私たちは驚いた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>The destruction of the city by the enemy</mark> shocked the world.</p><p class=\"ja\">敵が街を破壊したことが、世界に衝撃を与えた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：名詞を<b>動詞に戻し</b>て訳す。<b>他動詞から作られた名詞</b>（destruction など）では of ＝ 目的語、by ＝ 主語。<b>自動詞から作られた名詞</b>（arrival, growth など）では of ＝ 主語（the arrival of the train ＝ 列車が到着すること）。無生物主語の文と同じく、副詞的に訳すと自然になる。</p>",
-  "source": "p-modifier.html#md-noun-construction"
+  "source": "p-modifier.html#md-noun-construction",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "surprise"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:His arrival",
+     "V:surprised",
+     "O:us."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "shock"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:The destruction of the city by the enemy",
+     "V:shocked",
+     "O:the world."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -719,7 +3675,47 @@
   "id": "cl-noun-that",
   "title": "名詞節をつくる that",
   "body": "<div class=\"focus\"><b>着眼点</b><span>that 節が、<b>S・O・C</b>、または<b>形容詞のあと</b>（感情の原因）になっているか。</span></div>\n    <div class=\"ex\"><p class=\"en\">It is true <mark>that he made a mistake</mark>.</p><p class=\"ja\">彼が間違えたのは本当だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">The problem is <mark>that we have no time</mark>.</p><p class=\"ja\">問題は、時間がないことだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">I was surprised <mark>that she came</mark>.</p><p class=\"ja\">彼女が来たことに驚いた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：that 節は<b>「〜ということ」</b>。動詞の目的語のときは that を省略できる。<b>主語・同格の that は省略しにくい</b>。</p>\n    <p class=\"warn\"><b>注意</b>：前置詞の直後に that 節は置けない（例外は <b>in that 〜／except that 〜</b>）。</p>",
-  "source": "p-clause.html#cl-noun-that"
+  "source": "p-clause.html#cl-noun-that",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:true",
+     "S:that he made a mistake."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The problem",
+     "V:is",
+     "C:that we have no time."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:I",
+     "V:was",
+     "C:surprised",
+     "M:that she came."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -727,7 +3723,33 @@
   "id": "cl-whether-if",
   "title": "whether / if（〜かどうか）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>whether / if</b> が「〜かどうか」の名詞節を導く。</span></div>\n    <div class=\"ex\"><p class=\"en\">I don't know <mark>whether he will come (or not)</mark>.</p><p class=\"ja\">彼が来るかどうかわからない。</p></div>\n    <div class=\"ex\"><p class=\"en\">The question is <mark>whether this plan is realistic</mark>.</p><p class=\"ja\">問題は、この計画が現実的かどうかだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>whether</b> は主語・補語・前置詞の目的語にもなれる。<b>if は主に動詞の目的語</b>（文頭の主語、前置詞の直後、if ... or not の形では使えない）。名詞節の中は、未来なら will を使う。</p>\n    <p class=\"warn\"><b>注意</b>：副詞節の if（もし〜なら）と混同しない。<b>if の節に未来の will がある</b>なら、名詞節（かどうか）の目安になる（ただし If you will wait here のような、意志・丁寧の will は副詞節）。</p>",
-  "source": "p-clause.html#cl-whether-if"
+  "source": "p-clause.html#cl-whether-if",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "know"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:don't know",
+     "O:whether he will come (or not)."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The question",
+     "V:is",
+     "C:whether this plan is realistic."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -735,7 +3757,33 @@
   "id": "cl-indirect-question",
   "title": "間接疑問（疑問詞節）の語順と役割",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>疑問詞＋S＋V</b>が、文の一部になっている。</span></div>\n    <div class=\"ex\"><p class=\"en\">I wonder <mark>why he left so early</mark>.</p><p class=\"ja\">彼はなぜそんなに早く帰ったのだろうか。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>How we behave</mark> matters more than <mark>what we say</mark>.</p><p class=\"ja\">私たちがどう行動するかは、何を言うかよりも重要だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：名詞節として、<b>S・O・C・前置詞の目的語</b>になる。節の中は S V の語順。文頭にあれば主語、動詞の後ろなら目的語。</p>",
-  "source": "p-clause.html#cl-indirect-question"
+  "source": "p-clause.html#cl-indirect-question",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "wonder"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:wonder",
+     "O:why he left so early."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "matter"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:How we behave",
+     "V:matters",
+     "M:more than what we say."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -743,7 +3791,35 @@
   "id": "cl-time-cond-present",
   "title": "時・条件の副詞節では、未来を現在形で表す",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>when / if / as soon as / before / after / unless</b> の節の中の動詞。</span></div>\n    <div class=\"ex\"><p class=\"en\">I will call you <mark>when I arrive</mark>.</p><p class=\"ja\">着いたら電話する。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If it rains tomorrow</mark>, we will stay home.</p><p class=\"ja\">もし明日雨が降ったら、家にいる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：未来の内容でも、<b>時・条件の副詞節では現在形</b>を使う（× when I will arrive）。</p>\n    <p class=\"warn\"><b>注意</b>：名詞節では未来を will で表す：I don't know <b>when he will arrive</b>.（いつ着くかわからない）。</p>",
-  "source": "p-clause.html#cl-time-cond-present"
+  "source": "p-clause.html#cl-time-cond-present",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "call"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:will call",
+     "O:you",
+     "M:when I arrive."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If it rains tomorrow,",
+     "S:we",
+     "V:will stay",
+     "M:home."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -751,7 +3827,35 @@
   "id": "cl-time-conj",
   "title": "時を表す接続表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>by the time / every time / the moment / as soon as / once / until</b> などの意味の違い。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>by the time 〜</td><td>〜するまでには</td></tr>\n      <tr><td>every time / each time 〜</td><td>〜するたびに</td></tr>\n      <tr><td>the moment / the instant / the minute 〜</td><td>〜するとすぐに（名詞が接続詞の働き）</td></tr>\n      <tr><td>as soon as 〜</td><td>〜するとすぐに</td></tr>\n      <tr><td>once 〜</td><td>いったん〜すると</td></tr>\n      <tr><td>until / till 〜</td><td>〜するまで（ずっと）</td></tr>\n      <tr><td>since 〜</td><td>〜して以来</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\"><mark>By the time</mark> we arrived, the movie had already started.</p><p class=\"ja\">私たちが着くまでには、映画はもう始まっていた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>The moment</mark> she saw him, she smiled.</p><p class=\"ja\">彼女は彼を見るとすぐに、微笑んだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>by と until の違い</b>：by は「期限（〜までに）」、until は「継続（〜までずっと）」。</p>",
-  "source": "p-clause.html#cl-time-conj"
+  "source": "p-clause.html#cl-time-conj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "start"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:By the time we arrived,",
+     "S:the movie",
+     "V:had",
+     "M:already",
+     "V:started."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "smile"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:The moment she saw him,",
+     "S:she",
+     "V:smiled."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -759,7 +3863,38 @@
   "id": "cl-hardly-when",
   "title": "hardly ... when / no sooner ... than（〜するとすぐに）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>過去完了</b>と <b>when / before / than</b> が、セットで出る。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Hardly had I reached</mark> the station <mark>when</mark> the train left.</p><p class=\"ja\">駅に着くか着かないかのうちに、電車は出た。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>No sooner had he sat</mark> down <mark>than</mark> the phone rang.</p><p class=\"ja\">彼が座るやいなや、電話が鳴った。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>hardly / scarcely ... when（before）</b>、<b>no sooner ... than</b> ＝ 「〜するとすぐに…」。否定語が文頭に出ると、倒置（had ＋ S ＋ p.p.）になる。</p>",
-  "source": "p-clause.html#cl-hardly-when"
+  "source": "p-clause.html#cl-hardly-when",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "reach"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Hardly",
+     "V:had",
+     "S:I",
+     "V:reached",
+     "O:the station",
+     "M:when the train left."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "sit down"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:No sooner",
+     "V:had",
+     "S:he",
+     "V:sat down",
+     "M:than the phone rang."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -767,7 +3902,38 @@
   "id": "cl-not-until",
   "title": "not until ... / It is not until ... that ~",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>not until</b> のあとの節が、いつから起きるか。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It was not until</mark> I lost my health <mark>that</mark> I realized its value.</p><p class=\"ja\">健康を失って初めて、その価値に気づいた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Not until</mark> the rain stopped <mark>did we</mark> leave.</p><p class=\"ja\">雨が止むまで、私たちは出発しなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜して初めて…」「〜するまで…しない」</b>。not until が文頭にあると、主節が倒置（did we leave）になる。強調構文 It is not until ... that ~ の形も多い。</p>",
-  "source": "p-clause.html#cl-not-until"
+  "source": "p-clause.html#cl-not-until",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:It",
+     "V:was",
+     "M:not until I lost my health",
+     "X:that",
+     "S:I",
+     "V:realized",
+     "O:its value."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "leave"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Not until the rain stopped",
+     "V:did",
+     "S:we",
+     "V:leave."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -775,7 +3941,34 @@
   "id": "cl-concession",
   "title": "譲歩（although / though / even if / even though）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>「たしかに〜だが」の<b>前半</b>にあたる節。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Although he was tired</mark>, he kept working.</p><p class=\"ja\">彼は疲れていたが、働き続けた。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Even if it rains</mark>, we will go.</p><p class=\"ja\">たとえ雨が降っても、私たちは行く。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>even though ＝ 事実</b>（〜だけれども）、<b>even if ＝ 仮定</b>（たとえ〜だとしても）。譲歩のあとには<b>筆者の主張</b>が来ることが多い。</p>\n    <p class=\"warn\"><b>注意</b>：Although と but は<b>ふつう併用しない</b>（× Although ..., but ...）。</p>",
-  "source": "p-clause.html#cl-concession"
+  "source": "p-clause.html#cl-concession",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "keep"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:Although he was tired,",
+     "S:he",
+     "V:kept",
+     "C:working."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Even if it rains,",
+     "S:we",
+     "V:will go."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -783,7 +3976,22 @@
   "id": "cl-whether-a-or-b",
   "title": "whether A or B（〜であろうとなかろうと）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>whether ... or ...</b> が副詞節（譲歩）になっている。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Whether you like it or not</mark>, you have to do it.</p><p class=\"ja\">好むと好まざるとにかかわらず、あなたはそれをしなければならない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：or 以下は省略されることがある。<b>whether ... or not</b>。副詞節のときは「〜であろうとなかろうと」と訳す。</p>",
-  "source": "p-clause.html#cl-whether-a-or-b"
+  "source": "p-clause.html#cl-whether-a-or-b",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "do"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Whether you like it or not,",
+     "S:you",
+     "V:have to do",
+     "O:it."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -791,7 +3999,34 @@
   "id": "cl-however-order",
   "title": "however＋形容詞・副詞、no matter＋wh-（語順）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>However hard he tried,</b> のように、however の直後に形容詞・副詞が続く。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>However hard he tried</mark>, he could not win.</p><p class=\"ja\">どんなに頑張っても、彼は勝てなかった。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>No matter how hard you try</mark>, you cannot please everyone.</p><p class=\"ja\">どんなに頑張っても、すべての人を喜ばせることはできない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：語順は<b>however ＋ 形容詞・副詞 ＋ S ＋ V</b>（＝ no matter how ＋ 形容詞・副詞 ＋ S ＋ V）。「どんなに〜でも」。</p>",
-  "source": "p-clause.html#cl-however-order"
+  "source": "p-clause.html#cl-however-order",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "win"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:However hard he tried,",
+     "S:he",
+     "V:could not win."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "please"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:No matter how hard you try,",
+     "S:you",
+     "V:cannot please",
+     "O:everyone."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -799,7 +4034,35 @@
   "id": "cl-reason",
   "title": "理由（because / since / as / now that / in that）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>理由を表す接続詞の、<b>ニュアンスの違い</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Now that you have finished</mark> the work, you can go home.</p><p class=\"ja\">仕事を終えたのだから、家に帰ってよい。</p></div>\n    <div class=\"ex\"><p class=\"en\">Humans differ from animals <mark>in that</mark> they use language.</p><p class=\"ja\">人間は、言語を使うという点で動物と異なる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>because</b> は新しい情報としての理由、<b>since / as</b> は文頭で「〜なので（相手も知っている理由）」。<b>in that 〜 ＝ 〜という点で</b>、<b>now that 〜 ＝ 今や〜だから</b>。</p>",
-  "source": "p-clause.html#cl-reason"
+  "source": "p-clause.html#cl-reason",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Now that you have finished the work,",
+     "S:you",
+     "V:can go",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "differ"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:Humans",
+     "V:differ",
+     "M:from animals",
+     "M:in that they use language."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -807,7 +4070,22 @@
   "id": "cl-purpose",
   "title": "目的（so that / in order that）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>so that 〜 can / will / may ...</b> のように、あとに助動詞が続く。</span></div>\n    <div class=\"ex\"><p class=\"en\">He spoke slowly <mark>so that everyone could understand</mark>.</p><p class=\"ja\">皆が理解できるように、彼はゆっくり話した。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜するために・〜するように」</b>。so that の節の中には、<b>can / will / may</b> など助動詞（過去形も）がある。</p>\n    <p class=\"warn\"><b>注意</b>：コンマつきの <b>, so that 〜</b> は「その結果〜」と結果を表すことがある。目的か結果かは、助動詞の有無と文脈で決める。</p>",
-  "source": "p-clause.html#cl-purpose"
+  "source": "p-clause.html#cl-purpose",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "speak"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:spoke",
+     "M:slowly",
+     "M:so that everyone could understand."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -815,7 +4093,48 @@
   "id": "cl-result",
   "title": "結果・程度（so ... that / such ... that）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>so ＋形容詞・副詞</b> または <b>such ＋（a）＋形容詞＋名詞</b>のあとに、that 節。</span></div>\n    <div class=\"ex\"><p class=\"en\">The passage was <mark>so long that</mark> few students finished it.</p><p class=\"ja\">その文章はとても長かったので、読み終えた学生はほとんどいなかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">It was <mark>such a difficult book that</mark> I gave up.</p><p class=\"ja\">とても難しい本だったので、私はあきらめた。</p></div>\n    <div class=\"ex\"><p class=\"en\">He was <mark>so kind as to</mark> help us.</p><p class=\"ja\">彼は親切にも私たちを助けてくれた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「とても〜なので…」</b>。that は省略されることもある。<b>so ... as to do ＝ 〜するほど…（親切にも〜する）</b>も同じ仲間。</p>",
-  "source": "p-clause.html#cl-result"
+  "source": "p-clause.html#cl-result",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The passage",
+     "V:was",
+     "C:so long",
+     "M:that few students finished it."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:was",
+     "C:such a difficult book",
+     "M:that I gave up."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:was",
+     "C:so kind",
+     "M:as to help us."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -823,7 +4142,47 @@
   "id": "cl-condition",
   "title": "条件（unless / as long as / in case / provided that）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>if 以外の、条件を表す接続表現。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Unless</mark> you hurry, you will miss the bus.</p><p class=\"ja\">急がないと、バスに乗り遅れる。</p></div>\n    <div class=\"ex\"><p class=\"en\">You can borrow it <mark>as long as</mark> you return it by Friday.</p><p class=\"ja\">金曜日までに返しさえすれば、貸してあげる。</p></div>\n    <div class=\"ex\"><p class=\"en\">Take an umbrella <mark>in case</mark> it rains.</p><p class=\"ja\">雨が降るといけないから、傘を持っていきなさい。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>unless ＝ if ... not</b>（〜しない限り）、<b>in case 〜 ＝ 〜するといけないから（備え）</b>、<b>as long as ＝ 〜しさえすれば</b>、<b>provided (that) 〜 ＝ もし〜ならば</b>。</p>",
-  "source": "p-clause.html#cl-condition"
+  "source": "p-clause.html#cl-condition",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "miss"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Unless you hurry,",
+     "S:you",
+     "V:will miss",
+     "O:the bus."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "borrow"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:can borrow",
+     "O:it",
+     "M:as long as you return it by Friday."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVO",
+    "parts": [
+     "V:Take",
+     "O:an umbrella",
+     "M:in case it rains."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -831,7 +4190,44 @@
   "id": "cl-manner",
   "title": "様態（as / as if / as though）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>as</b> が「〜のように」、<b>as if</b> が「まるで〜であるかのように」。</span></div>\n    <div class=\"ex\"><p class=\"en\">Do <mark>as you like</mark>.</p><p class=\"ja\">好きなようにしなさい。</p></div>\n    <div class=\"ex\"><p class=\"en\">He talks <mark>as if he knew</mark> everything.</p><p class=\"ja\">彼はまるで何でも知っているかのように話す。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>as if ＋ 仮定法</b>（事実と反対）が基本。<b>It looks as if it will rain.</b> のように、実際にそう見えるときは、直説法も使う。</p>",
-  "source": "p-clause.html#cl-manner"
+  "source": "p-clause.html#cl-manner",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "do"
+    ],
+    "form": "SV",
+    "parts": [
+     "V:Do",
+     "M:as you like."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "talk"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:talks",
+     "M:as if he knew everything."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:looks",
+     "C:as if it will rain."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -839,7 +4235,37 @@
   "id": "cl-range",
   "title": "範囲・限度（as far as / as long as）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>as far as 〜</b> と <b>as long as 〜</b> の使い分け。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>As far as I know</mark>, he is honest.</p><p class=\"ja\">私の知る限り、彼は正直だ。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>As long as I live</mark>, I will never forget this.</p><p class=\"ja\">生きている限り、私はこのことを決して忘れない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>as far as ＝ 範囲・限度</b>（私の知る限り）、<b>as long as ＝ 期間・条件</b>（〜する間は／〜しさえすれば）。</p>",
-  "source": "p-clause.html#cl-range"
+  "source": "p-clause.html#cl-range",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:As far as I know,",
+     "S:he",
+     "V:is",
+     "C:honest."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "forget"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:As long as I live,",
+     "S:I",
+     "V:will",
+     "M:never",
+     "V:forget",
+     "O:this."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -847,7 +4273,22 @@
   "id": "cl-contrast",
   "title": "while / whereas（対比）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>while</b> が「〜する間」ではなく、<b>対比</b>を表している。</span></div>\n    <div class=\"ex\"><p class=\"en\">Some people like cities, <mark>while</mark> others prefer the countryside.</p><p class=\"ja\">都会が好きな人もいれば、田舎を好む人もいる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>while</b> は、①時（〜する間）②対比（〜である一方で）③譲歩（〜だけれども）。<b>文全体の意味</b>で決める。<b>whereas</b> は対比（〜である一方で）。</p>",
-  "source": "p-clause.html#cl-contrast"
+  "source": "p-clause.html#cl-contrast",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Some people",
+     "V:like",
+     "O:cities,",
+     "M:while others prefer the countryside."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -855,7 +4296,35 @@
   "id": "cl-prep-conj",
   "title": "前置詞と接続詞のペア",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>後ろが S＋V か、名詞だけか</b>で使い分ける。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>意味</th><th>接続詞（＋S V）</th><th>前置詞（＋名詞）</th></tr>\n      <tr><td>理由</td><td>because</td><td>because of / due to / owing to</td></tr>\n      <tr><td>譲歩</td><td>although / though</td><td>despite / in spite of</td></tr>\n      <tr><td>期間（〜の間）</td><td>while</td><td>during</td></tr>\n      <tr><td>条件（〜がなければ）</td><td>unless</td><td>without</td></tr>\n      <tr><td>対比</td><td>whereas</td><td>—</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">We stayed home <mark>because of</mark> the rain.</p><p class=\"ja\">雨のために、私たちは家にいた。</p></div>\n    <div class=\"ex\"><p class=\"en\">We stayed home <mark>because</mark> it was raining.</p><p class=\"ja\">雨が降っていたので、私たちは家にいた。</p></div>\n    <p class=\"warn\"><b>注意</b>：<b>because of ＋ S V</b>、<b>despite ＋ S V</b> は誤り。後ろが節なら接続詞、名詞（句）なら前置詞。</p>",
-  "source": "p-clause.html#cl-prep-conj"
+  "source": "p-clause.html#cl-prep-conj",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:We",
+     "V:stayed",
+     "M:home",
+     "M:because of the rain."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:We",
+     "V:stayed",
+     "M:home",
+     "M:because it was raining."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -863,7 +4332,38 @@
   "id": "cl-coordination",
   "title": "and / but / or がつなぐ範囲",
   "body": "<div class=\"focus\"><b>着眼点</b><span>接続詞の<b>前後で、同じ形のもの</b>がつながっている。</span></div>\n    <div class=\"ex\"><p class=\"en\">He <mark>opened the door</mark>, <mark>looked around</mark>, and <mark>stepped inside</mark>.</p><p class=\"ja\">彼はドアを開け、辺りを見回し、中に入った。</p></div>\n    <div class=\"ex\"><p class=\"en\">She likes <mark>reading books</mark> and <mark>watching movies</mark>.</p><p class=\"ja\">彼女は本を読むことと映画を見ることが好きだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：and の後ろの形（動詞句・名詞・節）と<b>同じ形のものを、前から探す</b>。<b>並列の範囲</b>が決まれば、意味のまとまりが見える。</p>",
-  "source": "p-clause.html#cl-coordination"
+  "source": "p-clause.html#cl-coordination",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "open"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:He",
+     "V:opened",
+     "O:the door,",
+     "V:looked",
+     "M:around,",
+     "X:and",
+     "V:stepped",
+     "M:inside."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:likes",
+     "O:reading books and watching movies."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -871,7 +4371,20 @@
   "id": "cl-correlative",
   "title": "相関接続詞（both A and B など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>対になっている接続表現。<b>A と B は同じ形</b>。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>both A and B</td><td>AもBも両方</td></tr>\n      <tr><td>either A or B</td><td>AかBのどちらか</td></tr>\n      <tr><td>neither A nor B</td><td>AもBも〜ない</td></tr>\n      <tr><td>not only A but also B（＝ B as well as A）</td><td>AだけでなくBも</td></tr>\n      <tr><td>not A but B</td><td>AではなくB</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>either A or B / neither A nor B / not only A but also B</b> では、動詞は<b>B に一致</b>させる。<b>both A and B は複数扱い</b>、<b>B as well as A は B（前の語）に一致</b>。</p>",
-  "source": "p-clause.html#cl-correlative"
+  "source": "p-clause.html#cl-correlative",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "swim"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:Both Tom and Jane",
+     "V:can swim."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -879,7 +4392,56 @@
   "id": "cl-so-for-yet",
   "title": "so / for / yet / nor",
   "body": "<div class=\"focus\"><b>着眼点</b><span>等位接続詞の意味の違い。</span></div>\n    <div class=\"ex\"><p class=\"en\">It was raining, <mark>so</mark> we stayed home.</p><p class=\"ja\">雨が降っていたので、私たちは家にいた。</p></div>\n    <div class=\"ex\"><p class=\"en\">He was sad, <mark>for</mark> he had lost his dog.</p><p class=\"ja\">彼は悲しかった。というのは、犬を失ったからだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">She is young, <mark>yet</mark> she is wise.</p><p class=\"ja\">彼女は若いが、賢い。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>so ＝ だから（結果）</b>、<b>for ＝ というのは〜だから（理由の補足）</b>、<b>yet ＝ しかし（逆接）</b>、<b>nor ＝ 〜もまた…ない（倒置）</b>。</p>",
-  "source": "p-clause.html#cl-so-for-yet"
+  "source": "p-clause.html#cl-so-for-yet",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "rain"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:It",
+     "V:was raining,",
+     "X:so",
+     "S:we",
+     "V:stayed",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:was",
+     "C:sad,",
+     "X:for",
+     "S:he",
+     "V:had lost",
+     "O:his dog."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:young,",
+     "X:yet",
+     "S:she",
+     "V:is",
+     "C:wise."
+    ]
+   }
+  ]
  },
  {
   "chapter": "節・接続表現",
@@ -887,7 +4449,71 @@
   "id": "cl-as-usage",
   "title": "接続詞 as の意味の決め方",
   "body": "<div class=\"focus\"><b>着眼点</b><span>as は意味が多い。<b>まず「時・理由」で読んで、通らなければ他を試す</b>。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>意味</th><th>例</th></tr>\n      <tr><td>時（〜するとき／〜しながら）</td><td>She smiled <b>as</b> she opened the door.</td></tr>\n      <tr><td>理由（〜なので）</td><td><b>As</b> it was late, we went home.</td></tr>\n      <tr><td>比例（〜につれて）</td><td><b>As</b> you learn more, you notice more.</td></tr>\n      <tr><td>様態（〜のように）</td><td>Do <b>as</b> you are told.</td></tr>\n      <tr><td>譲歩（〜だけれども）</td><td>Young <b>as</b> he was, he led the team.</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>比較級と一緒</b>なら比例（〜につれて）、<b>形容詞＋as＋S V</b>なら譲歩。</p>",
-  "source": "p-clause.html#cl-as-usage"
+  "source": "p-clause.html#cl-as-usage",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "smile"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:smiled",
+     "M:as she opened the door."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:As it was late,",
+     "S:we",
+     "V:went",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "notice"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:As you learn more,",
+     "S:you",
+     "V:notice",
+     "O:more."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "do"
+    ],
+    "form": "SV",
+    "parts": [
+     "V:Do",
+     "M:as you are told."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "lead"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Young as he was,",
+     "S:he",
+     "V:led",
+     "O:the team."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -895,7 +4521,35 @@
   "id": "sj-past",
   "title": "仮定法過去（現在の事実に反する仮定）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>If S 過去形, S would / could / might ＋ 原形</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If I were you</mark>, I <mark>would accept</mark> the offer.</p><p class=\"ja\">もし私があなたなら、その申し出を受けるだろう。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If I had</mark> more time, I <mark>would read</mark> more.</p><p class=\"ja\">もっと時間があれば、もっと読むのだが。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>動詞は過去形なのに、意味は「今」</b>。そこが仮定法のサイン。be 動詞は主語にかかわらず <b>were</b>（口語では was も使うが、入試では were）。「〜なら…だろうに」と訳す。</p>",
-  "source": "p-subjunctive.html#sj-past"
+  "source": "p-subjunctive.html#sj-past",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "accept"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:If I were you,",
+     "S:I",
+     "V:would accept",
+     "O:the offer."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "read"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If I had more time,",
+     "S:I",
+     "V:would read",
+     "M:more."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -903,7 +4557,35 @@
   "id": "sj-past-perf",
   "title": "仮定法過去完了（過去の事実に反する仮定）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>If S had p.p., S would / could / might have p.p.</b></span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If I had studied</mark> harder, I <mark>would have passed</mark> the exam.</p><p class=\"ja\">もっと勉強していれば、試験に合格していたのに。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If he had left</mark> earlier, he <mark>could have caught</mark> the train.</p><p class=\"ja\">もっと早く出ていれば、彼はその電車に間に合ったのに。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>過去についての反対の仮定</b>。「〜だったら…だっただろうに」と訳す。実際は「勉強しなかったので不合格だった」という意味。</p>",
-  "source": "p-subjunctive.html#sj-past-perf"
+  "source": "p-subjunctive.html#sj-past-perf",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "pass"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:If I had studied harder,",
+     "S:I",
+     "V:would have passed",
+     "O:the exam."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "catch"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:If he had left earlier,",
+     "S:he",
+     "V:could have caught",
+     "O:the train."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -911,7 +4593,23 @@
   "id": "sj-mixed",
   "title": "混合型（過去の仮定が今の結果につながる）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>If S had p.p., S would ＋ 原形（now）</b> のように、前半と後半で時制が違う。</span></div>\n    <div class=\"ex\"><p class=\"en\">If I <mark>had taken</mark> the medicine, I <mark>would be</mark> well now.</p><p class=\"ja\">薬を飲んでいたら、今は元気なのに。</p></div>\n    <p class=\"line\"><b>線引き</b>：出題は稀。前半が<b>過去</b>、後半が<b>今</b>に、それぞれ反対の仮定になっている、と読めれば十分。</p>",
-  "source": "p-subjunctive.html#sj-mixed"
+  "source": "p-subjunctive.html#sj-mixed",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "M:If I had taken the medicine,",
+     "S:I",
+     "V:would be",
+     "C:well",
+     "M:now."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -919,7 +4617,33 @@
   "id": "sj-were-to-should",
   "title": "未来についての仮定（If S should / If S were to）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>If S should ＋ 原形</b>（万一）、<b>If S were to ＋ 原形</b>（仮に）。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If it should rain</mark> tomorrow, the game will be postponed.</p><p class=\"ja\">万一明日雨が降ったら、試合は延期される。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If the sun were to disappear</mark>, life would end.</p><p class=\"ja\">もし太陽が消えるとしたら、生命は終わるだろう。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>should ＝ 万一</b>（実現の可能性は低いが、ありうる）。<b>were to ＝ 仮に〜だとしたら</b>（実現の可能性を問わず、仮の話として述べる。ありえないことにも使える）。</p>",
-  "source": "p-subjunctive.html#sj-were-to-should"
+  "source": "p-subjunctive.html#sj-were-to-should",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "postpone"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If it should rain tomorrow,",
+     "S:the game",
+     "V:will be postponed."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "end"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If the sun were to disappear,",
+     "S:life",
+     "V:would end."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -927,7 +4651,48 @@
   "id": "sj-inversion",
   "title": "if の省略と倒置（Were / Had / Should が文頭）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭が <b>Were / Had / Should ＋ S</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Had I known</mark> the truth, I would have told you.</p><p class=\"ja\">真実を知っていたら、あなたに話したのに。（＝ If I had known）</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Were I</mark> in your position, I would accept the offer.</p><p class=\"ja\">私があなたの立場なら、その申し出を受ける。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Should you need</mark> any help, please call me.</p><p class=\"ja\">万一助けが必要なら、電話をください。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>if を省略すると、助動詞が S の前に出る</b>。<b>Were I 〜 ＝ If I were 〜</b>、<b>Had I p.p. ＝ If I had p.p.</b>、<b>Should S ＝ If S should</b>。</p>",
-  "source": "p-subjunctive.html#sj-inversion"
+  "source": "p-subjunctive.html#sj-inversion",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "tell"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Had I known the truth,",
+     "S:I",
+     "V:would have told",
+     "O:you."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "accept"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Were I in your position,",
+     "S:I",
+     "V:would accept",
+     "O:the offer."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "call"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Should you need any help,",
+     "M:please",
+     "V:call",
+     "O:me."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -935,7 +4700,46 @@
   "id": "sj-wish",
   "title": "I wish ＋ 仮定法（〜ならいいのに）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>I wish ＋ S ＋ 過去形／過去完了／would</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">I wish <mark>I were</mark> taller.</p><p class=\"ja\">もっと背が高ければいいのに。（今の願望）</p></div>\n    <div class=\"ex\"><p class=\"en\">I wish <mark>I had studied</mark> harder.</p><p class=\"ja\">もっと勉強しておけばよかった。（過去への後悔）</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If only</mark> I had more time!</p><p class=\"ja\">もっと時間があればなあ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>wish ＋ 過去形 ＝ 今の願望</b>、<b>wish ＋ had p.p. ＝ 過去への後悔</b>。<b>If only 〜! ＝ 〜でありさえすれば</b>（願望）。</p>",
-  "source": "p-subjunctive.html#sj-wish"
+  "source": "p-subjunctive.html#sj-wish",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "wish"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:wish",
+     "O:I were taller."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "wish"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:wish",
+     "O:I had studied harder."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "have"
+    ],
+    "form": "特殊",
+    "parts": [
+     "X:If only",
+     "S:I",
+     "V:had",
+     "O:more time!"
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -943,7 +4747,45 @@
   "id": "sj-as-if",
   "title": "as if / as though ＋ 仮定法",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>まるで〜であるかのように</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">She talks <mark>as if she knew</mark> everything.</p><p class=\"ja\">彼女はまるで何でも知っているかのように話す。</p></div>\n    <div class=\"ex\"><p class=\"en\">He looked <mark>as if he had seen</mark> a ghost.</p><p class=\"ja\">彼はまるで幽霊を見たかのような顔をしていた。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>主節と同じ時点なら過去形、主節より前なら had p.p.</b>。事実として実際にそう見えるときは、<b>直説法</b>（It looks as if it is going to rain.）も使う。</p>",
-  "source": "p-subjunctive.html#sj-as-if"
+  "source": "p-subjunctive.html#sj-as-if",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "talk"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:She",
+     "V:talks",
+     "M:as if she knew everything."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:looked",
+     "C:as if he had seen a ghost."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "look"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:looks",
+     "C:as if it is going to rain."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -951,7 +4793,21 @@
   "id": "sj-high-time",
   "title": "It is (high) time ＋ S ＋ 過去形",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>It is time ＋ 過去形</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>It is time you went</mark> to bed.</p><p class=\"ja\">もう寝る時間ですよ（とっくに寝ているべき時間だ）。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「もう〜すべき時だ」</b>（high time だと「とっくに」の気持ちが強まる）。動詞は過去形だが、意味は今。<b>It is time to do</b>／<b>It is time for A to do</b> は同じ形で言えるが、過去形を使うと<b>催促・非難の含み</b>が出る。</p>",
-  "source": "p-subjunctive.html#sj-high-time"
+  "source": "p-subjunctive.html#sj-high-time",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:time you went to bed."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -959,7 +4815,33 @@
   "id": "sj-would-rather",
   "title": "would rather ＋ S ＋ 過去形",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>would rather ＋ 原形</b>（自分の希望）と、<b>would rather ＋ S ＋ 過去形</b>（人への希望）。</span></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>would rather</mark> stay home.</p><p class=\"ja\">私は家にいるほうがよい。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>would rather</mark> you <mark>stayed</mark> here.</p><p class=\"ja\">あなたにはここにいてほしい。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：主語が同じなら原形、<b>主語が違うなら過去形</b>（仮定法過去）。<b>would rather A than B ＝ BよりむしろA</b>。</p>",
-  "source": "p-subjunctive.html#sj-would-rather"
+  "source": "p-subjunctive.html#sj-would-rather",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "stay"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:would rather stay",
+     "M:home."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "would rather"
+    ],
+    "form": "特殊",
+    "parts": [
+     "S:I",
+     "V:would rather",
+     "X:you stayed here."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -967,7 +4849,47 @@
   "id": "sj-without",
   "title": "without / but for / If it were not for（〜がなければ）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>名詞句</b>が「もしも〜がなければ」の意味を表す。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Without</mark> your help, I <mark>could not have finished</mark> it.</p><p class=\"ja\">あなたの助けがなければ、私はそれを終えられなかっただろう。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>But for</mark> the rain, we <mark>would have had</mark> a picnic.</p><p class=\"ja\">雨がなければ、私たちはピクニックをしていただろう。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>If it were not for</mark> water, nothing could live.</p><p class=\"ja\">水がなければ、何も生きられないだろう。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>without ＝ but for ＝ If it were not for（現在）／If it had not been for（過去）</b>。主節の <b>would / could（＋have p.p.）</b>が、仮定法のサイン。</p>",
-  "source": "p-subjunctive.html#sj-without"
+  "source": "p-subjunctive.html#sj-without",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "finish"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:Without your help,",
+     "S:I",
+     "V:could not have finished",
+     "O:it."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:But for the rain,",
+     "S:we",
+     "V:would have had",
+     "O:a picnic."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "live"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:If it were not for water,",
+     "S:nothing",
+     "V:could live."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -975,7 +4897,33 @@
   "id": "sj-otherwise",
   "title": "otherwise / or else（さもなければ）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>otherwise</b> が、前の内容の反対を仮定している。</span></div>\n    <div class=\"ex\"><p class=\"en\">I was busy; <mark>otherwise</mark> I <mark>would have come</mark>.</p><p class=\"ja\">私は忙しかった。そうでなければ、行っていたのに。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>otherwise ＝ if ... not の内容</b>を含む。後ろに <b>would / could</b> があれば、仮定法。</p>",
-  "source": "p-subjunctive.html#sj-otherwise"
+  "source": "p-subjunctive.html#sj-otherwise",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:I",
+     "V:was",
+     "C:busy;"
+    ]
+   },
+   {
+    "pos": "0",
+    "verbs": [
+     "come"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:otherwise",
+     "S:I",
+     "V:would have come."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -983,7 +4931,46 @@
   "id": "sj-hidden-cond",
   "title": "条件が隠れている仮定法",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>if がない</b>のに、<b>would / could</b> が使われている。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>A wise person</mark> would not say such a thing.</p><p class=\"ja\">賢い人なら、そんなことは言わないだろう。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>To hear him speak</mark>, you would think he was a native.</p><p class=\"ja\">彼が話すのを聞けば、母語話者だと思うだろう。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>With more effort</mark>, he could have succeeded.</p><p class=\"ja\">もっと努力していれば、彼は成功できただろうに。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>主語・to 不定詞・分詞・with 〜・副詞句</b>が、条件（もし〜なら）を含んでいる。<b>would / could の出現が合図</b>。</p>",
-  "source": "p-subjunctive.html#sj-hidden-cond"
+  "source": "p-subjunctive.html#sj-hidden-cond",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:A wise person",
+     "V:would not say",
+     "O:such a thing."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "think"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:To hear him speak,",
+     "S:you",
+     "V:would think",
+     "O:he was a native."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "succeed"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:With more effort,",
+     "S:he",
+     "V:could have succeeded."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -991,7 +4978,34 @@
   "id": "sj-modal-basic",
   "title": "助動詞の基本と、推量の度合い",
   "body": "<div class=\"focus\"><b>着眼点</b><span>助動詞は、<b>どのくらい確かか</b>を表す。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>助動詞</th><th>意味（推量）</th></tr>\n      <tr><td>must be 〜</td><td>〜にちがいない（確信）</td></tr>\n      <tr><td>will / would be 〜</td><td>〜だろう</td></tr>\n      <tr><td>should / ought to be 〜</td><td>〜のはずだ</td></tr>\n      <tr><td>may / might be 〜</td><td>〜かもしれない</td></tr>\n      <tr><td>can be 〜</td><td>〜でありうる</td></tr>\n      <tr><td>cannot be 〜</td><td>〜のはずがない</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">He <mark>must be</mark> tired after such a long trip.</p><p class=\"ja\">そんな長旅のあとで、彼は疲れているにちがいない。</p></div>\n    <div class=\"ex\"><p class=\"en\">That <mark>cannot be</mark> true.</p><p class=\"ja\">それは本当のはずがない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>must be ＝ 確信、cannot be ＝ ありえない</b>。過去についての推量は、<a href=\"#modal-perfect\">助動詞＋have p.p.</a>。</p>",
-  "source": "p-subjunctive.html#sj-modal-basic"
+  "source": "p-subjunctive.html#sj-modal-basic",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:must be",
+     "C:tired",
+     "M:after such a long trip."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:That",
+     "V:cannot be",
+     "C:true."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -999,7 +5013,44 @@
   "id": "sj-may-well",
   "title": "may well / may as well / cannot help -ing",
   "body": "<div class=\"focus\"><b>着眼点</b><span>助動詞を含む慣用表現。</span></div>\n    <div class=\"ex\"><p class=\"en\">You <mark>may well</mark> be proud of your son.</p><p class=\"ja\">あなたが息子さんを誇りに思うのももっともだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">You <mark>may as well</mark> try.</p><p class=\"ja\">やってみたほうがいい（やってもいいだろう）。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>cannot help laughing</mark>.</p><p class=\"ja\">私は笑わずにはいられない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>may well do ＝ 〜するのももっともだ／おそらく〜だろう</b>、<b>may as well do ＝ 〜したほうがいい</b>（消極的な提案）。<b>cannot help -ing ＝ cannot help but do ＝ cannot but do ＝ 〜せずにはいられない</b>。</p>",
-  "source": "p-subjunctive.html#sj-may-well"
+  "source": "p-subjunctive.html#sj-may-well",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:You",
+     "V:may well be",
+     "C:proud of your son."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "try"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:You",
+     "V:may as well try."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "help"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:cannot help",
+     "O:laughing."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -1007,7 +5058,48 @@
   "id": "sj-used-to",
   "title": "used to / would / be used to",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>used to</b> と <b>be used to</b> の違い。</span></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>used to live</mark> in Kyoto.</p><p class=\"ja\">私は以前、京都に住んでいた。</p></div>\n    <div class=\"ex\"><p class=\"en\">When I was a child, I <mark>would often go</mark> fishing.</p><p class=\"ja\">子どものころ、よく釣りに行ったものだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>am used to getting</mark> up early.</p><p class=\"ja\">私は早起きに慣れている。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>used to ＋原形 ＝ 以前は〜だった</b>（今はない。状態も表す）。<b>would ＝ よく〜したものだ</b>（動作の習慣のみ）。<b>be used to -ing ＝ 〜に慣れている</b>（get used to -ing ＝ 〜に慣れる）。<b>be used to do</b> は「〜するために使われる」で別の意味。</p>",
-  "source": "p-subjunctive.html#sj-used-to"
+  "source": "p-subjunctive.html#sj-used-to",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "live"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:used to live",
+     "M:in Kyoto."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "go"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:When I was a child,",
+     "S:I",
+     "V:would",
+     "M:often",
+     "V:go",
+     "M:fishing."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:I",
+     "V:am",
+     "C:used to getting up early."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -1015,7 +5107,35 @@
   "id": "sj-should-emotion",
   "title": "感情・判断を表す should",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>It is strange / natural / a pity ＋ that S should ＋ 原形</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">It is strange that he <mark>should say</mark> such a thing.</p><p class=\"ja\">彼がそんなことを言うとは奇妙だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">It is natural that she <mark>should be</mark> angry.</p><p class=\"ja\">彼女が怒るのは当然だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>驚き・当然・遺憾</b>などの感情・判断を表す形容詞のあとの that 節に、should が入る。訳は「〜とは」「〜のは」。要求・提案の that 節（<a href=\"#subjunctive-that\">原形／should</a>）と区別する。</p>",
-  "source": "p-subjunctive.html#sj-should-emotion"
+  "source": "p-subjunctive.html#sj-should-emotion",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:strange",
+     "S:that he should say such a thing."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is",
+     "C:natural",
+     "S:that she should be angry."
+    ]
+   }
+  ]
  },
  {
   "chapter": "仮定法・助動詞",
@@ -1023,7 +5143,22 @@
   "id": "sj-need-dare",
   "title": "need / dare の助動詞用法",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>need not do</b>（〜する必要はない）、<b>Dare he say so?</b></span></div>\n    <p class=\"line\"><b>線引き</b>：出題は稀。<b>need not ＝ don't have to</b> だけ押さえれば十分。<b>dare</b> の助動詞用法は、出会ったときに意味を確認する程度でよい。</p>",
-  "source": "p-subjunctive.html#sj-need-dare"
+  "source": "p-subjunctive.html#sj-need-dare",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "say"
+    ],
+    "form": "SVO",
+    "parts": [
+     "V:Dare",
+     "S:he",
+     "V:say",
+     "O:so?"
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1031,7 +5166,56 @@
   "id": "cp-as-as",
   "title": "原級 as ... as と倍数表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>as ＋ 形容詞・副詞 ＋ as</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">He runs <mark>as fast as</mark> I do.</p><p class=\"ja\">彼は私と同じくらい速く走る。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is <mark>not so difficult as</mark> I expected.</p><p class=\"ja\">これは私が思っていたほど難しくない。</p></div>\n    <div class=\"ex\"><p class=\"en\">This room is <mark>twice as large as</mark> that one.</p><p class=\"ja\">この部屋はあの部屋の2倍の広さだ。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>As many as</mark> 500 people attended.</p><p class=\"ja\">500人もの人が出席した。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not as（so）... as ＝ 〜ほど…ではない</b>。<b>倍数 ＋ as ... as ＝ 〜の○倍</b>。<b>as many / much as ＝ 〜もの</b>（数量が多いという気持ち）。</p>",
-  "source": "p-compare.html#cp-as-as"
+  "source": "p-compare.html#cp-as-as",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "run"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:runs",
+     "M:as fast as I do."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is not",
+     "C:so difficult as I expected."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This room",
+     "V:is",
+     "C:twice as large as that one."
+    ]
+   },
+   {
+    "pos": "3",
+    "verbs": [
+     "attend"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:As many as 500 people",
+     "V:attended."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1039,7 +5223,45 @@
   "id": "cp-comparative",
   "title": "比較級 than と、比較級の強調",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>比較級 ＋ than</b>。強調の語が前についていないか。</span></div>\n    <div class=\"ex\"><p class=\"en\">This book is <mark>much more interesting</mark> than that one.</p><p class=\"ja\">この本はあの本よりずっとおもしろい。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>even taller</mark> than his father.</p><p class=\"ja\">彼は父親よりさらに背が高い。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>two years older</mark> than I.</p><p class=\"ja\">彼は私より2歳年上だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：比較級の強調は <b>much / far / still / even / a lot</b>。<b>very は使えない</b>（× very better）。差は<b>比較級の前</b>に置く（two years older）。</p>",
-  "source": "p-compare.html#cp-comparative"
+  "source": "p-compare.html#cp-comparative",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This book",
+     "V:is",
+     "C:much more interesting than that one."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:even taller than his father."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:two years older than I."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1047,7 +5269,33 @@
   "id": "cp-the-more",
   "title": "the ＋比較級 ..., the ＋比較級 ~",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文が <b>The 比較級</b> で始まり、コンマのあとにも <b>the 比較級</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>The more</mark> you read, <mark>the more</mark> you learn.</p><p class=\"ja\">読めば読むほど、学ぶことが増える。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>The sooner</mark>, <mark>the better</mark>.</p><p class=\"ja\">早ければ早いほどよい。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>「〜すればするほど、ますます…」</b>。前半が条件、後半が結果。主語と動詞が省略されることもある。</p>",
-  "source": "p-compare.html#cp-the-more"
+  "source": "p-compare.html#cp-the-more",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "learn"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:The more you read,",
+     "O:the more",
+     "S:you",
+     "V:learn."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "特殊",
+    "parts": [
+     "X:The sooner,",
+     "X:the better."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1055,7 +5303,58 @@
   "id": "cp-superlative",
   "title": "最上級と、その強調",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>the ＋最上級 ＋ in / of 〜</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">She is <mark>the tallest</mark> girl <mark>in her class</mark>.</p><p class=\"ja\">彼女はクラスでいちばん背が高い。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is <mark>by far the best</mark> restaurant in town.</p><p class=\"ja\">ここは町で断然いちばんのレストランだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">This is the most beautiful place <mark>I have ever visited</mark>.</p><p class=\"ja\">ここは私が今までに訪れた中でいちばん美しい場所だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>in ＋ 場所・集団、of ＋ 複数のもの</b>で範囲を示す。強調は <b>by far / much / the very</b>。<b>ever ＋ 現在完了</b>は最上級とよく組む。<b>同じ人・ものの中で状態を比べる</b>とき（The lake is deepest here.）や、<b>副詞の最上級</b>（He runs (the) fastest.）では、the を付けないことがある。</p>",
-  "source": "p-compare.html#cp-superlative"
+  "source": "p-compare.html#cp-superlative",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:the tallest girl in her class."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:by far the best restaurant in town."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This",
+     "V:is",
+     "C:the most beautiful place I have ever visited."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The lake",
+     "V:is",
+     "C:deepest",
+     "M:here."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1063,7 +5362,45 @@
   "id": "cp-superlative-equivalent",
   "title": "最上級と同じ意味になる表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>Nothing is more ... than 〜</b>、<b>No other ... is as ... as 〜</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Nothing is more important than</mark> health.</p><p class=\"ja\">健康より大切なものはない。（＝健康がいちばん大切だ）</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>No other city in Japan is as large as</mark> Tokyo.</p><p class=\"ja\">日本の他のどの都市も東京ほど大きくない。（＝東京が最大だ）</p></div>\n    <div class=\"ex\"><p class=\"en\">He is taller <mark>than any other boy</mark> in his class.</p><p class=\"ja\">彼はクラスの他のどの男の子よりも背が高い。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>否定文で比べる ＝ 最上級の意味</b>。訳すときは「最も〜」と読み替える。<b>than any other ＋ 単数名詞</b>も同じ。</p>",
-  "source": "p-compare.html#cp-superlative-equivalent"
+  "source": "p-compare.html#cp-superlative-equivalent",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:Nothing",
+     "V:is",
+     "C:more important than health."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:No other city in Japan",
+     "V:is",
+     "C:as large as Tokyo."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:taller than any other boy in his class."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1071,7 +5408,57 @@
   "id": "cp-no-more-than",
   "title": "no more than / not more than / no less than / not less than",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>no</b> は「気持ちを込めた断定」、<b>not</b> は「客観的な範囲」。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th><th>例</th></tr>\n      <tr><td>no more than 〜</td><td>〜しかない（少ない）</td><td>He had <b>no more than</b> ten yen.</td></tr>\n      <tr><td>not more than 〜</td><td>多くても〜（せいぜい）</td><td>It takes <b>not more than</b> ten minutes.</td></tr>\n      <tr><td>no less than 〜</td><td>〜も（多い）</td><td>She read <b>no less than</b> fifty books.</td></tr>\n      <tr><td>not less than 〜</td><td>少なくとも〜</td><td>It takes <b>not less than</b> an hour.</td></tr>\n    </table></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>no ＝ 強い断定（少ない・多い）</b>、<b>not ＝ 客観的な上限・下限（以下・以上）</b>。</p>",
-  "source": "p-compare.html#cp-no-more-than"
+  "source": "p-compare.html#cp-no-more-than",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:He",
+     "V:had",
+     "O:no more than ten yen."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:It",
+     "V:takes",
+     "O:not more than ten minutes."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "read"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:She",
+     "V:read",
+     "O:no less than fifty books."
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:It",
+     "V:takes",
+     "O:not less than an hour."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1079,7 +5466,45 @@
   "id": "cp-not-so-much",
   "title": "not so much A as B / B rather than A",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>AというよりむしろB</b>を表す型。</span></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>not so much a scholar as a teacher</mark>.</p><p class=\"ja\">彼は学者というよりむしろ教師だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>more a poet than a scientist</mark>.</p><p class=\"ja\">彼は科学者というより詩人だ。</p></div>\n    <div class=\"ex\"><p class=\"en\">It was <mark>a warning rather than</mark> a threat.</p><p class=\"ja\">それは脅しというより、警告だった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not so much A as B ＝ more B than A ＝ B rather than A ＝ 「AというよりB」</b>。重点は<b>B</b>にある。<b>not so much as 〜（〜さえしない）</b>とは別の形なので、混同しない。</p>",
-  "source": "p-compare.html#cp-not-so-much"
+  "source": "p-compare.html#cp-not-so-much",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:not so much a scholar as a teacher."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:more a poet than a scientist."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:was",
+     "C:a warning rather than a threat."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1087,7 +5512,45 @@
   "id": "cp-than-omitted",
   "title": "than の後ろの省略と、that of / those of",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>比べる相手</b>が、省略されたり、代名詞で言い換えられたりしている。</span></div>\n    <div class=\"ex\"><p class=\"en\">The population of Tokyo is larger than <mark>that of</mark> Osaka.</p><p class=\"ja\">東京の人口は、大阪の人口より多い。</p></div>\n    <div class=\"ex\"><p class=\"en\">Prices here are higher than <mark>those in</mark> Tokyo.</p><p class=\"ja\">ここの物価は、東京の物価より高い。</p></div>\n    <div class=\"ex\"><p class=\"en\">His English is better than <mark>mine</mark>.</p><p class=\"ja\">彼の英語は、私の英語よりも上手だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>that ＝ 単数名詞、those ＝ 複数名詞</b>の繰り返しを避ける。比べるものは同じ種類（× the population of Tokyo is larger than Osaka）。than の後ろの<b>S や V の省略</b>も補って読む。</p>",
-  "source": "p-compare.html#cp-than-omitted"
+  "source": "p-compare.html#cp-than-omitted",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The population of Tokyo",
+     "V:is",
+     "C:larger than that of Osaka."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:Prices here",
+     "V:are",
+     "C:higher than those in Tokyo."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:His English",
+     "V:is",
+     "C:better than mine."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1095,7 +5558,22 @@
   "id": "cp-idioms",
   "title": "比較級を使う慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span>決まった形で意味を持つ、<b>比較級のかたまり</b>。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>more or less</td><td>多かれ少なかれ</td></tr>\n      <tr><td>sooner or later</td><td>遅かれ早かれ</td></tr>\n      <tr><td>no longer / not ... any longer</td><td>もはや〜ない</td></tr>\n      <tr><td>all the more (for / because)</td><td>〜だからいっそう</td></tr>\n      <tr><td>nonetheless（none the less）</td><td>それでもやはり</td></tr>\n      <tr><td>much less / still less</td><td>まして〜ない</td></tr>\n      <tr><td>more and more</td><td>ますます</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">I like him <mark>all the more for</mark> his faults.</p><p class=\"ja\">欠点があるからこそ、彼がいっそう好きだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：かたまりで覚える。<b>all the more ＋ for 理由／because 節</b>は、理由がある分だけ「いっそう」。</p>",
-  "source": "p-compare.html#cp-idioms"
+  "source": "p-compare.html#cp-idioms",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:like",
+     "O:him",
+     "M:all the more for his faults."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1103,7 +5581,45 @@
   "id": "cp-as-possible",
   "title": "as ... as possible / as ... as one can / as ... as ever",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>as ... as ＋ 決まった語句</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">Please reply <mark>as soon as possible</mark>.</p><p class=\"ja\">できるだけ早く返事をください。</p></div>\n    <div class=\"ex\"><p class=\"en\">He ran <mark>as fast as he could</mark>.</p><p class=\"ja\">彼はできるだけ速く走った。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>as kind as ever</mark>.</p><p class=\"ja\">彼は相変わらず親切だ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>as ... as possible ＝ as ... as S can</b>（できるだけ〜）。<b>as ... as ever ＝ 相変わらず／これまでと同じく〜</b>。</p>",
-  "source": "p-compare.html#cp-as-possible"
+  "source": "p-compare.html#cp-as-possible",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "reply"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Please",
+     "V:reply",
+     "M:as soon as possible."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "run"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:ran",
+     "M:as fast as he could."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:as kind as ever."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1111,7 +5627,34 @@
   "id": "cp-latin",
   "title": "than を使わない比較（superior to / prefer A to B）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>比較の相手を <b>to</b> で示す語。</span></div>\n    <div class=\"ex\"><p class=\"en\">This model is <mark>superior to</mark> the older one.</p><p class=\"ja\">このモデルは古いものより優れている。</p></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>prefer</mark> tea <mark>to</mark> coffee.</p><p class=\"ja\">私はコーヒーより紅茶が好きだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>superior / inferior / senior / junior / prefer ... to 〜</b>。than ではなく to を使う。強調は <b>much superior</b>。</p>",
-  "source": "p-compare.html#cp-latin"
+  "source": "p-compare.html#cp-latin",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:This model",
+     "V:is",
+     "C:superior to the older one."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "prefer"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:prefer",
+     "O:tea",
+     "M:to coffee."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1119,7 +5662,21 @@
   "id": "cp-of-the-two",
   "title": "the ＋比較級 of the two",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>2つのうち</b>で比べるとき、比較級にも the がつく。</span></div>\n    <div class=\"ex\"><p class=\"en\">Tom is <mark>the taller of the two</mark>.</p><p class=\"ja\">トムは2人のうちの背の高いほうだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>the ＋比較級 ＋ of the two</b>。3つ以上なら最上級を使う。</p>",
-  "source": "p-compare.html#cp-of-the-two"
+  "source": "p-compare.html#cp-of-the-two",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:Tom",
+     "V:is",
+     "C:the taller of the two."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1127,7 +5684,33 @@
   "id": "cp-as-good-as",
   "title": "as good as / may as well",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>as good as</b> が「〜も同然」、<b>may as well</b> が「〜したほうがよい」。</span></div>\n    <div class=\"ex\"><p class=\"en\">He <mark>as good as</mark> promised.</p><p class=\"ja\">彼は約束したも同然だった。</p></div>\n    <div class=\"ex\"><p class=\"en\">You <mark>might as well</mark> ask him.</p><p class=\"ja\">彼に聞いてみたらどうだ（聞いてもいいだろう）。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>as good as ＝ ほとんど〜も同然</b>。<b>may (might) as well do ＝ 〜したほうがいい</b>（消極的な提案）。</p>",
-  "source": "p-compare.html#cp-as-good-as"
+  "source": "p-compare.html#cp-as-good-as",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "promise"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "M:as good as",
+     "V:promised."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "ask"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:might as well ask",
+     "O:him."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1135,7 +5718,21 @@
   "id": "cp-superlative-idioms",
   "title": "最上級を使う慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>at (the) most / at least / at best</b> など。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>at (the) most</td><td>せいぜい</td></tr>\n      <tr><td>at least</td><td>少なくとも</td></tr>\n      <tr><td>at best / at worst</td><td>よくても／悪くても</td></tr>\n      <tr><td>at the latest / at the earliest</td><td>遅くとも／早くとも</td></tr>\n      <tr><td>for the most part</td><td>たいていは</td></tr>\n      <tr><td>make the most of 〜</td><td>〜を最大限に活用する</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">It will take <mark>at least</mark> two hours.</p><p class=\"ja\">少なくとも2時間かかる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>at most ＝ 上限、at least ＝ 下限</b>。数量を見積もる表現。</p>",
-  "source": "p-compare.html#cp-superlative-idioms"
+  "source": "p-compare.html#cp-superlative-idioms",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "take"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:It",
+     "V:will take",
+     "O:at least two hours."
+    ]
+   }
+  ]
  },
  {
   "chapter": "比較",
@@ -1143,7 +5740,21 @@
   "id": "cp-whale",
   "title": "クジラ構文（A is no more B than C is D）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>no more ... than</b> が、「どちらも〜ない」を表す。</span></div>\n    <div class=\"ex\"><p class=\"en\">A whale is <mark>no more</mark> a fish <mark>than</mark> a horse is.</p><p class=\"ja\">クジラが魚でないのは、馬が魚でないのと同じだ。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>A is no more B than C is D ＝ AがBでないのは、CがDでないのと同じ</b>。前後の否定を一緒に読む。<b>no less ... than</b> は「〜と同じく…だ」（肯定）。長文ではまれだが、文法・整序問題で出ることがある。</p>",
-  "source": "p-compare.html#cp-whale"
+  "source": "p-compare.html#cp-whale",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:A whale",
+     "V:is",
+     "C:no more a fish than a horse is."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1151,7 +5762,34 @@
   "id": "ng-partial",
   "title": "全否定と部分否定",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>not</b> と <b>all / every / always / both / necessarily</b> が一緒に出ている。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>全否定（まったく〜ない）</th><th>部分否定（すべてが〜とは限らない）</th></tr>\n      <tr><td>none / nothing / no one / never / neither</td><td>not all / not every / not always / not both / not necessarily / not completely</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Not all</mark> students like math.</p><p class=\"ja\">すべての学生が数学を好きなわけではない。</p></div>\n    <div class=\"ex\"><p class=\"en\">Difficult words are <mark>not always</mark> important.</p><p class=\"ja\">難しい単語がいつも重要とは限らない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not ＋ 全部を表す語 ＝ 部分否定</b>（「〜でないものもある」）。全否定は、<b>none / never / neither</b> を使う。</p>",
-  "source": "p-negation.html#ng-partial"
+  "source": "p-negation.html#ng-partial",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:Not all students",
+     "V:like",
+     "O:math."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:Difficult words",
+     "V:are not",
+     "M:always",
+     "C:important."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1159,7 +5797,33 @@
   "id": "ng-not-a-but-b",
   "title": "not A but B / not only A but also B",
   "body": "<div class=\"focus\"><b>着眼点</b><span>A と B は、<b>同じ形</b>。強調したいのは B。</span></div>\n    <div class=\"ex\"><p class=\"en\">The goal is <mark>not to memorize rules but to use them</mark>.</p><p class=\"ja\">目標はルールを暗記することではなく、それを使うことだ。</p></div>\n    <div class=\"ex\"><p class=\"en\">She is <mark>not only</mark> smart <mark>but also</mark> kind.</p><p class=\"ja\">彼女は賢いだけでなく、親切でもある。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not A but B ＝ AではなくB</b>。<b>not only A but also B ＝ AだけでなくBも</b>（Bに重み）。</p>",
-  "source": "p-negation.html#ng-not-a-but-b"
+  "source": "p-negation.html#ng-not-a-but-b",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The goal",
+     "V:is",
+     "C:not to memorize rules but to use them."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:She",
+     "V:is",
+     "C:not only smart but also kind."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1167,7 +5831,48 @@
   "id": "ng-semi",
   "title": "準否定（hardly / scarcely / rarely / seldom / few / little）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>形は肯定でも、意味が<b>「ほとんど〜ない」「めったに〜ない」</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\">There was <mark>hardly</mark> anyone in the room.</p><p class=\"ja\">部屋にはほとんどだれもいなかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">I have <mark>few</mark> friends here.</p><p class=\"ja\">ここには友だちがほとんどいない。</p></div>\n    <div class=\"ex\"><p class=\"en\">I have <mark>a few</mark> friends here.</p><p class=\"ja\">ここには友だちが少しはいる。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>hardly / scarcely ＝ 程度（ほとんど〜ない）</b>、<b>rarely / seldom ＝ 頻度（めったに〜ない）</b>、<b>few ＝ 数</b>、<b>little ＝ 量</b>がほとんどない（否定的）。<b>a few / a little ＝ 少しある</b>（肯定的）。<b>only a few ＝ ほとんどない</b>、<b>quite a few ＝ かなり多い</b>。</p>\n    <p class=\"warn\"><b>注意</b>：hardly / scarcely と not は<b>併用しない</b>（× not hardly）。</p>",
-  "source": "p-negation.html#ng-semi"
+  "source": "p-negation.html#ng-semi",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SV",
+    "parts": [
+     "X:There",
+     "V:was",
+     "S:hardly anyone",
+     "M:in the room."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have",
+     "O:few friends",
+     "M:here."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have",
+     "O:a few friends",
+     "M:here."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1175,7 +5880,45 @@
   "id": "ng-no-noun",
   "title": "no ＋名詞（1つも〜ない）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>名詞の前の <b>no</b> は、<b>not any</b> の意味。</span></div>\n    <div class=\"ex\"><p class=\"en\">I have <mark>no time</mark>.</p><p class=\"ja\">私には時間がまったくない。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>No student</mark> came to the party.</p><p class=\"ja\">パーティーに来た学生は1人もいなかった。</p></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>no fool</mark>.</p><p class=\"ja\">彼は決して愚か者ではない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>no ＋ 名詞 ＝ 少しも〜ない</b>。主語にあれば「〜する人は誰も…ない」。<b>be no ＋ 名詞</b>は、強い否定（決して〜ではない）。</p>",
-  "source": "p-negation.html#ng-no-noun"
+  "source": "p-negation.html#ng-no-noun",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "have"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:have",
+     "O:no time."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "come"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:No student",
+     "V:came",
+     "M:to the party."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:no fool."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1183,7 +5926,34 @@
   "id": "ng-no-longer",
   "title": "no longer / not ... any longer / no more",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>もはや〜ない</b>を表す表現。</span></div>\n    <div class=\"ex\"><p class=\"en\">He <mark>no longer</mark> lives here.</p><p class=\"ja\">彼はもうここには住んでいない。</p></div>\n    <div class=\"ex\"><p class=\"en\">I can't wait <mark>any longer</mark>.</p><p class=\"ja\">私はこれ以上待てない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>no longer ＝ not ... any longer ＝ もはや〜ない</b>（時間）。<b>no more</b> は、程度や数量の「もう〜ない」にも使う。</p>",
-  "source": "p-negation.html#ng-no-longer"
+  "source": "p-negation.html#ng-no-longer",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "live"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "M:no longer",
+     "V:lives",
+     "M:here."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "wait"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:can't wait",
+     "M:any longer."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1191,7 +5961,34 @@
   "id": "ng-strong",
   "title": "強い否定の副詞句（not at all / not in the least など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>少しも〜ない</b>を表す表現。</span></div>\n    <div class=\"ex\"><p class=\"en\">I'm <mark>not in the least</mark> tired.</p><p class=\"ja\">私は少しも疲れていない。</p></div>\n    <div class=\"ex\"><p class=\"en\">There was <mark>not a single</mark> mistake.</p><p class=\"ja\">間違いは1つもなかった。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not at all / not a bit / not in the least / not a single 〜 ＝ 少しも〜ない</b>。</p>",
-  "source": "p-negation.html#ng-strong"
+  "source": "p-negation.html#ng-strong",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:I",
+     "V:'m not",
+     "M:in the least",
+     "C:tired."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SV",
+    "parts": [
+     "X:There",
+     "V:was not",
+     "S:a single mistake."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1199,7 +5996,47 @@
   "id": "ng-double",
   "title": "二重否定（否定＋否定＝強い肯定）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>否定語が2つ</b>出ている。</span></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>never</mark> see this picture <mark>without</mark> thinking of my mother.</p><p class=\"ja\">この絵を見ると、必ず母を思い出す。</p></div>\n    <div class=\"ex\"><p class=\"en\">There is <mark>no</mark> rule <mark>without</mark> exceptions.</p><p class=\"ja\">例外のない規則はない。</p></div>\n    <div class=\"ex\"><p class=\"en\">It is <mark>not impossible</mark>.</p><p class=\"ja\">不可能ではない。（可能かもしれない）</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>never ... without -ing ＝ 〜すると必ず…する</b>、<b>no ... without ~ ＝ 〜のない…はない</b>。否定を2回打ち消して、肯定に読み替える。</p>",
-  "source": "p-negation.html#ng-double"
+  "source": "p-negation.html#ng-double",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "see"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "M:never",
+     "V:see",
+     "O:this picture",
+     "M:without thinking of my mother."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SV",
+    "parts": [
+     "X:There",
+     "V:is",
+     "S:no rule without exceptions."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:It",
+     "V:is not",
+     "C:impossible."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1207,7 +6044,45 @@
   "id": "ng-idioms",
   "title": "否定を含む慣用表現",
   "body": "<div class=\"focus\"><b>着眼点</b><span>形と意味が<b>ずれている</b>ので、まとめて覚える。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>表現</th><th>意味</th></tr>\n      <tr><td>nothing but 〜</td><td>〜だけ（＝ only）</td></tr>\n      <tr><td>anything but 〜</td><td>決して〜ではない</td></tr>\n      <tr><td>all but 〜</td><td>ほとんど〜（＝ almost）</td></tr>\n      <tr><td>far from 〜</td><td>決して〜ではない</td></tr>\n      <tr><td>free from / free of 〜</td><td>〜がない</td></tr>\n      <tr><td>by no means 〜</td><td>決して〜ない</td></tr>\n      <tr><td>none other than 〜</td><td>他ならぬ〜</td></tr>\n      <tr><td>cannot ... too 〜</td><td>いくら〜してもしすぎない</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">He is <mark>anything but</mark> a fool.</p><p class=\"ja\">彼は決して愚か者ではない。</p></div>\n    <div class=\"ex\"><p class=\"en\">The work is <mark>far from</mark> finished.</p><p class=\"ja\">その仕事は少しも終わっていない。</p></div>\n    <div class=\"ex\"><p class=\"en\">You <mark>cannot</mark> be <mark>too</mark> careful.</p><p class=\"ja\">いくら注意してもしすぎることはない。</p></div>\n    <p class=\"warn\"><b>注意</b>：<b>nothing but（〜だけ）</b> と <b>anything but（決して〜ない）</b> は、逆の方向。</p>",
-  "source": "p-negation.html#ng-idioms"
+  "source": "p-negation.html#ng-idioms",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:He",
+     "V:is",
+     "C:anything but a fool."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The work",
+     "V:is",
+     "C:far from finished."
+    ]
+   },
+   {
+    "pos": "2",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:You",
+     "V:cannot be",
+     "C:too careful."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1215,7 +6090,21 @@
   "id": "ng-hidden",
   "title": "否定の意味を含む語（fail / refuse / beyond など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>not がなくても</b>、意味が否定になる語句。</span></div>\n    <div class=\"tablewrap\"><table>\n      <tr><th>語句</th><th>意味</th></tr>\n      <tr><td>fail to do</td><td>〜しない・〜できない</td></tr>\n      <tr><td>refuse / deny</td><td>拒否する・否定する</td></tr>\n      <tr><td>lack / absent</td><td>欠けている・いない</td></tr>\n      <tr><td>too ... to do</td><td>〜すぎて…できない</td></tr>\n      <tr><td>beyond 〜</td><td>〜の及ばない：beyond my understanding（理解できない）</td></tr>\n      <tr><td>above 〜</td><td>〜しないような：above telling lies（嘘をつくようなことはしない）</td></tr>\n      <tr><td>but for 〜 / without 〜</td><td>〜がなければ</td></tr>\n    </table></div>\n    <div class=\"ex\"><p class=\"en\">The idea is <mark>beyond</mark> my understanding.</p><p class=\"ja\">その考えは、私には理解できない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：肯定文の形でも、<b>意味は否定</b>。訳すときに否定の形に直す。</p>",
-  "source": "p-negation.html#ng-hidden"
+  "source": "p-negation.html#ng-hidden",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "be"
+    ],
+    "form": "SVC",
+    "parts": [
+     "S:The idea",
+     "V:is",
+     "C:beyond my understanding."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1223,7 +6112,21 @@
   "id": "ng-transfer",
   "title": "否定の転移（I don't think ~）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>think / believe / suppose / expect ＋ that 節</b>の否定。</span></div>\n    <div class=\"ex\"><p class=\"en\">I <mark>don't think</mark> he is honest.</p><p class=\"ja\">彼は正直ではないと思う。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：日本語の直訳（思わない）ではなく、<b>「〜でないと思う」</b>と、that 節の中を否定して訳す。not は that 節の内容を否定している。</p>",
-  "source": "p-negation.html#ng-transfer"
+  "source": "p-negation.html#ng-transfer",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "think"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:I",
+     "V:don't think",
+     "O:he is honest."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1231,7 +6134,33 @@
   "id": "ng-scope",
   "title": "否定の範囲（not ... because 〜）",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>not</b> が<b>どこまで</b>を否定しているか。</span></div>\n    <div class=\"ex\"><p class=\"en\">I did <mark>not</mark> leave <mark>because I was angry</mark>.</p><p class=\"ja\">怒ったから出たのではない。（理由を否定）</p></div>\n    <div class=\"ex\"><p class=\"en\">He did not come, <mark>because</mark> he was ill.</p><p class=\"ja\">彼は病気だったので、来なかった。（コンマで区切ると、理由を述べる）</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>not ... because 〜</b> は、「〜だから…したのではない」（理由の否定）と、「〜だから…しなかった」の両方に読める。<b>コンマ・文脈・後ろの but</b> で決める。</p>",
-  "source": "p-negation.html#ng-scope"
+  "source": "p-negation.html#ng-scope",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "leave"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:I",
+     "V:did not leave",
+     "M:because I was angry."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "come"
+    ],
+    "form": "SV",
+    "parts": [
+     "S:He",
+     "V:did not come,",
+     "M:because he was ill."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1239,7 +6168,36 @@
   "id": "ng-emphatic",
   "title": "否定副詞句が文頭に出る倒置（on no account / by no means など）",
   "body": "<div class=\"focus\"><b>着眼点</b><span>文頭の <b>at no time / on no account / under no circumstances / in no way</b>。</span></div>\n    <div class=\"ex\"><p class=\"en\"><mark>On no account should</mark> you open this door.</p><p class=\"ja\">決してこのドアを開けてはならない。</p></div>\n    <div class=\"ex\"><p class=\"en\"><mark>Under no circumstances will</mark> I agree.</p><p class=\"ja\">どんな場合でも、私は同意しない。</p></div>\n    <p class=\"tip\"><b>ポイント</b>：<b>否定語句が文頭に出ると、倒置</b>（助動詞 ＋ S ＋ V）になる。「決して〜ない」と強く訳す。</p>",
-  "source": "p-negation.html#ng-emphatic"
+  "source": "p-negation.html#ng-emphatic",
+  "examples": [
+   {
+    "pos": "0",
+    "verbs": [
+     "open"
+    ],
+    "form": "SVO",
+    "parts": [
+     "M:On no account",
+     "V:should",
+     "S:you",
+     "V:open",
+     "O:this door."
+    ]
+   },
+   {
+    "pos": "1",
+    "verbs": [
+     "agree"
+    ],
+    "form": "SV",
+    "parts": [
+     "M:Under no circumstances",
+     "V:will",
+     "S:I",
+     "V:agree."
+    ]
+   }
+  ]
  },
  {
   "chapter": "否定",
@@ -1247,6 +6205,34 @@
   "id": "ng-question",
   "title": "否定疑問文・付加疑問文",
   "body": "<div class=\"focus\"><b>着眼点</b><span><b>Don't you 〜?</b> や、文末の <b>..., don't you?</b>。</span></div>\n    <p class=\"line\"><b>線引き</b>：読解の得点には直結しにくい。<b>否定疑問文は「〜ではないのですか」</b>、答え方が日本語と逆になる（yes/no は、答えの内容が肯定か否定かで決まる）と知っていれば十分。</p>",
-  "source": "p-negation.html#ng-question"
+  "source": "p-negation.html#ng-question",
+  "examples": [
+   {
+    "pos": "t",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "V:Don't",
+     "S:you",
+     "V:like",
+     "O:tea?"
+    ]
+   },
+   {
+    "pos": "t",
+    "verbs": [
+     "like"
+    ],
+    "form": "SVO",
+    "parts": [
+     "S:You",
+     "V:like",
+     "O:tea,",
+     "X:don't you?"
+    ]
+   }
+  ]
  }
 ]
