@@ -19,7 +19,7 @@ function display(item){
   const i=hits.indexOf(item);
   page.innerHTML=(mode===1||mode===2?'<a href="#'+(mode===1?'form-':'verb-')+encodeURIComponent(choice)+'">← '+choice+' の例文一覧</a><br>':'')+'<small>'+item.chapter+'　/　'+item.group+'</small><h2>'+item.title+'</h2>'+item.body+
     '<footer>'+(i>0?'<a href="#'+hits[i-1].id+'">← 前の項目</a>':'')+
-    (item.source?'<a href="../'+item.source+'">元の教材を開く</a>':'')+
+    (item.source?'<a href="../'+item.source+'">'+(item.quiz?'この項目の問題を解く →':'攻略ノートで開く →')+'</a>':'')+
     (i+1<hits.length?'<a href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
   const examples=item.examples;
   const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
@@ -123,7 +123,7 @@ function route(){
   page.focus({preventScroll:true});page.scrollIntoView({block:'start'});
 }
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
-fetch('curriculum.json?v=5').then(r=>r.json()).then(data=>{
+fetch('curriculum.json?v=6').then(r=>r.json()).then(data=>{
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
     return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id,...x.examples.map(sentence)].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}

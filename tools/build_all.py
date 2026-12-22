@@ -15,9 +15,9 @@ from content import order, modifier, clause, verbal, compare, negation, subj, ve
 PATTERN_PAGES = [order, modifier, clause, verbal, compare, negation, subj, verbs]
 TIER_LABEL = {"must": "必須", "core": "差がつく", "skip": "ここまで不要"}
 
-NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("symbols.html", "記号"), ("grammar.html", "文法"),
+NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法"),
        ("patterns.html", "構文"), ("before-reading.html", "長文の前に"),
-       ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("review.html", "復習"), ("progress.html", "記録")]
+       ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("review.html", "復習"), ("progress.html", "記録"), ("reference/", "総合文法書")]
 
 HEAD = """<!doctype html>
 <html lang="ja">
@@ -137,6 +137,37 @@ def build_category(idx):
     return n
 
 
+# 差がつく扱いにする「文の基本」の項目。残りは必須
+BASICS_CORE = {"ref-articles", "ref-count", "ref-pronouns"}
+
+
+def build_basics():
+    """文の基本（5文型・品詞・時制）。中身は総合文法書と共通（tools/basics_items.py）。"""
+    import basics_items
+    where = {}
+    for fname, _ in item_pages():
+        if fname != "basics.html":
+            for m in ITEM_RE.finditer((ROOT / fname).read_text(encoding="utf-8")):
+                where[m.group(2)] = fname
+    parts = [HEAD.format(title="文の基本", desc="第1〜第5文型の見分け方と、品詞・冠詞・時制・前置詞の基本。例文を主語・動詞・目的語・補語に分けて示す。"),
+             "  <h1>文の基本</h1>",
+             '  <p class="lead">5文型・品詞・時制。ここで使う<b>主語（S）・動詞（V）・目的語（O）・補語（C）</b>が、このあとの全ページの土台になる。</p>',
+             TOOLBAR]
+    group = None
+    for it in basics_items.items:
+        if it["chapter"] != group:
+            group = it["chapter"]
+            parts.append("  <h2>%s</h2>\n" % group)
+        tier = "core" if it["id"] in BASICS_CORE else "must"
+        body = re.sub(r'<div class="focus">(.*?)</div>', r'<div class="focus"><b>着眼点</b><span>\1</span></div>', it["body"], count=1)
+        body = re.sub(r'href="#([^"]+)"', lambda m: 'href="%s#%s"' % (where.get(m.group(1), ""), m.group(1)), body)
+        parts.append('  <article class="item" data-tier="%s" id="%s">\n    <header><span class="tier tier-%s">%s</span><h3>%s</h3></header>\n    %s\n'
+                     '    <label class="done"><input type="checkbox" data-id="ba-%s"> 理解した</label>\n  </article>\n' % (tier, it["id"], tier, TIER_LABEL[tier], it["title"], body, it["id"]))
+    parts.append('  <footer>\n    <p><a href="reference/#quiz">文型の判別演習 10問 →</a></p>\n    <p><a href="symbols.html">次は「記号」へ →</a></p>\n    <p class="note"><a href="privacy.html">プライバシーポリシー</a></p>\n  </footer>\n')
+    parts.append(FOOT)
+    write_generated("basics.html", "\n".join(parts))
+
+
 def build_hub():
     cards, total, tiers = [], 0, {"must": 0, "core": 0, "skip": 0}
     for m in PATTERN_PAGES:
@@ -182,7 +213,7 @@ def sync_nav():
             lines.append('    <a href="%s"%s>%s</a>' % (f, a, n))
         lines.append("  </nav>")
         return "\n".join(lines)
-    targets = [f for f, _ in NAV] + [m.PAGE["file"] for m in PATTERN_PAGES] + ["before-reading.html"]
+    targets = [f for f, _ in NAV if f.endswith(".html")] + ["privacy.html"] + [m.PAGE["file"] for m in PATTERN_PAGES] + ["before-reading.html"]
     for f in dict.fromkeys(targets):
         p = ROOT / f
         t = p.read_text(encoding="utf-8")
@@ -234,7 +265,7 @@ def build_skip_section():
 
 
 def build_manifest():
-    pages = [("symbols.html", "記号"), ("grammar.html", "文法")] + \
+    pages = [("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法")] + \
             [(m.PAGE["file"], m.PAGE["name"]) for m in PATTERN_PAGES] + \
             [("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
     items, info, ids = [], {}, set()
@@ -290,7 +321,7 @@ def _plain(s):
 
 def item_pages():
     """項目を持つページ（順序つき）: (ファイル名, 表示名)"""
-    return [("symbols.html", "記号"), ("grammar.html", "文法")] + \
+    return [("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法")] + \
            [(m.PAGE["file"], m.PAGE["name"]) for m in PATTERN_PAGES] + \
            [("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
 
@@ -307,11 +338,8 @@ def build_search():
             title = _plain(re.search(r"<h3>(.*?)</h3>", body, re.S).group(1))
             text = _plain(body.replace("理解した", ""))
             docs.append({"id": _id, "p": fname, "pn": label, "t": tier, "ti": title, "x": text})
-    # 総合文法書だけにある項目と、動詞別の例文
+    # 総合文法書の、動詞別の例文
     ref = json.loads((ROOT / "reference" / "curriculum.json").read_text(encoding="utf-8"))
-    for r in ref:
-        if not r["source"]:
-            docs.append({"id": r["id"], "p": "reference/", "pn": "総合文法書", "t": "", "ti": r["title"], "x": _plain(r["body"]) + " " + r.get("alias", "")})
     for v in sorted({v for r in ref for e in r["examples"] for v in e["verbs"]}):
         docs.append({"id": "verb-" + v, "p": "reference/", "pn": "総合文法書", "t": "", "ti": v + "（動詞別の例文）", "x": "動詞 " + v + " がとる文型と例文"})
     # 分野・ページ単位の検索対象
@@ -580,6 +608,7 @@ def build_toc_page():
 
 if __name__ == "__main__":
     counts = [build_category(i) for i in range(len(PATTERN_PAGES))]
+    build_basics()
     total, tiers = build_hub()
     build_toc_page()
     sync_nav()

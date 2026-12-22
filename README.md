@@ -7,6 +7,8 @@
 - `index.html` トップ（3段階の線引き・学ぶ順・使い方）
 - `review.html` 復習（予定日が来た問題と、できなかった問題）
 - `guide.html` 使い方（手書きHTML。ボタン名や機能を変えたら、ここも直す）
+- `basics.html` 文の基本（**自動生成**。元データは `tools/basics_items.py` と `tools/reference.psv`。総合文法書と共通）
+- `reference/` 総合文法書（**自動生成**。攻略ノートの辞書という位置づけ。独自の項目は置かず、必ず攻略ノート側に元の項目を作る）
 - `symbols.html` 記号の役割（手書きHTML）
 - `grammar.html` 文法リファレンス（手書きHTML）
 - `patterns.html` 構文ライブラリの入口（**自動生成**）

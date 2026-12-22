@@ -55,6 +55,7 @@
     { id: 'n50', icon: '✨', name: '50項目クリア', desc: '50項目を理解した', test: function (s) { return s.done >= 50; } },
     { id: 'n100', icon: '🎖️', name: '100項目クリア', desc: '100項目を理解した', test: function (s) { return s.done >= 100; } },
     { id: 'n150', icon: '🥇', name: '150項目クリア', desc: '150項目を理解した', test: function (s) { return s.done >= 150; } },
+    { id: 'must-basics', icon: '🧱', name: '土台完成', desc: '「文の基本」の必須をすべて理解した', test: mustDone('basics.html') },
     { id: 'must-symbols', icon: '✍️', name: '記号マスター', desc: '「記号」の必須をすべて理解した', test: mustDone('symbols.html') },
     { id: 'must-grammar', icon: '📘', name: '文法マスター', desc: '「文法」の必須をすべて理解した', test: mustDone('grammar.html') },
     { id: 'must-order', icon: '🔀', name: '語順の達人', desc: '「語順・特殊な構造」の必須をすべて理解した', test: mustDone('p-order.html') },

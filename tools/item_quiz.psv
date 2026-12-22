@@ -91,3 +91,18 @@ summary|字数を超えたとき、削る順番を答えなさい。|重複 → 
 blank|空所補充で、選択肢を入れる前に決めることを2つ答えなさい。|空所の品詞 ／ 前後の論理関係|最後に、選択肢を入れて次の文まで読み直す。
 content-match|選択肢に all / never / only があったら、どうするか。|言いすぎを疑い、本文に同じ強さの語があるか確かめる|極端な語だけで×と決めない。本文に同じ強さの表現があれば、正解になりうる。
 time|マーク式で問題に詰まったら、どうするか。|仮の答えを塗り、印をつけて次へ進む|塗り忘れを防ぎ、見直しの時間で戻る。
+pattern-1|文型を答えなさい。<br><i>The bus stops in front of my house.</i>|第1文型（SV）|S：The bus、V：stops。in front of my house は場所を表す修飾語なので外す。
+pattern-2|文型を答えなさい。<br><i>The milk went bad.</i>|第2文型（SVC）|The milk ＝ bad の関係。went は「〜になった」。
+pattern-3|文型を答えなさい。<br><i>She plays the piano every day.</i>|第3文型（SVO）|「何を」の答えが the piano。every day は時を表す修飾語。
+pattern-4|文型を答えなさい。<br><i>My uncle gave me a watch.</i>|第4文型（SVOO）|me（人）と a watch（物）の2つが目的語。me ＝ a watch ではない。
+pattern-5|文型を答えなさい。<br><i>The movie made him famous.</i>|第5文型（SVOC）|him ＝ famous の関係（彼が有名になった）が成り立つ。
+ref-basics|下線部は補語か、目的語か。<br>① <i>He became <u>a doctor</u>.</i>　② <i>He met <u>a doctor</u>.</i>|① 補語　② 目的語|①は He ＝ a doctor。②は He と a doctor が別の人。
+ref-objects|文型を答えなさい。<br>① <i>They named the cat Momo.</i>　② <i>They gave the cat milk.</i>|① 第5文型（SVOC）　② 第4文型（SVOO）|①は the cat ＝ Momo。②は the cat と milk が別のもの。
+ref-articles|（　）に a か an を入れなさい。<br>① <i>(　) hour</i>　② <i>(　) university</i>|① an　② a|つづりではなく、直後の音で決める。hour は母音、university は「ユ」の子音で始まる。
+ref-count|誤りを直しなさい。<br><i>I need many informations.</i>|I need much（a lot of）information.|information は数えられないので、複数形にせず、many も使わない。
+ref-pronouns|（　）に it か one を入れなさい。<br><i>My umbrella is broken. I need to buy a new (　).</i>|one|壊れた傘そのものではなく、同じ種類の別の1本を指す。
+ref-tense|誤りを直しなさい。<br><i>I am knowing his name.</i>|I know his name.|know は状態を表す動詞なので、ふつう進行形にしない。
+ref-past|どちらが先に起きたか。<br><i>When I got home, my family had eaten dinner.</i>|家族が夕食を食べ終えたこと|had eaten は、got home よりさらに前を表す。
+ref-future|正しい形を選びなさい。<br><i>I don't know when she (comes / will come) back.</i>|will come|when 以下は know の目的語（名詞節）。「いつ〜か」なので未来は will で表す。
+ref-adverb|正しい形を選びなさい。<br><i>He speaks English (fluent / fluently).</i>|fluently|「話し方」を説明し、動詞 speaks にかかるので副詞。
+ref-prep|（　）に while か during を入れなさい。<br><i>I fell asleep (　) the movie.</i>|during|後ろが名詞 the movie なので前置詞。while の後ろには S＋V が来る。
