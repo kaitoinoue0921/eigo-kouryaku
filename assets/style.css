@@ -402,3 +402,10 @@ a.mchip:hover{background:var(--edge,var(--ink));color:var(--surface);border-colo
 .home-go b::after{content:" →"}
 .home-go span{font-size:.92rem;opacity:.85}
 .home-go.sub{background:var(--surface);color:var(--ink);border:2px solid var(--must)}
+
+/* 例文を S・V・O・C に分ける（文の基本） */
+.parts{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.parts span{background:var(--surface-2);border:1px solid var(--rule);border-radius:8px;padding:5px 12px;font:1.1rem/1.5 Georgia,serif;max-width:100%}
+.parts b{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:.75rem;color:var(--ink-soft)}
+.parts span:nth-child(2){background:var(--core-soft)}
+.parts span:nth-child(2) b{color:var(--core)}
