@@ -31,4 +31,21 @@ for n, key in enumerate(chapters):
             body=re.sub(r'href="(?:[\w-]+.html)?#','href="#',body)
             items.append(dict(chapter=name,group=group,id=id_,title=title,body=body,source=file+'#'+id_))
 assert len({i['id'] for i in items})==len(items)>=155
+# Keep annotations tied to the legacy article ID and verify against source examples.
+import html
+by_id={x['id']:x for x in items}
+for item in items:
+    item['examples']=[]
+for line in Path('tools/structures.psv').read_text().splitlines():
+    key,pos,verbs,form,*parts=line.split('|')
+    assert form in ['SV','SVC','SVO','SVOO','SVOC','特殊']
+    assert all(p[0] in 'SVOCMX' and p[1]==':' for p in parts),line
+    by_id[key]['examples'].append(dict(pos=pos,verbs=verbs.split(','),form=form,parts=parts))
+def compact(s):
+    return re.sub(r'[\s／]','',html.unescape(re.sub('<[^>]+>','',s)))
+for item in items:
+    originals=re.findall('<p class="en">(.*?)</p>',item['body'],re.S)
+    for j,en in enumerate(originals):
+        annotated=''.join(p[2:] for e in item['examples'] if e['pos']==str(j) for p in e['parts'])
+        assert compact(en)==compact(annotated),(item['id'],en,annotated)
 Path('reference/curriculum.json').write_text(json.dumps(items,ensure_ascii=False,indent=1)+'\n')

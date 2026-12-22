@@ -1,53 +1,152 @@
-const page=document.querySelector('#page'), tree=document.querySelector('#tree'),
-  query=document.querySelector('#search'), tabs=[...document.querySelectorAll('button')];
-const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s・＋+]/g,'');
-let all=[], hits=[], mode=0;
+const page=document.querySelector('#page'),tree=document.querySelector('#tree'),
+  query=document.querySelector('#search'),tabs=[...document.querySelectorAll('#tabs button')],
+  picker=document.querySelector('#picker'),count=document.querySelector('#count');
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s・＋+]/g,'')
+  .replace(/([一二三四五])文型/g,(_,n)=>('一二三四五'.indexOf(n)+1)+'文型');
+const verbKeys=new Map();
+const roles={S:'主語',V:'動詞',O:'目的語',C:'補語',M:'修飾語',X:'その他'};
+const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const splitView=parts=>'<div class="parts">'+parts.map(p=>'<span class="r'+p[0]+'"><b>'+p[0]+' '+roles[p[0]]+'</b>'+escapeText(p.slice(2))+'</span>').join('')+'</div>';
+const sentence=e=>e.parts.map(p=>p.slice(2)).join(' ');
+let all=[],hits=[],verbs=[],mode=0,choice='',matched=new Map();
+function breakdown(e){
+  return '<div class="analysis"><a href="#form-'+e.form+'">'+label(e.form)+'</a>　'+
+    e.verbs.map(v=>'<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>').join('・')+splitView(e.parts)+'</div>';
+}
 function display(item){
-  if(!item){page.textContent='該当する項目がありません。検索語を減らすか、目次に切り替えてください。';return}
+  if(!item){page.textContent='該当する項目がありません。検索語を減らすか、別の索引を選んでください。';return}
   document.title=item.title+'｜総合文法書';
   const i=hits.indexOf(item);
-  page.innerHTML='<small>'+item.chapter+'　/　'+item.group+'</small><h2>'+item.title+'</h2>'+item.body+
+  page.innerHTML=(mode===1||mode===2?'<a href="#'+(mode===1?'form-':'verb-')+encodeURIComponent(choice)+'">← '+choice+' の例文一覧</a><br>':'')+'<small>'+item.chapter+'　/　'+item.group+'</small><h2>'+item.title+'</h2>'+item.body+
     '<footer>'+(i>0?'<a href="#'+hits[i-1].id+'">← 前の項目</a>':'')+
     (item.source?'<a href="../'+item.source+'">元の教材を開く</a>':'')+
     (i+1<hits.length?'<a href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
+  const examples=item.examples;
+  const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
+  for(const v of new Set(examples.flatMap(e=>e.verbs)))shortcuts.push('<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>');
+  page.querySelector('h2').insertAdjacentHTML('afterend','<div class="tags">'+shortcuts.join('')+'</div>');
+  page.querySelectorAll('.ex').forEach((box,j)=>{
+    const group=examples.filter(e=>e.pos===String(j));
+    if(group.length)box.insertAdjacentHTML('beforeend',group.map(breakdown).join(''));
+  });
+  const extra=examples.filter(e=>e.pos==='t').slice(item.form?1:0);
+  if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(breakdown).join(''));
+  if(examples.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<p class="caption">主節を基準に、助動詞を含む動詞句を V と表示。形式主語・目的語とその内容には同じ記号を使います。X は接続語や省略表現などです。</p>');
   tree.querySelectorAll('a').forEach(a=>{
     if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');a.closest('details').open=true}
     else a.removeAttribute('aria-current')
   });
 }
-function filter(selected){
-  const words=query.value.trim().split(/\s+/).map(norm);
-  hits=all.filter(x=>(mode===0||mode===1&&x.form||mode===2&&x.table||mode===3&&x.warn)&&words.every(w=>/^(sv|svc|svo|svoo|svoc)$/.test(w)&&x.form ? x.form.toLowerCase()===w : x.text.includes(w)));
-  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
-  document.querySelector('#count').textContent=hits.length+' / '+all.length+' 項目';
-  tree.replaceChildren();
-  let last,group,branch;
-  for(const x of hits){
-    if(last!==x.chapter){
-      last=x.chapter;group=null;branch=document.createElement('details');
-      branch.innerHTML='<summary>'+last+'</summary>';branch.open=!!query.value;tree.append(branch)
-    }
-    if(group!==x.group){group=x.group;let h=document.createElement('b');h.textContent=group;branch.append(h)}
-    let a=document.createElement('a');a.href='#'+x.id;a.textContent=x.title;branch.append(a)
+function overview(){
+  const title=mode===1?label(choice):choice;
+  document.title=title+'｜総合文法書';
+  page.innerHTML='<small>例文から引く　/　'+(mode===1?'文型別':'動詞別')+'</small><h2>'+title+'</h2>';
+  if(choice==='make')page.insertAdjacentHTML('beforeend','<div class="tablewrap"><table><tr><th>文型</th><th>意味</th><th>例</th></tr><tr><td>SVO</td><td>物を作る</td><td>I made a cake.</td></tr><tr><td>SVOO</td><td>人に物を作る</td><td>I made her a cake.</td></tr><tr><td>SVOC</td><td>人をある状態にする</td><td>I made her happy.</td></tr><tr><td>SVOC</td><td>人に動作をさせる</td><td>I made him study.</td></tr></table></div>');
+  const groups=new Map(),seen=new Set();
+  for(const x of hits)for(const e of matched.get(x)){
+    const key=mode===1?x.title:label(e.form);
+    const id=key+sentence(e);
+    if(seen.has(id))continue;
+    seen.add(id);
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push({x,e});
   }
-  display(selected||hits[0]);
+  const entries=[...groups];
+  if(mode===2)entries.sort(([a],[b])=>a.localeCompare(b,'ja'));
+  page.insertAdjacentHTML('beforeend','<p class="caption">収録例の主節での使い方です。下の項目名から文法解説に進めます。</p>'+
+    entries.map(([k,rows])=>'<details '+(entries.length<=6||!!query.value?'open':'')+'><summary>'+k+'　'+rows.length+'例</summary>'+rows.map(({x,e})=>splitView(e.parts)+'<a href="#'+x.id+'">'+x.title+' →</a>').join('')+'</details>').join(''));
 }
-function follow(event){
-  if(event && event.newURL!==location.href)return;
-  const item=all.find(x=>x.id===location.hash.slice(1));
-  if(!item){query.value='';mode=0;filter();return}
-  if(!hits.includes(item)){mode=0;query.value='';filter(item)}else display(item);
+function filter(selected){
+  const full=norm(query.value);
+  const words=verbs.some(v=>norm(v)===full)||forms.some(f=>norm(f)===full)?[full]:query.value.trim().split(/\s+/).filter(Boolean).map(norm);
+  matched.clear();
+  hits=all.filter(x=>{
+    if(mode===3&&!x.table||mode===4&&!x.warn)return false;
+    let examples=x.examples;
+    if(mode===1)examples=examples.filter(e=>e.form===choice);
+    if(mode===2)examples=examples.filter(e=>e.verbs.includes(choice));
+    for(const w of words){
+      const form=forms.find((f,i)=>w===f.toLowerCase()||w==='第'+(i+1)+'文型'||w===(i+1)+'文型');
+      if(form)examples=examples.filter(e=>e.form===form);
+      else if(verbKeys.has(w))examples=examples.filter(e=>e.verbs.includes(verbKeys.get(w)));
+      else if(!x.text.includes(w)&&!examples.some(e=>e.verbs.some(v=>norm(v).startsWith(w))))return false;
+    }
+    if(!examples.length&&(mode===1||mode===2||examples!==x.examples))return false;
+    matched.set(x,examples);return true;
+  });
+  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+  count.textContent=hits.length+' / '+all.length+' 項目';
+  tree.replaceChildren();
+  const branches=new Map();
+  for(const x of hits){
+    const chapter=mode===2?label(matched.get(x)[0].form):x.chapter;
+    if(!branches.has(chapter)){
+      const d=document.createElement('details');
+      d.innerHTML='<summary>'+chapter+'</summary>';d.open=!!query.value||hits.length<12;
+      tree.append(d);branches.set(chapter,d);
+    }
+    const d=branches.get(chapter);
+    if(mode!==2&&d.dataset.group!==x.group){
+      d.dataset.group=x.group;let h=document.createElement('b');h.textContent=x.group;d.append(h)
+    }
+    let a=document.createElement('a');a.href='#'+x.id;a.textContent=x.title;d.append(a)
+  }
+  if(!selected&&hits.length&&(mode===1||mode===2))overview();
+  else display(selected||hits[0]);
+}
+function setMode(n,value){
+  mode=n;choice=value||'';
+  picker.hidden=n!==1&&n!==2;
+  if(!picker.hidden){
+    picker.replaceChildren();
+    for(const k of n===1?[...forms,'特殊']:verbs)picker.add(new Option(n===1?label(k):k,k));
+    picker.value=choice;
+  }
+  query.value='';filter();
+}
+function route(){
+  let key;
+  try{key=decodeURIComponent(location.hash.slice(1))}catch{key=''}
+  if(key==='guide'||key==='quiz'){
+    setMode(0);document.title=(key==='guide'?'文型判別':'判別演習')+'｜総合文法書';
+    key==='guide'?guide():practice();
+  }else if(key.startsWith('verb-')&&verbs.includes(key.slice(5)))setMode(2,key.slice(5));
+  else if(key.startsWith('form-')&&[...forms,'特殊'].includes(key.slice(5)))setMode(1,key.slice(5));
+  else{
+    const item=all.find(x=>x.id===key);
+    if(!item){setMode(0);return}
+    if(!hits.includes(item)){setMode(0)}
+    display(item)
+  }
   page.focus({preventScroll:true});page.scrollIntoView({block:'start'});
 }
-function reset(){history.replaceState(null,'',location.pathname+location.search);filter()}
-fetch('curriculum.json').then(r=>r.json()).then(data=>{
+function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
+fetch('curriculum.json?v=3').then(r=>r.json()).then(data=>{
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
-    return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
+    return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id,...x.examples.map(sentence)].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
   });
-  query.oninput=reset;
-  tabs.forEach((b,i)=>b.onclick=()=>{mode=i;reset()});
-  window.addEventListener('hashchange',follow);
-  tree.onclick=e=>{if(e.target.hash&&e.target.hash===location.hash)follow()};
-  follow()
+  verbs=[...new Set(all.flatMap(x=>x.examples.flatMap(e=>e.verbs)))].sort();
+  verbs.forEach(v=>verbKeys.set(norm(v),v));
+  query.oninput=()=>{
+    clearHash();
+    if(mode===2||mode===1){
+      const value=norm(query.value);
+      if(mode===2){
+        const v=verbKeys.get(value)||verbs.find(v=>value&&norm(v).startsWith(value));
+        if(v)choice=picker.value=v;
+      }
+      if(mode===1)choice=picker.value=forms.find((f,i)=>value===f.toLowerCase()||value==='第'+(i+1)+'文型'||value===(i+1)+'文型')||choice;
+    }
+    filter();
+  };
+  tabs.forEach((b,i)=>b.onclick=()=>{
+    const val=norm(query.value);
+    const form=forms.find((f,k)=>norm(f)===val||val==='第'+(k+1)+'文型');
+    clearHash();setMode(i,i===1?(form||'SVOC'):i===2?(verbKeys.get(val)||'make'):'')
+  });
+  picker.onchange=()=>{clearHash();setMode(mode,picker.value)};
+  window.addEventListener('hashchange',route);
+  document.addEventListener('click',e=>{if(e.target.hash&&e.target.hash===location.hash)route()});
+  route()
 }).catch(()=>page.innerHTML='読み込めませんでした。<a href="../toc.html">教材一覧へ</a>');

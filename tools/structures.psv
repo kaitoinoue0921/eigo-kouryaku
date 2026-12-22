@@ -1,0 +1,372 @@
+pattern-1|t|sing|SV|S:Birds|V:sing|M:in the morning.
+pattern-2|t|look|SVC|S:She|V:looks|C:happy.
+pattern-3|t|read|SVO|S:She|V:reads|O:a book.
+pattern-4|t|make|SVOO|S:I|V:made|O:her|O:a cake.
+pattern-5|t|make|SVOC|S:I|V:made|O:her|C:happy.
+ref-basics|t|look|SVC|S:She|V:looks|C:happy.
+ref-basics|t|like|SVO|S:She|V:likes|O:music.
+ref-objects|t|make|SVOO|S:I|V:made|O:her|O:tea.
+ref-objects|t|make|SVOC|S:I|V:made|O:her|C:happy.
+ref-objects|t|elect|SVOC|S:We|V:elected|O:him|C:captain.
+ref-articles|t|buy|SVO|S:I|V:bought|O:a book.
+ref-articles|t|be|SVC|S:The book|V:was|C:short.
+ref-count|t|need|SVO|O:How many chairs|V:do|S:we|V:need?
+ref-count|t|need|SVO|O:How much furniture|V:do|S:we|V:need?
+ref-pronouns|t|find,use|SVO|S:I|V:found|O:my pen|X:and|V:used|O:it.
+ref-pronouns|t|lose,buy|SVO|S:I|V:lost|O:my pen|X:and|V:bought|O:a new one.
+ref-tense|t|walk|SV|S:I|V:walk|M:to school.
+ref-tense|t|walk|SV|S:I|V:am walking|M:to school.
+ref-past|t|leave|SV|S:The train|V:left|M:when I arrived.
+ref-past|t|leave|SV|S:The train|V:had left|M:when I arrived.
+ref-future|t|call|SVO|V:Call|O:me|M:when he arrives.
+ref-future|t|wonder|SVO|S:I|V:wonder|O:when he will arrive.
+ref-adverb|t|be|SVC|S:She|V:is|C:careful.
+ref-adverb|t|drive|SV|S:She|V:drives|M:carefully.
+ref-prep|t|stay|SV|S:We|V:stayed|M:home|M:because of the rain.
+ref-prep|t|stay|SV|S:We|V:stayed|M:home|M:because it rained.
+present-perfect|t|finish|SVO|S:I|V:have just finished|O:it.
+present-perfect|t|lose|SVO|S:She|V:has lost|O:her key.
+present-perfect|t|see|SVO|S:I|V:have never seen|O:it.
+present-perfect|t|live|SV|S:I|V:have lived|M:here|M:for ten years.
+to-infinitive|t|be|SVC|S:To read fast|V:is|C:useful.
+to-infinitive|t|have|SVO|S:I|V:have|O:a report to write.
+to-infinitive|t|study|SV|S:He|V:studied|M:hard|M:to pass the exam.
+od-what-idioms|t|be|SVC|S:He|V:is|C:what is called a bookworm.
+od-what-idioms|t|begin|SVO|M:What is worse,|S:it|V:began|O:to rain.
+od-what-idioms|t|be|SVC|S:She|V:is not|C:what she was ten years ago.
+od-what-idioms|t|judge|SVO|S:You|V:should not judge|O:people|M:by what they have.
+od-what-idioms|t|stay|SV|M:What with the rain and the cold,|S:I|V:stayed|M:home.
+od-what-idioms|t|be|特殊|S:Reading|V:is|M:to the mind|C:what food is to the body.
+vs-vt-vi|t|rise|SV|S:The sun|V:rises.
+vs-vt-vi|t|raise|SVO|S:He|V:raised|O:his hand.
+vb-be-to|t|hold|SV|S:The meeting|V:is to be held|M:next week.
+vb-be-to|t|finish|SVO|S:You|V:are to finish|O:it|M:today.
+vb-be-to|t|see|SV|S:Not a star|V:was to be seen.
+vb-be-to|t|see|SVO|S:He|V:was never to see|O:his home|M:again.
+vb-be-to|t|work|SV|M:If you are to succeed,|S:you|V:must work|M:hard.
+vb-bare-inf|t|see|SVO|S:You|V:had better see|O:a doctor.
+vb-bare-inf|t|stay|SV|S:I|V:would rather stay|M:home.
+vb-bare-inf|t|do|SVO|S:He|V:did|O:nothing but complain.
+vb-bare-inf|t|admire|SVO|S:I|V:cannot but admire|O:her.
+cl-as-usage|t|smile|SV|S:She|V:smiled|M:as she opened the door.
+cl-as-usage|t|go|SV|M:As it was late,|S:we|V:went|M:home.
+cl-as-usage|t|notice|SVO|M:As you learn more,|S:you|V:notice|O:more.
+cl-as-usage|t|do|SV|V:Do|M:as you are told.
+cl-as-usage|t|lead|SVO|M:Young as he was,|S:he|V:led|O:the team.
+cp-no-more-than|t|have|SVO|S:He|V:had|O:no more than ten yen.
+cp-no-more-than|t|take|SVO|S:It|V:takes|O:not more than ten minutes.
+cp-no-more-than|t|read|SVO|S:She|V:read|O:no less than fifty books.
+cp-no-more-than|t|take|SVO|S:It|V:takes|O:not less than an hour.
+modal-perfect|0|check|SVO|S:He|V:should have checked|O:the answers|M:again.
+passive|0|show|SV|S:It|V:has been shown|S:that sleep improves memory.
+participle-adj|0|be|SVC|S:The boy standing there|V:is|C:my brother.
+participle-adj|0|be|SVC|S:The book written by him|V:is|C:popular.
+gerund-inf|0|stop|SV|S:She|V:stopped|M:to check the map.
+gerund-inf|0|stop|SVO|S:She|V:stopped|O:checking the map.
+relative-adverb|0|be|SVC|S:This|V:is|C:the town where I was born.
+subjunctive-that|0|insist|SVO|S:The teacher|V:insisted|O:that he take the test again.
+od-long-subject|0|be|SVC|S:What matters most in reading|V:is|C:knowing where the sentence ends.
+od-insertion|0|be|SVC|S:The results,|M:as the authors admit,|V:are|M:still|C:uncertain.
+od-dummy-object|0|find|SVOC|S:I|V:found|O:it|C:difficult|O:to answer the question quickly.
+od-dummy-object|1|make|SVOC|S:Modern technology|V:makes|O:it|C:possible|O:for us to work from home.
+od-wh-to|0|know|SVO|S:I|V:don't know|O:what to do next.
+od-wh-to|1|tell|SVOO|V:Tell|O:me|O:where he lives.
+od-neg-inversion|0|see|SVO|M:Never|V:have|S:I|V:seen|O:such a beautiful sunset.
+od-neg-inversion|1|pass|SVO|M:Not only|V:did|S:she|V:pass|O:the exam,|X:but|S:she|M:also|V:got|O:the top score.
+od-neg-inversion|2|know|SVO|M:Little|V:did|S:he|V:know|O:that his life was about to change.
+od-only|0|realize|SVO|M:Only when I moved abroad|V:did|S:I|V:realize|O:how much I depended on my family.
+od-only|1|solve|SVO|M:Only in this way|V:can|S:we|V:solve|O:the problem.
+od-so-neither|0|like|SVO|S:“I|V:like|O:coffee.”|M:“So|V:do|S:I.”
+od-so-neither|1|swim|SV|S:“I|V:can't swim.”|M:“Neither|V:can|S:I.”
+od-c-inversion|0|come|SV|M:Here|V:comes|S:the bus.
+od-c-inversion|1|be|SVC|C:Happy|V:are|S:those who can find joy in small things.
+od-c-inversion|2|stand|SV|M:On the hill|V:stands|S:an old church.
+od-concessive-inv|0|lead|SVO|M:Young as he was,|S:he|V:led|O:the team.
+od-concessive-inv|1|open|SVO|M:Try as he might,|S:he|V:could not open|O:the door.
+od-cleft|0|be|特殊|S:It|V:was|C:the teacher|X:that solved the problem.
+od-cleft|1|be|特殊|S:It|V:is|M:in the morning|X:that I study best.
+od-cleft|2|be|特殊|S:It|V:was|M:because of the rain|X:that the game was canceled.
+od-emphasis|0|say|SVO|S:He|V:did say|O:so.
+od-emphasis|1|be|SVC|S:This|V:is|C:the very book I was looking for.
+od-emphasis|2|do|SVO|S:She|V:did|O:it|M:herself.
+od-rhetorical|0|know|SVO|S:Who|V:knows|O:what will happen tomorrow?
+od-rhetorical|1|be|SVC|C:What|V:is|S:the use of worrying?
+od-common-ellipsis|0|prefer|SVO|S:Some people|V:prefer|O:tea,|X:while|S:others|V:(prefer)|O:coffee.
+od-common-ellipsis|1|like|SVO|S:Tom|V:likes|O:tennis,|X:and|S:Mary|V:(likes)|O:golf.
+vs-svoc|0|make|SVOC|S:The news|V:made|O:us|C:happy.
+vs-svoc|1|find|SVOC|S:I|V:found|O:the book|C:interesting.
+vs-svoc|2|name|SVOC|S:They|V:named|O:the baby|C:Emma.
+vs-causative|0|make|SVOC|S:The teacher|V:made|O:the students|C:read the text aloud.
+vs-causative|1|let|SVOC|S:My mother|V:let|O:me|C:go.
+vs-causative|2|have|SVOC|S:I|V:had|O:my hair|C:cut.
+vs-causative|3|get|SVOC|S:I|V:got|O:him|C:to fix my bike.
+vs-perception|0|see|SVOC|S:I|V:saw|O:him|C:cross the street.
+vs-perception|1|see|SVOC|S:I|V:saw|O:him|C:crossing the street.
+vs-perception|2|hear|SVOC|S:I|V:heard|O:my name|C:called.
+vs-svo-to|0|want|SVOC|S:I|V:want|O:you|C:to come.
+vs-svo-to|1|force|SVOC|S:The rain|V:forced|O:us|C:to cancel the game.
+vs-from-ing|0|prevent|SVO|S:The heavy rain|V:prevented|O:us|M:from going out.
+vs-from-ing|1|stop|SVO|S:Nothing|V:can stop|O:you|M:from succeeding.
+vs-of|0|deprive|SVO|S:The accident|V:deprived|O:him|M:of his sight.
+vs-of|1|remind|SVO|S:The photo|V:reminds|O:me|M:of my hometown.
+vs-of|2|inform|SVO|S:She|V:informed|O:me|M:of the change.
+vs-with|0|provide|SVO|S:The school|V:provides|O:students|M:with laptops.
+vs-with|1|equip|SV|S:The room|V:is equipped|M:with air conditioning.
+vs-as|0|regard|SVOC|S:Many people|V:regard|O:him|C:as a genius.
+vs-as|1|describe|SVOC|S:The report|V:describes|O:the city|C:as a hub of trade.
+vs-inanimate|0|allow|SVOC|S:This app|V:allows|O:users|C:to review words on the train.
+vs-inanimate|1|take|SVO|S:A few minutes' walk|V:will take|O:you|M:to the station.
+vs-inanimate|2|bring|SVO|S:What|V:brought|O:you|M:here?
+vs-passive-note|0|cover|SV|S:The mountain|V:is covered|M:with snow.
+vs-reflexive|0|help|SVO|M:Please|V:help|O:yourself|M:to the cake.
+vs-it-pattern|0|take|SVOO|S:It|V:takes|O:me|O:an hour|S:to get to school.
+vs-it-pattern|1|turn out|SV|S:It|V:turned out|S:that he was right.
+vs-there|0|remain|特殊|X:There|V:remains|S:a lot to be done.
+vs-there|1|seem|特殊|X:There|V:seems to be|S:a mistake.
+vs-there|2|be|特殊|X:There|V:is|S:no telling what will happen.
+vs-phrasal|0|look into|SVO|S:The committee|V:looked into|O:the matter.
+vs-tense|0|start|SV|M:By the time I arrived,|S:the meeting|V:had|M:already|V:started.
+vs-tense|1|wait|SV|S:I|V:have been waiting|M:for an hour.
+vs-tense|2|say|SVO|S:She|V:said|O:that she was tired.
+vb-sub-inf|0|be|SVC|S:It|V:is|C:important|S:for students to read carefully.
+vb-sub-inf|1|be|SVC|S:It|V:is|C:kind|M:of you|S:to help me.
+vb-perf-inf|0|seem|SVC|S:He|V:seems|C:to have made a mistake.
+vb-perf-inf|1|say|SVC|S:She|V:is said|C:to have been a singer.
+vb-perf-inf|2|solve|SV|S:This problem|V:is to be solved|M:soon.
+vb-indep-inf|0|like|SVO|M:To be honest,|S:I|V:didn't like|O:the plan.
+vb-too-enough|0|be|SVC|S:She|V:is|C:too young to travel alone.
+vb-too-enough|1|be|SVC|S:He|V:is|C:old enough to vote.
+vb-too-enough|2|be|SVC|S:He|V:was|C:kind enough to help me.
+vb-purpose-result|0|study|SV|S:He|V:studied|M:hard|M:in order to pass the exam.
+vb-purpose-result|1|grow|SV|S:She|V:grew up|M:to be a doctor.
+vb-purpose-result|2|rush|SV|S:He|V:rushed|M:to the station,|M:only to find the train gone.
+vb-substitute-inf|0|go|SV|S:You|V:may go|M:if you want to.
+vb-substitute-inf|1|tell|SVOC|S:He|V:told|O:me|C:not to be late.
+vb-gerund-subj|0|mind|SVO|S:I|V:don't mind|O:his staying here.
+vb-gerund-subj|1|be|SVC|S:She|V:is|C:proud of having won the prize.
+vb-gerund-subj|2|regret|SVO|S:He|V:regrets|O:not having studied harder.
+vb-gerund-idioms|0|be|SVC|S:This book|V:is|C:worth reading twice.
+vb-participle-basic|0|meet|SVO|M:Walking along the street,|S:I|V:met|O:an old friend.
+vb-participle-basic|1|ask|SV|M:Not knowing what to do,|S:she|V:asked|M:for help.
+vb-participle-perf-pass|0|go|SV|M:Having finished the work,|S:he|V:went|M:home.
+vb-participle-perf-pass|1|be|SVC|M:(Being) written in simple English,|S:the book|V:is|C:easy to read.
+vb-participle-perf-pass|2|look|SVC|M:Seen from the sky,|S:the island|V:looks|C:like a heart.
+vb-absolute|0|go|SV|M:Weather permitting,|S:we|V:will go|M:camping.
+vb-absolute|1|be|SVC|M:It being Sunday,|S:the shop|V:was|C:closed.
+vb-with-oc|0|sit|SV|S:She|V:was sitting|M:with her legs crossed.
+vb-with-oc|1|listen|SV|S:He|V:listened|M:with his eyes closed.
+vb-with-oc|2|begin|SVO|M:With the sun rising,|S:the birds|V:began|O:to sing.
+vb-participle-idiom|0|rain|SV|M:Judging from the look of the sky,|S:it|V:will rain|M:soon.
+vb-conj-participle|0|find|SVO|M:While walking in the park,|S:I|V:found|O:a wallet.
+vb-conj-participle|1|refuse|SVO|M:When asked about the plan,|S:he|V:refused|O:to answer.
+vb-participle-adj|0|be|SVC|S:The result|V:was|C:surprising.
+vb-participle-adj|1|be|SVC|S:I|V:was|C:surprised at the result.
+md-prep-rel|0|be|SVC|S:This|V:is|C:the house in which he was born.
+md-prep-rel|1|be|SVC|S:The people with whom I work|V:are|C:kind.
+md-prep-rel|2|be|SV|M:There|V:were|S:fifty students,|M:most of whom passed the exam.
+md-rel-adverb|0|be|SVC|S:This|V:is|C:the town where I grew up.
+md-rel-adverb|1|remember|SVO|S:I|V:remember|O:the day when we first met.
+md-rel-adverb|2|be|SVC|S:That|V:is|C:why he was late.
+md-rel-omit|0|be|SVC|S:The book (that) I read yesterday|V:was|C:interesting.
+md-rel-omit|1|be|SVC|S:The girl (who is) standing there|V:is|C:my sister.
+md-nonrestrictive|0|be|SVC|S:My brother,|M:who lives in Osaka,|V:is|C:a doctor.
+md-nonrestrictive|1|say|SVO|S:He|V:said|O:nothing,|M:which made her angry.
+md-what|0|surprise|SVO|S:What she said|V:surprised|O:everyone.
+md-what|1|be|SVC|S:This|V:is|C:what I wanted.
+md-compound-rel|0|choose|SVO|S:You|V:can choose|O:whatever you like.
+md-compound-rel|1|support|SVO|M:Whatever happens,|S:I|V:will support|O:you.
+md-compound-rel|2|smile|SV|M:Whenever I see him,|S:he|V:is smiling.
+md-chain-rel|0|be|SVC|S:He|V:is|C:the man who I think is the best candidate.
+md-chain-rel|1|turn out|SVC|S:The idea that I thought was impossible|V:turned out|C:to work.
+md-participle-post|0|be|SVC|S:The boy standing there|V:is|C:my brother.
+md-participle-post|1|be|SVC|S:The language spoken in Brazil|V:is|C:Portuguese.
+md-adj-post|0|want|SVO|S:I|V:want|O:something cold to drink.
+md-adj-post|1|be|SV|M:There|V:is|S:nothing important|M:in this document.
+md-adj-post|2|be|SVC|S:This|V:is|C:the best solution possible.
+md-to-adj|0|be|SVC|S:She|V:was|C:the first woman to win the prize.
+md-to-adj|1|be|SVC|S:He|V:is|C:the last person to tell a lie.
+md-to-adj|2|have|SVO|S:I|V:have|O:no chance to see him.
+md-to-adj|3|need|SVO|S:I|V:need|O:a house to live in.
+md-prep-phrase|0|see|SVO|S:He|V:saw|O:the man|M:with a telescope.
+md-prep-phrase|1|be|SVC|S:The results of the study on sleep in older adults|V:were|C:surprising.
+md-noun-construction|0|surprise|SVO|S:His arrival|V:surprised|O:us.
+md-noun-construction|1|shock|SVO|S:The destruction of the city by the enemy|V:shocked|O:the world.
+cl-noun-that|0|be|SVC|S:It|V:is|C:true|S:that he made a mistake.
+cl-noun-that|1|be|SVC|S:The problem|V:is|C:that we have no time.
+cl-noun-that|2|be|SVC|S:I|V:was|C:surprised|M:that she came.
+cl-whether-if|0|know|SVO|S:I|V:don't know|O:whether he will come (or not).
+cl-whether-if|1|be|SVC|S:The question|V:is|C:whether this plan is realistic.
+cl-indirect-question|0|wonder|SVO|S:I|V:wonder|O:why he left so early.
+cl-indirect-question|1|matter|SV|S:How we behave|V:matters|M:more than what we say.
+cl-time-cond-present|0|call|SVO|S:I|V:will call|O:you|M:when I arrive.
+cl-time-cond-present|1|stay|SV|M:If it rains tomorrow,|S:we|V:will stay|M:home.
+cl-time-conj|0|start|SV|M:By the time we arrived,|S:the movie|V:had|M:already|V:started.
+cl-time-conj|1|smile|SV|M:The moment she saw him,|S:she|V:smiled.
+cl-hardly-when|0|reach|SVO|M:Hardly|V:had|S:I|V:reached|O:the station|M:when the train left.
+cl-hardly-when|1|sit down|SV|M:No sooner|V:had|S:he|V:sat down|M:than the phone rang.
+cl-not-until|0|be|特殊|S:It|V:was|M:not until I lost my health|X:that|S:I|V:realized|O:its value.
+cl-not-until|1|leave|SV|M:Not until the rain stopped|V:did|S:we|V:leave.
+cl-concession|0|keep|SVC|M:Although he was tired,|S:he|V:kept|C:working.
+cl-concession|1|go|SV|M:Even if it rains,|S:we|V:will go.
+cl-whether-a-or-b|0|do|SVO|M:Whether you like it or not,|S:you|V:have to do|O:it.
+cl-however-order|0|win|SV|M:However hard he tried,|S:he|V:could not win.
+cl-however-order|1|please|SVO|M:No matter how hard you try,|S:you|V:cannot please|O:everyone.
+cl-reason|0|go|SV|M:Now that you have finished the work,|S:you|V:can go|M:home.
+cl-reason|1|differ|SV|S:Humans|V:differ|M:from animals|M:in that they use language.
+cl-purpose|0|speak|SV|S:He|V:spoke|M:slowly|M:so that everyone could understand.
+cl-result|0|be|SVC|S:The passage|V:was|C:so long|M:that few students finished it.
+cl-result|1|be|SVC|S:It|V:was|C:such a difficult book|M:that I gave up.
+cl-result|2|be|SVC|S:He|V:was|C:so kind|M:as to help us.
+cl-condition|0|miss|SVO|M:Unless you hurry,|S:you|V:will miss|O:the bus.
+cl-condition|1|borrow|SVO|S:You|V:can borrow|O:it|M:as long as you return it by Friday.
+cl-condition|2|take|SVO|V:Take|O:an umbrella|M:in case it rains.
+cl-manner|0|do|SV|V:Do|M:as you like.
+cl-manner|1|talk|SV|S:He|V:talks|M:as if he knew everything.
+cl-range|0|be|SVC|M:As far as I know,|S:he|V:is|C:honest.
+cl-range|1|forget|SVO|M:As long as I live,|S:I|V:will|M:never|V:forget|O:this.
+cl-contrast|0|like|SVO|S:Some people|V:like|O:cities,|M:while others prefer the countryside.
+cl-prep-conj|0|stay|SV|S:We|V:stayed|M:home|M:because of the rain.
+cl-prep-conj|1|stay|SV|S:We|V:stayed|M:home|M:because it was raining.
+cl-coordination|0|open|特殊|S:He|V:opened|O:the door,|V:looked|M:around,|X:and|V:stepped|M:inside.
+cl-coordination|1|like|SVO|S:She|V:likes|O:reading books and watching movies.
+cl-so-for-yet|0|rain|SV|S:It|V:was raining,|X:so|S:we|V:stayed|M:home.
+cl-so-for-yet|1|be|SVC|S:He|V:was|C:sad,|X:for|S:he|V:had lost|O:his dog.
+cl-so-for-yet|2|be|SVC|S:She|V:is|C:young,|X:yet|S:she|V:is|C:wise.
+sj-past|0|accept|SVO|M:If I were you,|S:I|V:would accept|O:the offer.
+sj-past|1|read|SV|M:If I had more time,|S:I|V:would read|M:more.
+sj-past-perf|0|pass|SVO|M:If I had studied harder,|S:I|V:would have passed|O:the exam.
+sj-past-perf|1|catch|SVO|M:If he had left earlier,|S:he|V:could have caught|O:the train.
+sj-mixed|0|be|SVC|M:If I had taken the medicine,|S:I|V:would be|C:well|M:now.
+sj-were-to-should|0|postpone|SV|M:If it should rain tomorrow,|S:the game|V:will be postponed.
+sj-were-to-should|1|end|SV|M:If the sun were to disappear,|S:life|V:would end.
+sj-inversion|0|tell|SVO|M:Had I known the truth,|S:I|V:would have told|O:you.
+sj-inversion|1|accept|SVO|M:Were I in your position,|S:I|V:would accept|O:the offer.
+sj-inversion|2|call|SVO|M:Should you need any help,|M:please|V:call|O:me.
+sj-wish|0|wish|SVO|S:I|V:wish|O:I were taller.
+sj-wish|1|wish|SVO|S:I|V:wish|O:I had studied harder.
+sj-wish|2|have|特殊|X:If only|S:I|V:had|O:more time!
+sj-as-if|0|talk|SV|S:She|V:talks|M:as if she knew everything.
+sj-as-if|1|look|SVC|S:He|V:looked|C:as if he had seen a ghost.
+sj-high-time|0|be|SVC|S:It|V:is|C:time you went to bed.
+sj-would-rather|0|stay|SV|S:I|V:would rather stay|M:home.
+sj-would-rather|1|would rather|特殊|S:I|V:would rather|X:you stayed here.
+sj-without|0|finish|SVO|M:Without your help,|S:I|V:could not have finished|O:it.
+sj-without|1|have|SVO|M:But for the rain,|S:we|V:would have had|O:a picnic.
+sj-without|2|live|SV|M:If it were not for water,|S:nothing|V:could live.
+sj-otherwise|0|be|SVC|S:I|V:was|C:busy;
+sj-otherwise|0|come|SV|M:otherwise|S:I|V:would have come.
+sj-hidden-cond|0|say|SVO|S:A wise person|V:would not say|O:such a thing.
+sj-hidden-cond|1|think|SVO|M:To hear him speak,|S:you|V:would think|O:he was a native.
+sj-hidden-cond|2|succeed|SV|M:With more effort,|S:he|V:could have succeeded.
+sj-modal-basic|0|be|SVC|S:He|V:must be|C:tired|M:after such a long trip.
+sj-modal-basic|1|be|SVC|S:That|V:cannot be|C:true.
+sj-may-well|0|be|SVC|S:You|V:may well be|C:proud of your son.
+sj-may-well|1|try|SV|S:You|V:may as well try.
+sj-may-well|2|help|SVO|S:I|V:cannot help|O:laughing.
+sj-used-to|0|live|SV|S:I|V:used to live|M:in Kyoto.
+sj-used-to|1|go|SV|M:When I was a child,|S:I|V:would|M:often|V:go|M:fishing.
+sj-used-to|2|be|SVC|S:I|V:am|C:used to getting up early.
+sj-should-emotion|0|be|SVC|S:It|V:is|C:strange|S:that he should say such a thing.
+sj-should-emotion|1|be|SVC|S:It|V:is|C:natural|S:that she should be angry.
+cp-as-as|0|run|SV|S:He|V:runs|M:as fast as I do.
+cp-as-as|1|be|SVC|S:This|V:is not|C:so difficult as I expected.
+cp-as-as|2|be|SVC|S:This room|V:is|C:twice as large as that one.
+cp-as-as|3|attend|SV|S:As many as 500 people|V:attended.
+cp-comparative|0|be|SVC|S:This book|V:is|C:much more interesting than that one.
+cp-comparative|1|be|SVC|S:He|V:is|C:even taller than his father.
+cp-comparative|2|be|SVC|S:He|V:is|C:two years older than I.
+cp-the-more|0|learn|SVO|M:The more you read,|O:the more|S:you|V:learn.
+cp-the-more|1|be|特殊|X:The sooner,|X:the better.
+cp-superlative|0|be|SVC|S:She|V:is|C:the tallest girl in her class.
+cp-superlative|1|be|SVC|S:This|V:is|C:by far the best restaurant in town.
+cp-superlative|2|be|SVC|S:This|V:is|C:the most beautiful place I have ever visited.
+cp-superlative-equivalent|0|be|SVC|S:Nothing|V:is|C:more important than health.
+cp-superlative-equivalent|1|be|SVC|S:No other city in Japan|V:is|C:as large as Tokyo.
+cp-superlative-equivalent|2|be|SVC|S:He|V:is|C:taller than any other boy in his class.
+cp-not-so-much|0|be|SVC|S:He|V:is|C:not so much a scholar as a teacher.
+cp-not-so-much|1|be|SVC|S:He|V:is|C:more a poet than a scientist.
+cp-not-so-much|2|be|SVC|S:It|V:was|C:a warning rather than a threat.
+cp-than-omitted|0|be|SVC|S:The population of Tokyo|V:is|C:larger than that of Osaka.
+cp-than-omitted|1|be|SVC|S:Prices here|V:are|C:higher than those in Tokyo.
+cp-than-omitted|2|be|SVC|S:His English|V:is|C:better than mine.
+cp-idioms|0|like|SVO|S:I|V:like|O:him|M:all the more for his faults.
+cp-as-possible|0|reply|SV|M:Please|V:reply|M:as soon as possible.
+cp-as-possible|1|run|SV|S:He|V:ran|M:as fast as he could.
+cp-as-possible|2|be|SVC|S:He|V:is|C:as kind as ever.
+cp-latin|0|be|SVC|S:This model|V:is|C:superior to the older one.
+cp-latin|1|prefer|SVO|S:I|V:prefer|O:tea|M:to coffee.
+cp-of-the-two|0|be|SVC|S:Tom|V:is|C:the taller of the two.
+cp-as-good-as|0|promise|SV|S:He|M:as good as|V:promised.
+cp-as-good-as|1|ask|SVO|S:You|V:might as well ask|O:him.
+cp-superlative-idioms|0|take|SVO|S:It|V:will take|O:at least two hours.
+cp-whale|0|be|SVC|S:A whale|V:is|C:no more a fish than a horse is.
+ng-partial|0|like|SVO|S:Not all students|V:like|O:math.
+ng-partial|1|be|SVC|S:Difficult words|V:are not|M:always|C:important.
+ng-not-a-but-b|0|be|SVC|S:The goal|V:is|C:not to memorize rules but to use them.
+ng-not-a-but-b|1|be|SVC|S:She|V:is|C:not only smart but also kind.
+ng-semi|0|be|SV|X:There|V:was|S:hardly anyone|M:in the room.
+ng-semi|1|have|SVO|S:I|V:have|O:few friends|M:here.
+ng-semi|2|have|SVO|S:I|V:have|O:a few friends|M:here.
+ng-no-noun|0|have|SVO|S:I|V:have|O:no time.
+ng-no-noun|1|come|SV|S:No student|V:came|M:to the party.
+ng-no-noun|2|be|SVC|S:He|V:is|C:no fool.
+ng-no-longer|0|live|SV|S:He|M:no longer|V:lives|M:here.
+ng-no-longer|1|wait|SV|S:I|V:can't wait|M:any longer.
+ng-strong|0|be|SVC|S:I|V:'m not|M:in the least|C:tired.
+ng-strong|1|be|SV|X:There|V:was not|S:a single mistake.
+ng-double|0|see|SVO|S:I|M:never|V:see|O:this picture|M:without thinking of my mother.
+ng-double|1|be|SV|X:There|V:is|S:no rule without exceptions.
+ng-double|2|be|SVC|S:It|V:is not|C:impossible.
+ng-idioms|0|be|SVC|S:He|V:is|C:anything but a fool.
+ng-idioms|1|be|SVC|S:The work|V:is|C:far from finished.
+ng-idioms|2|be|SVC|S:You|V:cannot be|C:too careful.
+ng-hidden|0|be|SVC|S:The idea|V:is|C:beyond my understanding.
+ng-transfer|0|think|SVO|S:I|V:don't think|O:he is honest.
+ng-scope|0|leave|SV|S:I|V:did not leave|M:because I was angry.
+ng-scope|1|come|SV|S:He|V:did not come,|M:because he was ill.
+ng-emphatic|0|open|SVO|M:On no account|V:should|S:you|V:open|O:this door.
+ng-emphatic|1|agree|SV|M:Under no circumstances|V:will|S:I|V:agree.
+pattern-2|t|be|SVC|S:She|V:is|C:happy.
+pattern-2|t|look|SV|S:She|V:looks|M:at me.
+pattern-3|t|listen|SV|S:She|V:listens|M:to music.
+pattern-5|t|become|SVC|S:She|V:became|C:happy.
+pattern-5|t|call|SVOC|S:We|V:call|O:him|C:Ken.
+subjunctive-that|t|insist|SVO|S:He|V:insisted|O:that he was innocent.
+subjunctive-that|t|suggest|SVO|S:The data|V:suggest|O:that sleep is important.
+od-wh-to|t|know|SVO|V:Do|S:you|V:know|O:where he lives?
+od-only|t|know|SVO|S:Only Tom|V:knew|O:the answer.
+od-so-neither|t|do|特殊|M:So|S:I|V:do.
+od-c-inversion|t|come|SV|M:Here|S:it|V:comes.
+od-cleft|t|solve|SVO|S:The teacher|V:solved|O:the problem.
+od-cleft|t|be|SVC|S:It|V:is|C:true|S:that he left.
+od-literary|t|be|SVC|C:Such|V:is|S:life.
+vs-tense|t|say|SVO|S:He|V:said|O:that the earth goes round the sun.
+md-rel-omit|t|be|SVC|S:The man who lives next door|V:is|C:a doctor.
+cl-manner|t|look|SVC|S:It|V:looks|C:as if it will rain.
+sj-as-if|t|look|SVC|S:It|V:looks|C:as if it is going to rain.
+sj-need-dare|t|say|SVO|V:Dare|S:he|V:say|O:so?
+cp-superlative|t|be|SVC|S:The lake|V:is|C:deepest|M:here.
+pattern-3|t|make|SVO|S:I|V:made|O:a cake.
+vs-causative|t|make|SVOC|S:I|V:made|O:him|C:study.
+pattern-4|t|give|SVOO|S:I|V:gave|O:her|O:a book.
+pattern-3|t|give|SVO|S:I|V:gave|O:a book|M:to her.
+pattern-4|t|send|SVOO|S:She|V:sent|O:me|O:a photo.
+pattern-3|t|send|SVO|S:She|V:sent|O:a photo|M:to me.
+pattern-4|t|buy|SVOO|S:I|V:bought|O:her|O:a notebook.
+pattern-3|t|buy|SVO|S:I|V:bought|O:a notebook|M:for her.
+vs-svoc|t|keep|SVOC|M:Please|V:keep|O:the door|C:open.
+pattern-3|t|keep|SVO|S:We|V:kept|O:the letter.
+pattern-2|t|taste|SVC|S:The soup|V:tastes|C:good.
+pattern-3|t|taste|SVO|S:She|V:tasted|O:the soup.
+pattern-1|t|sleep|SV|S:The baby|V:slept|M:quietly.
+pattern-1|t|sing|SV|S:Birds|V:sing|M:in spring.
+pattern-3|t|sing|SVO|S:She|V:sang|O:a song.
+grammar-exceptions|t|order|SVO|S:We|V:ordered|O:two coffees.
+od-appositive|t|surprise|SVO|S:The fact that he left|V:surprised|O:me.
+md-rel-basic|t|be|SVC|S:The student who won the prize|V:is|C:my friend.
+md-that-what|t|know|SVO|S:I|V:know|O:what he wants.
+md-that-what|t|know|SVO|S:I|V:know|O:that he wants a bike.
+md-quasi-rel|t|use|SVO|S:We|V:use|O:the same textbook as they do.
+cl-correlative|t|swim|SV|S:Both Tom and Jane|V:can swim.
+ng-question|t|like|SVO|V:Don't|S:you|V:like|O:tea?
+ng-question|t|like|SVO|S:You|V:like|O:tea,|X:don't you?
