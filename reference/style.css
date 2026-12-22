@@ -55,3 +55,27 @@ article button:disabled{opacity:.65}
 .tags a:hover{text-decoration:underline}
 td .parts span{font-size:16px}
 td .parts{min-width:165px}
+/* 構成と使い方（howto.js） */
+.grid:has(.howto){display:block}.grid:has(.howto) nav{display:none}
+.howto h3{margin:40px 0 12px;padding-bottom:6px;border-bottom:2px solid #148276;font-size:20px}
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;align-items:start}
+.layers section{border:1px solid #cfdcd6;border-radius:12px;padding:16px}
+.layers h4{margin:0;font-size:18px;color:#08665b}.layers p{margin:4px 0;font-size:14px}
+.layers ul{list-style:none;margin:10px 0 0;padding:0}
+.layers li{border-top:1px solid #dce4df;padding:8px 0;font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px}
+.layers li span{font-size:13px;color:#446965}.layers li p{width:100%;font-size:13px;color:#607471;margin:0}
+.anatomy{position:relative}.anatomy svg{display:none}
+.paper{position:relative;border:1px solid #9fb8b0;border-radius:6px;padding:20px 20px 20px 34px;box-shadow:0 4px 16px #153a4022;font-size:15px}
+.paper h2{font-size:21px;margin:8px 0 14px}.paper footer a{font-size:13px}
+.paper small{display:block}
+.pin,.anatomy li i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#08665b;color:white;font:700 12px/20px system-ui;text-align:center}
+.pin{position:absolute;left:7px}
+.anatomy ol{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.anatomy li{font-size:14px;line-height:1.65}.anatomy li b{display:block;font-size:15px;color:#08665b}.anatomy li i{margin-right:6px}
+.route li{margin:8px 0}
+@media(min-width:1000px){
+.anatomy{padding:0 240px}.paper{padding-right:34px}.pinR{left:auto;right:7px}.anatomy ol{display:block;margin:0}
+.anatomy li{position:absolute;width:200px}.anatomy .sideL{left:0}.anatomy .sideR{right:0}
+.anatomy svg{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.anatomy path{stroke:#148276;stroke-width:2;stroke-dasharray:1 6;stroke-linecap:round;fill:none}
+}
