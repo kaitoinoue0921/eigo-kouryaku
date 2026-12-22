@@ -75,6 +75,7 @@ function filter(selected){
     matched.set(x,examples);return true;
   });
   tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+  document.querySelector('#whole').href='../toc.html'+(query.value.trim()?'?q='+encodeURIComponent(query.value.trim()):'');
   count.textContent=hits.length+' / '+all.length+' 項目';
   tree.replaceChildren();
   const branches=new Map();
@@ -121,7 +122,7 @@ function route(){
   page.focus({preventScroll:true});page.scrollIntoView({block:'start'});
 }
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
-fetch('curriculum.json?v=4').then(r=>r.json()).then(data=>{
+fetch('curriculum.json?v=5').then(r=>r.json()).then(data=>{
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
     return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id,...x.examples.map(sentence)].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
