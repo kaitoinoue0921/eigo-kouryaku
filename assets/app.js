@@ -18,6 +18,10 @@
   /* ---------- 定義 ---------- */
   var ITEMS = window.EIKO_ITEMS || [];
   var PAGES = window.EIKO_PAGES || {};
+  var QUIZ = window.EIKO_QUIZ || {};
+  // 目次や地図は項目の id、記録はチェックボックスの data-id を使うので、対応をとる
+  var ALIAS = {};
+  ITEMS.forEach(function (it) { if (it.a) ALIAS[it.a] = it.id; });
   var XP = { must: 10, core: 20, skip: 5 };
   var QUIZ_XP = 5;
   var LEVEL_NAMES = ['はじめの一歩', '記号ウォッチャー', '骨組みハンター', '節の探検家', '論理ナビゲーター', '構文コレクター', '長文ランナー', '得点アップの達人', '読解の職人', '受験英語マスター'];
@@ -66,9 +70,9 @@
     { id: 'must-score', icon: '🎯', name: '得点のコツ習得', desc: '「得点のコツ」の必須をすべて理解した', test: mustDone('score-tips.html') },
     { id: 'all-must', icon: '🏅', name: '必須コンプリート', desc: 'すべてのページの必須を理解した', test: function (s) { return s.byTier.must.t > 0 && s.byTier.must.d === s.byTier.must.t; } },
     { id: 'all-core', icon: '🏆', name: '差がつく制覇', desc: '必須と「差がつく」をすべて理解した', test: function (s) { return s.byTier.must.t > 0 && s.byTier.must.d === s.byTier.must.t && s.byTier.core.d === s.byTier.core.t; } },
-    { id: 'quiz1', icon: '📝', name: '確認問題デビュー', desc: '確認問題を1問開いた', test: function (s) { return s.quizDone >= 1; } },
-    { id: 'quiz10', icon: '🧠', name: '10問チャレンジ', desc: '確認問題を10問開いた', test: function (s) { return s.quizDone >= 10; } },
-    { id: 'quizall', icon: '💯', name: '確認問題コンプリート', desc: 'すべての確認問題を開いた', test: function (s) { return s.quizTotal > 0 && s.quizDone >= s.quizTotal; } },
+    { id: 'quiz1', icon: '📝', name: '確認問題デビュー', desc: '問題に1問「できた」', test: function (s) { return s.quizDone >= 1; } },
+    { id: 'quiz10', icon: '🧠', name: '10問チャレンジ', desc: '問題に10問「できた」', test: function (s) { return s.quizDone >= 10; } },
+    { id: 'quizall', icon: '💯', name: '確認問題コンプリート', desc: 'すべての問題に「できた」', test: function (s) { return s.quizTotal > 0 && s.quizDone >= s.quizTotal; } },
     { id: 'streak3', icon: '🔥', name: '3日連続', desc: '3日連続で学習した', test: function (s) { return s.streak.best >= 3; } },
     { id: 'streak7', icon: '☄️', name: '7日連続', desc: '7日連続で学習した', test: function (s) { return s.streak.best >= 7; } },
     { id: 'skip', icon: '✂️', name: '線引きを知る', desc: '「不要リスト」を見た', test: function (s) { return s.visitedSkip; } },
@@ -102,7 +106,7 @@
   }
 
   /* ---------- 状態の計算 ---------- */
-  function isDone(id) { return store.get('eiko:done:' + id) === '1'; }
+  function isDone(id) { return store.get('eiko:done:' + (ALIAS[id] || id)) === '1'; }
   function compute() {
     var s = { done: 0, total: ITEMS.length, xp: 0, byPage: {}, byTier: { must: { d: 0, t: 0 }, core: { d: 0, t: 0 }, skip: { d: 0, t: 0 } } };
     Object.keys(PAGES).forEach(function (p) {
@@ -114,9 +118,9 @@
       bp[it.tier].t++; s.byTier[it.tier].t++;
       if (isDone(it.id)) { bp[it.tier].d++; s.byTier[it.tier].d++; s.done++; s.xp += XP[it.tier]; }
     });
-    s.quizTotal = 0;
-    Object.keys(PAGES).forEach(function (p) { s.quizTotal += PAGES[p].quizzes || 0; });
-    s.quizDone = Math.min(Object.keys(jget('eiko:quiz', {})).length, s.quizTotal);
+    var solved = jget('eiko:quiz', {});
+    s.quizTotal = Object.keys(QUIZ).length;
+    s.quizDone = Object.keys(QUIZ).filter(function (k) { return solved[k]; }).length;
     s.xp += s.quizDone * QUIZ_XP;
     var lv = 0;
     for (var i = 0; i < LEVELS.length; i++) if (s.xp >= LEVELS[i].xp) lv = i;
@@ -333,6 +337,7 @@
     checkLevel(s, announce);
     checkAwards(s, announce);
     if (progressRoot) renderProgress(s);
+    renderHome();
   }
 
   /* チェックボックス */
@@ -346,6 +351,7 @@
       item.classList.toggle('is-done', checked);
       if (checked) {
         recordDay();
+        scheduleItem(item.id);
         if (hideDone) {
           var h = item.querySelector('h3');
           toast({
@@ -360,21 +366,121 @@
     });
   });
 
-  /* 確認問題（開いた数を数える） */
-  document.querySelectorAll('details.q').forEach(function (d, i) {
-    var key = pageFile() + ':' + i;
-    d.addEventListener('toggle', function () {
-      if (!d.open) return;
+  /* ---------- 問題（各項目の1問・ページ末の確認問題）と復習 ----------
+     eiko:quiz = 一度でも「できた」問題 ／ eiko:rev = { キー: { s:段階, d:次に出す日, r:1できた|0できなかった|null未回答 } } */
+  var GAPS = [1, 3, 7, 14, 30];
+  function today() { return fmt(new Date()); }
+  function after(n) { var d = new Date(); d.setDate(d.getDate() + n); return fmt(d); }
+  function jpDate(d) { var a = d.split('-'); return +a[1] + '月' + +a[2] + '日'; }
+  function grade(key, ok) {
+    var rev = jget('eiko:rev', {}), e = rev[key] || { s: 0, d: '', r: null };
+    if (ok) {
+      // 予定日より早く解き直したときは、予定を先に延ばさない
+      if (!e.d || e.d <= today()) { e.s = Math.min(e.s + 1, GAPS.length); e.d = after(GAPS[e.s - 1]); }
+      e.r = 1;
       var m = jget('eiko:quiz', {});
-      if (m[key]) return;
-      m[key] = 1;
-      jset('eiko:quiz', m);
-      recordDay();
-      refresh(true);
+      if (!m[key]) { m[key] = 1; jset('eiko:quiz', m); }
+    } else { e.s = 0; e.d = after(1); e.r = 0; }
+    rev[key] = e;
+    jset('eiko:rev', rev);
+    recordDay();
+    refresh(true);
+    return e;
+  }
+  function scheduleItem(key) {
+    var rev = jget('eiko:rev', {});
+    if (!QUIZ[key] || rev[key]) return;
+    rev[key] = { s: 0, d: after(3), r: null };
+    jset('eiko:rev', rev);
+  }
+  function addGrader(d, key) {
+    var box = document.createElement('div');
+    box.className = 'grade';
+    box.innerHTML = '<button type="button" class="g-ok">できた</button><button type="button" class="g-ng">できなかった</button><span role="status"></span>';
+    var ok = box.children[0], ng = box.children[1], msg = box.children[2];
+    function paint(e) {
+      ok.setAttribute('aria-pressed', e && e.r === 1 ? 'true' : 'false');
+      ng.setAttribute('aria-pressed', e && e.r === 0 ? 'true' : 'false');
+      msg.textContent = e && e.r !== null && e.d ? '次の復習：' + jpDate(e.d) : '';
+      d.classList.toggle('was-ng', !!e && e.r === 0);
+      d.classList.toggle('was-ok', !!e && e.r === 1);
+    }
+    ok.addEventListener('click', function () { paint(grade(key, true)); });
+    ng.addEventListener('click', function () { paint(grade(key, false)); });
+    d.querySelector('.ans').appendChild(box);
+    paint(jget('eiko:rev', {})[key]);
+  }
+  function quizEl(key) {
+    var d = document.createElement('details');
+    d.className = 'iq';
+    d.innerHTML = '<summary>' + QUIZ[key].q + '</summary><div class="ans">' + QUIZ[key].a + '</div>';
+    addGrader(d, key);
+    return d;
+  }
+  function mountQuizzes() {
+    document.querySelectorAll('details.q').forEach(function (d, i) {
+      var key = pageFile() + ':' + i;
+      if (QUIZ[key]) addGrader(d, key);
     });
-  });
+    document.querySelectorAll('.item').forEach(function (it) {
+      if (QUIZ[it.id]) it.insertBefore(quizEl(it.id), it.querySelector('label.done'));
+    });
+  }
+  function dueList() {
+    var rev = jget('eiko:rev', {}), t = today(), out = { due: [], ng: [], next: '' };
+    Object.keys(QUIZ).forEach(function (k) {
+      var e = rev[k];
+      if (!e || !e.d) return;
+      if (e.d <= t) out.due.push(k);
+      else {
+        if (e.r === 0) out.ng.push(k);
+        if (!out.next || e.d < out.next) out.next = e.d;
+      }
+    });
+    return out;
+  }
+  function mountReview() {
+    var root = document.getElementById('review-root');
+    if (!root) return;
+    var L = dueList();
+    root.innerHTML = '';
+    function section(title, note, keys) {
+      var h = document.createElement('h2'); h.textContent = title; root.appendChild(h);
+      var p = document.createElement('p'); p.className = 'note'; p.textContent = note; root.appendChild(p);
+      keys.forEach(function (k) {
+        var el = quizEl(k), it = ITEMS.filter(function (x) { return x.a === k; })[0];
+        // 前回の結果は見せず、まっさらな状態で解く
+        el.classList.remove('was-ok', 'was-ng');
+        el.querySelectorAll('.grade button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        el.querySelector('.grade span').textContent = '';
+        var src = document.createElement('p'), a = document.createElement('a');
+        a.href = QUIZ[k].p + (it ? '#' + it.a : '#quiz');
+        a.textContent = (it ? it.title : PAGES[QUIZ[k].p].name + 'の確認問題') + ' を読み直す →';
+        src.appendChild(a);
+        el.querySelector('.ans').insertBefore(src, el.querySelector('.grade'));
+        root.appendChild(el);
+      });
+    }
+    section('今日の復習', L.due.length ? L.due.length + '問。答えを決めてから開き、できたかどうかを押す。' :
+      '今日の復習はありません。' + (L.next ? '次は' + jpDate(L.next) + 'です。' : '各項目の問題を解くか、「理解した」にチェックすると、ここに出てきます。'), L.due);
+    if (L.ng.length) section('前回できなかった問題', L.ng.length + '問。予定日より先に、解き直してもよい。', L.ng);
+  }
+
+  /* ---------- トップ：続きから ---------- */
+  function renderHome() {
+    var root = document.getElementById('home-root');
+    if (!root) return;
+    var left = ITEMS.filter(function (it) { return inMode(it.tier) && !isDone(it.id); });
+    var last = store.get('eiko:last');
+    var next = left.filter(function (it) { return it.page === last; })[0] || left[0];
+    var n = dueList().due.length, html = '';
+    if (next) html += '<a class="home-go" href="' + next.page + '#' + next.a + '"><b>' + (last ? '続きから' : 'ここから始める') + '</b><span>' + PAGES[next.page].name + '：' + next.title + '</span></a>';
+    if (n) html += '<a class="home-go sub" href="review.html"><b>今日の復習</b><span>' + n + '問</span></a>';
+    root.innerHTML = html;
+  }
 
   if (pageFile() === 'skip-list.html') store.set('eiko:visit:skip', '1');
+  if (hasItems && PAGES[pageFile()]) store.set('eiko:last', pageFile());
 
 
   /* ---------- 目次（ページ内）・全体目次ページ ---------- */
@@ -675,6 +781,38 @@
     var pct = t ? Math.round(d / t * 100) : 0;
     return '<span class="pbar"><i style="width:' + pct + '%"></i></span><span class="pnum">' + d + ' / ' + t + '</span>';
   }
+  function exportData() {
+    var done = ITEMS.filter(function (it) { return isDone(it.id); }).map(function (it) { return it.id; });
+    var data = { app: 'eigo-kouryaku', v: 1, date: today(), done: done, quiz: jget('eiko:quiz', {}), rev: jget('eiko:rev', {}), days: daysList(), trophies: jget('eiko:trophies', {}), skip: store.get('eiko:visit:skip') === '1' };
+    var url = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'eigo-kouryaku_' + today() + '.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+  }
+  // 今ある記録に足す。知らないキーや形の違う値は読み飛ばす
+  function importData(o) {
+    if (!o || o.app !== 'eigo-kouryaku' || !Array.isArray(o.done) || !Array.isArray(o.days)) throw new Error('format');
+    var DATE = /^\d{4}-\d{2}-\d{2}$/;
+    ITEMS.forEach(function (it) { if (o.done.indexOf(it.id) >= 0) store.set('eiko:done:' + it.id, '1'); });
+    var quiz = jget('eiko:quiz', {}), rev = jget('eiko:rev', {}), oq = o.quiz || {}, or = o.rev || {};
+    Object.keys(QUIZ).forEach(function (k) {
+      if (oq[k]) quiz[k] = 1;
+      var e = or[k], c = rev[k];
+      if (!e || !DATE.test(e.d) || !(e.s >= 0 && e.s <= GAPS.length)) return;
+      // 両方にあるときは、早く復習が来るほうを残す
+      if (!c || e.d < c.d) rev[k] = { s: Math.floor(e.s), d: e.d, r: e.r === 1 || e.r === 0 ? e.r : null };
+    });
+    var days = daysList();
+    o.days.forEach(function (d) { if (DATE.test(d) && days.indexOf(d) < 0) days.push(d); });
+    var tr = jget('eiko:trophies', {}), ot = o.trophies || {};
+    TROPHIES.forEach(function (t) { if (ot[t.id] && !tr[t.id]) tr[t.id] = +ot[t.id] || Date.now(); });
+    jset('eiko:quiz', quiz); jset('eiko:rev', rev); jset('eiko:days', days.sort()); jset('eiko:trophies', tr);
+    if (o.skip === true) store.set('eiko:visit:skip', '1');
+  }
   function renderProgress(s) {
     var got = jget('eiko:trophies', {});
     var need = s.nextXp ? (s.nextXp - s.xp) : 0;
@@ -686,7 +824,7 @@
       '<p class="note">' + s.xp + ' XP' + (s.nextXp ? '　／　次のレベルまで あと ' + need + ' XP' : '　／　最高レベルに到達しました') + '</p></div></section>';
     html += '<div class="stats">' +
       '<div class="stat"><b>' + s.done + ' / ' + s.total + '</b><span>理解した項目</span></div>' +
-      '<div class="stat"><b>' + s.quizDone + ' / ' + s.quizTotal + '</b><span>開いた確認問題</span></div>' +
+      '<div class="stat"><b>' + s.quizDone + ' / ' + s.quizTotal + '</b><span>できた問題</span></div>' +
       '<div class="stat"><b>' + s.streak.current + ' 日</b><span>連続学習（最長 ' + s.streak.best + ' 日）</span></div>' +
       '<div class="stat"><b>' + Object.keys(got).length + ' / ' + TROPHIES.length + '</b><span>トロフィー</span></div></div>';
     html += '<h2>ページ別の進み具合</h2><div class="tablewrap"><table class="ptable"><tr><th>ページ</th><th>必須</th><th>差がつく</th></tr>';
@@ -701,9 +839,24 @@
       html += '<div class="trophy' + (on ? '' : ' locked') + '"><span class="ticon">' + (on ? t.icon : '🔒') + '</span><b>' + t.name + '</b><span>' + t.desc + '</span></div>';
     });
     html += '</div>';
-    html += '<h2>経験値のルール</h2><ul><li>項目を「理解した」にする：必須 ' + XP.must + ' XP／差がつく ' + XP.core + ' XP／不要 ' + XP.skip + ' XP</li><li>確認問題をはじめて開く：' + QUIZ_XP + ' XP（1問ごと）</li><li>チェックを外すと、その分の経験値も戻ります（トロフィーは残ります）</li></ul>';
+    html += '<h2>経験値のルール</h2><ul><li>項目を「理解した」にする：必須 ' + XP.must + ' XP／差がつく ' + XP.core + ' XP／不要 ' + XP.skip + ' XP</li><li>問題にはじめて「できた」と答える：' + QUIZ_XP + ' XP（1問ごと）</li><li>チェックを外すと、その分の経験値も戻ります（トロフィーは残ります）</li></ul>';
+    html += '<h2>記録の書き出し・読み込み</h2><p>記録は、この端末のブラウザにだけ保存されている。ファイルに書き出しておくと、消えたときに戻したり、別の端末に移したりできる。</p>' +
+      '<p class="io"><button type="button" id="export-btn">ファイルに書き出す</button><label class="iobtn">ファイルから読み込む<input type="file" id="import-file" accept=".json,application/json"></label></p>' +
+      '<p class="note">読み込むと、この端末の記録に<b>足される</b>（今ある記録は消えない）。</p>';
     html += '<p class="note" style="margin-top:24px"><button type="button" id="reset-btn" class="danger">記録をすべて消す</button>　この端末に保存された記録だけが消えます。</p>';
     progressRoot.innerHTML = html;
+    document.getElementById('export-btn').addEventListener('click', exportData);
+    document.getElementById('import-file').addEventListener('change', function (ev) {
+      var f = ev.target.files[0];
+      if (!f) return;
+      var r = new FileReader();
+      r.onload = function () {
+        try { importData(JSON.parse(r.result)); toast({ text: '記録を読み込みました' }); refresh(false); }
+        catch (e) { toast({ text: '読み込めませんでした。このサイトで書き出したファイルを選んでください。', ms: 7000 }); }
+      };
+      r.readAsText(f);
+      ev.target.value = '';
+    });
     var rb = document.getElementById('reset-btn');
     if (rb) rb.addEventListener('click', function () {
       if (!window.confirm('チェック・経験値・トロフィーの記録をすべて消します。よろしいですか？')) return;
@@ -726,6 +879,8 @@
   mountBadge();
   mountSearch();
   buildToc();
+  mountQuizzes();
+  mountReview();
   initMindmap();
   initTocAll();
   setHeadH();
@@ -734,4 +889,7 @@
   refresh(true);
   revealHash();
   window.addEventListener('hashchange', revealHash);
+  // 総合文法書の検索欄から ?q= つきで来たとき、サイト全体の検索を開く
+  var q0 = new URLSearchParams(location.search).get('q');
+  if (q0 && inputEl) { inputEl.value = q0; openSearch(); }
 })();

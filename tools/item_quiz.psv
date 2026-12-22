@@ -1,0 +1,93 @@
+comma-list|並列されている3つの動詞を答えなさい。<br><i>She washed the dishes, cleaned the table, and turned off the light.</i>|washed / cleaned / turned off|主語 She は1つ。and の前後で同じ形（過去形の動詞）を探す。
+comma-end|主節の主語と動詞を答えなさい。<br><i>Although the weather was bad, the children played outside.</i>|主語：the children ／ 動詞：played|文頭の Although の節はコンマまで。本体はコンマの後ろから始まる。
+comma-insert|挿入を外して、文の骨組みを答えなさい。<br><i>This method, in my opinion, saves a lot of time.</i>|This method saves a lot of time.|コンマ2つではさまれた in my opinion は外せる。
+comma-participle|疲れを感じたのはだれか。また、訳しなさい。<br><i>Feeling tired, Ken walked home slowly.</i>|Ken。疲れを感じたので、ケンはゆっくり歩いて帰った。|Feeling の意味上の主語も、コンマの後ろの主語 Ken。
+semicolon|前後の関係は「対比」か「理由」か。<br><i>He stayed home; he had a fever.</i>|理由（彼は家にいた。熱があったのだ）|後ろの文が、前の文の理由を説明している。
+colon|コロンの後ろは、どの語の中身か。<br><i>Good readers share one habit: they predict what comes next.</i>|one habit|前で「1つの習慣」と言い切り、後ろでその中身を見せる。
+symbol-choice|（　）に入るのは : か ; か。<br><i>You need two skills (　) reading and writing.</i>|:（コロン）|後ろは文ではなく語句で、two skills の中身になっている。
+dash-pair|文全体の主語と動詞を答えなさい。<br><i>Water — the source of all life — covers most of the earth.</i>|主語：Water ／ 動詞：covers|ダッシュ2本の間は言い換え。カッコと同じように外す。
+dash-single|ダッシュの後ろの働きは何か。<br><i>He finally found his glasses — on his own head.</i>|意外な結論（オチ）を付け足す|ダッシュ1本の後ろは、筆者が見せたいことが来やすい。
+paren|カッコの中は何を示しているか。<br><i>Artificial intelligence (AI) is changing our lives.</i>|直前の語の略語|カッコの中は補足。構造を取るときは外して読む。
+quote|“help” の引用符は何を表しているか。<br><i>His “help” only made the work harder.</i>|皮肉（助けと言っているが、実際は助けになっていない）|普通の語に引用符があり、内容と合わないときは皮肉を疑う。
+present-perfect|2文の意味の違いを答えなさい。<br><i>He has gone to Canada. ／ He went to Canada last year.</i>|前者：行ってしまい、今ここにいない ／ 後者：去年行った（今のことは述べていない）|現在完了は、過去の出来事が今につながっている。
+passive|訳しなさい。<br><i>A new bridge is being built near the station.</i>|駅の近くに、新しい橋が建設されているところだ。|is being p.p. は進行形の受動態。「〜されている最中」。
+participle-adj|正しい形を選びなさい。<br><i>The (speaking / spoken) language in this area is French.</i>|spoken|言語は「話される」側なので、過去分詞。
+to-infinitive|to 不定詞の用法を答えなさい。<br>① <i>I need something to drink.</i>　② <i>She went out to buy milk.</i>|① 形容詞的（飲むための何か）　② 副詞的（牛乳を買うために）|①は名詞 something にかかり、②は動詞 went out の目的を表す。
+relative-adverb|which か where か。<br>① <i>the town (　) I visited</i>　② <i>the town (　) I live</i>|① which　② where|①は visited の目的語が欠けている。② I live は欠けがない。
+od-long-subject|文全体の動詞を答えなさい。<br><i>How you spend your free time shows your character.</i>|shows|How から time までが丸ごと主語。spend は節の中の動詞。
+od-insertion|文全体の主語と動詞を答えなさい。<br><i>The teacher, who had just arrived, opened the window.</i>|主語：The teacher ／ 動詞：opened|コンマ2つの間を外すと、S と V がつながる。
+od-dummy-object|it が指すものを答えなさい。<br><i>The noise made it hard to sleep.</i>|to sleep|make it ＋形容詞＋ to do の it は、後ろの to 不定詞の代わり。
+od-wh-to|誤りを直しなさい。<br><i>I don't know where is the station.</i>|I don't know where the station is.|文の一部になった疑問詞節は、疑問詞＋S＋V の語順。
+od-appositive|that 節は何の中身を説明しているか。<br><i>The news that he had won surprised us.</i>|The news（彼が勝ったという知らせ）|後ろの he had won は完全な文で、news とイコールの関係。
+od-so-neither|「私もそうだ」と返しなさい。<br>① <i>I am hungry.</i>　② <i>I don't eat meat.</i>|① So am I.　② Neither do I.|肯定は So、否定は Neither。動詞は前の文に合わせる。
+od-cleft|強調されている語句と、元の文を答えなさい。<br><i>It was in this room that we first met.</i>|in this room ／ We first met in this room.|It was と that を外して、文が成り立てば強調構文。
+md-rel-basic|（　）に入る関係詞を答えなさい。<br><i>I know a girl (　) father is a pilot.</i>|whose|後ろに名詞 father が続き、「その女の子の父」という所有の関係がある。
+md-prep-rel|（　）に入るのは which か、in which か。<br><i>This is the box (　) I keep my letters.</i>|in which|I keep my letters は欠けのない文。「箱の中に」の in が必要。
+md-rel-adverb|正しいほうを選びなさい。<br><i>He was sick. That is (why / because) he didn't come.</i>|why|後ろが結果（来なかった）なら That is why、理由なら That is because。
+md-rel-omit|関係詞が省略されている場所を答えなさい。<br><i>The movie we saw last night was boring.</i>|The movie と we の間（which / that）|名詞の後ろに S＋V が続いたら、目的格の関係詞の省略。
+md-nonrestrictive|which が指すものを答えなさい。<br><i>She got up late, which made her miss the bus.</i>|前の文全体（彼女が遅く起きたこと）|「バスに乗り遅れさせた」のは出来事なので、名詞1語ではない。
+md-what|訳しなさい。<br><i>What he needs is a good rest.</i>|彼に必要なものは、十分な休息だ。|what ＝ the thing which。What he needs が丸ごと主語。
+md-that-what|（　）に入るのは that か what か。<br>① <i>I believe (　) he is honest.</i>　② <i>I believe (　) he says.</i>|① that　② what|①は後ろが完全な文。②は says の目的語が欠けていて、先行詞もない。
+md-participle-post|正しい形を選びなさい。<br><i>The letter (writing / written) in English was from Tom.</i>|written|手紙は「書かれる」側。which was の省略と考える。
+md-prep-phrase|with long hair は、どの語にかかるか。<br><i>I spoke to the girl with long hair.</i>|the girl（髪の長い女の子）|まず直前の名詞にかけて、意味が通るか確かめる。
+cl-noun-that|that 節の役割は S・O・C のどれか。<br><i>The fact is that nobody knows the answer.</i>|C（補語）|The fact ＝ that 以下、という関係。
+cl-whether-if|（　）に入るのは whether か if か。<br><i>(　) he agrees or not is important.</i>|Whether|文頭の主語になる「〜かどうか」は whether。if は主に動詞の目的語で使う。
+cl-indirect-question|文全体の主語を答えなさい。<br><i>Why the ship sank remains unknown.</i>|Why the ship sank|疑問詞＋S＋V が名詞節になり、丸ごと主語になっている。
+cl-time-cond-present|正しい形を選びなさい。<br><i>Let's start when he (comes / will come).</i>|comes|「彼が来たら」は時の副詞節。未来のことでも現在形。
+cl-time-conj|by the time と until のどちらか。<br><i>(　) we arrived, the concert had already started.</i>|By the time|「着くまでには、始まっていた」。until は「〜するまでずっと」。
+cl-not-until|訳しなさい。<br><i>It was not until yesterday that I heard the news.</i>|昨日になって初めて、私はその知らせを聞いた。|「昨日まで聞かなかった」＝「昨日初めて聞いた」。
+cl-concession|even if と even though のどちらか。<br><i>He went to work (　) he was really sick.</i>（実際に病気だった）|even though|事実なら even though、仮定なら even if。
+cl-purpose|訳しなさい。<br><i>I wrote it down so that I would not forget it.</i>|忘れないように、それを書きとめた。|so that の後ろに助動詞があり、「〜するように」という目的を表す。
+cl-result|so か such か。<br>① <i>It was (　) cold that we went inside.</i>　② <i>It was (　) a cold day that we went inside.</i>|① so　② such|so ＋形容詞・副詞、such ＋(a)＋形容詞＋名詞。
+cl-condition|訳しなさい。<br><i>I'll take some money in case I need it.</i>|必要になるといけないから、お金を少し持っていく。|in case は「〜するといけないから」。備えを表す。
+cl-prep-conj|正しいほうを選びなさい。<br><i>(Although / Despite) the rain, the game continued.</i>|Despite|後ろが名詞 the rain だけなので、前置詞。
+cl-coordination|and がつないでいるものを答えなさい。<br><i>He decided to leave the company and start his own business.</i>|leave the company と start his own business|and の後ろが原形 start なので、前から同じ原形を探す。to が共通。
+cl-correlative|正しい形を選びなさい。<br><i>Either you or he (have / has) to go.</i>|has|either A or B では、動詞は B（he）に合わせる。
+vb-sub-inf|for か of か。<br>① <i>It was careless (　) him to forget it.</i>　② <i>It is hard (　) him to forget it.</i>|① of　② for|careless は人の性質を表すので of。hard は性質ではないので for。
+vb-too-enough|訳しなさい。<br><i>This coffee is too hot to drink.</i>|このコーヒーは熱すぎて飲めない。|too ... to は「〜すぎて…できない」。not がなくても否定の意味。
+vb-gerund-idioms|正しい形を選びなさい。<br><i>I look forward to (see / seeing) you.</i>|seeing|この to は前置詞なので、後ろは動名詞。
+vb-participle-basic|接続詞を使って言い換えなさい。<br><i>Living near the sea, he swims every day.</i>|Because he lives near the sea, he swims every day.|意味上の主語は he。文脈から「理由」で読む。
+vb-participle-perf-pass|正しい形を選びなさい。<br><i>(Seeing / Seen) from a distance, the rock looks like a face.</i>|Seen|主語 the rock は「見られる」側なので、過去分詞。
+vb-with-oc|正しい形を選びなさい。<br><i>He stood there with his arms (folding / folded).</i>|folded|腕は「組まれる」側。O と C に主語・述語の関係を考える。
+vb-participle-adj|正しい形を選びなさい。<br><i>I was (boring / bored) because the lecture was (boring / bored).</i>|bored ／ boring|感じる人は p.p.、感じさせるものは -ing。
+cp-as-as|訳しなさい。<br><i>This bag is three times as heavy as mine.</i>|このかばんは、私のかばんの3倍の重さだ。|倍数＋as ... as で「〜の…倍」。
+cp-comparative|誤りを直しなさい。<br><i>This question is very more difficult than that one.</i>|very → much（far / even など）|比較級は very で強調できない。
+cp-the-more|訳しなさい。<br><i>The older we get, the wiser we become.</i>|年を取れば取るほど、私たちは賢くなる。|the ＋比較級が2つ並ぶ型。前が条件、後ろが結果。
+cp-superlative|in か of か。<br>① <i>the oldest (　) the five</i>　② <i>the oldest (　) our school</i>|① of　② in|同類の複数は of、場所・集団は in。
+cp-superlative-equivalent|最上級を使って言い換えなさい。<br><i>No other mountain in Japan is as high as Mt. Fuji.</i>|Mt. Fuji is the highest mountain in Japan.|「ほかのどれも〜ほど高くない」＝「いちばん高い」。
+cp-no-more-than|「多い」と「少ない」のどちらの気持ちか。<br>① <i>no more than 100 yen</i>　② <i>no less than 100 people</i>|① 少ない（100円しか）　② 多い（100人も）|no more than ＝ only、no less than ＝ as many as / as much as。
+cp-not-so-much|訳しなさい。<br><i>The problem is not so much money as time.</i>|問題は、お金というよりむしろ時間だ。|not so much A as B は「AというよりB」。重いのは B。
+cp-than-omitted|（　）に入る語を答えなさい。<br><i>The ears of a rabbit are longer than (　) of a cat.</i>|those|比べているのは耳どうし。複数名詞 the ears の代わりなので those。
+ng-partial|訳しなさい。<br><i>The rich are not always happy.</i>|裕福な人が、いつも幸せだとは限らない。|not ＋ always は部分否定。「いつも〜ない」ではない。
+ng-not-a-but-b|筆者が言いたいのは、お金と経験のどちらか。<br><i>What matters is not money but experience.</i>|経験|not A but B は「AではなくB」。B に重点がある。
+ng-semi|訳し分けなさい。<br><i>He has little money. ／ He has a little money.</i>|お金がほとんどない ／ お金が少しはある|a がないと否定的、a があると肯定的。
+ng-no-noun|訳しなさい。<br><i>Nobody is perfect, and no plan is perfect.</i>|完璧な人はいないし、完璧な計画もない。|no ＋名詞が主語なら「どの〜も…ない」。
+sj-past|正しい形を選びなさい。<br><i>If I (know / knew) his number, I would call him.</i>|knew|今の事実（番号を知らない）に反する仮定なので、過去形。
+sj-past-perf|実際には、どうだったか。<br><i>If she had taken the train, she would have arrived on time.</i>|電車に乗らず、時間どおりに着かなかった|had p.p. と would have p.p. は、過去の事実の反対を表す。
+sj-wish|正しい形を選びなさい。<br><i>I wish I (bought / had bought) the ticket yesterday.</i>|had bought|過去への後悔なので had p.p.。今の願望なら過去形。
+sj-without|if を使って言い換えなさい。<br><i>Without music, my life would be dull.</i>|If it were not for music, my life would be dull.|would be なので今の仮定。were を使う。
+sj-modal-basic|確信が強い順に並べなさい。<br><i>may be ／ must be ／ should be</i>|must be → should be → may be|「ちがいない」→「はずだ」→「かもしれない」。
+sj-used-to|訳し分けなさい。<br><i>He used to drive. ／ He is used to driving.</i>|以前は運転していた ／ 運転に慣れている|used to ＋原形と、be used to ＋ -ing を区別する。
+vs-svoc|文型を答えなさい。<br>① <i>He made me a chair.</i>　② <i>He made me angry.</i>|① 第4文型（SVOO）　② 第5文型（SVOC）|me ＝ angry は成り立つが、me ＝ a chair は成り立たない。
+vs-causative|正しい形を選びなさい。<br>① <i>I'll have him (call / to call) you.</i>　② <i>I'll get him (call / to call) you.</i>|① call　② to call|have ＋O＋原形、get ＋O＋to do。
+vs-perception|正しい形を選びなさい。<br><i>I heard the door (close / closed) by someone.</i>|closed|by someone があり、ドアは「閉められる」側なので p.p.。
+vs-svo-to|訳しなさい。<br><i>The scholarship enabled her to study abroad.</i>|その奨学金のおかげで、彼女は留学できた。|enable O to do は「Oが〜するのを可能にする」。
+vs-from-ing|（　）に入る形を答えなさい。<br><i>The noise kept me (　) (　).</i>（眠れなかった）　動詞は sleep|from sleeping|keep A from -ing は「Aが〜するのを妨げる」。from がないと「〜させ続ける」。
+vs-as|訳しなさい。<br><i>English is regarded as a common language.</i>|英語は共通語とみなされている。|regard A as B の受動態。as は「として」。
+vs-inanimate|自然な日本語に訳しなさい。<br><i>The heavy snow made us late.</i>|大雪のせいで、私たちは遅れた。|物の主語を「原因」に、目的語の人を「主語」にして訳す。
+vs-it-pattern|訳しなさい。<br><i>It took me two hours to finish the report.</i>|私がレポートを終えるのに、2時間かかった。|It takes ＋人＋時間＋to do の型。
+skeleton|骨組み（S と V）を答えなさい。<br><i>The number of students studying abroad has increased.</i>|S：The number ／ V：has increased|of 以下は修飾。studying は「留学している」で students にかかる。
+dummy-it|本当の主語を答えなさい。<br><i>It is clear that she was right.</i>|that she was right|It は仮の主語。「彼女が正しかったことは明らかだ」。
+cleft|形式主語か、強調構文か。<br><i>It was Tom that broke the vase.</i>|強調構文|It was と that を外すと、Tom broke the vase. が成り立つ。
+three-clauses|when の節は、名詞節・形容詞節・副詞節のどれか。<br>① <i>I don't know when he left.</i>　② <i>I was asleep when he left.</i>|① 名詞節（目的語）　② 副詞節（時）|①は「これ」に置き換えられる。②は外しても文が成り立つ。
+that-usage|that の種類を答えなさい。<br>① <i>the idea that he had</i>　② <i>the idea that he was wrong</i>|① 関係代名詞　② 同格|①は had の目的語が欠けている。②は後ろが完全な文で、idea の中身。
+wh-clauses|how から始まる節の役割を答えなさい。<br><i>Success depends on how you use your time.</i>|前置詞 on の目的語（名詞節）|how の後ろが S＋V の順なので、間接疑問の名詞節。
+relative-omit|文全体の動詞を答えなさい。<br><i>The people I met there were friendly.</i>|were|I met there は The people を説明する節。people と I の間に関係詞を補う。
+inanimate|自然な日本語に訳しなさい。<br><i>This map shows you the way to the hotel.</i>|この地図を見れば、ホテルへの道がわかる。|主語を手段（〜を見れば）、人を主語にして訳す。
+discourse|筆者の主張は、前半と後半のどちらか。<br><i>Many people like cars. However, trains are better for the environment.</i>|後半（電車のほうが環境によい）|逆接の後ろには、筆者の主張が来やすい。
+reference|This change が指す内容を答えなさい。<br><i>More people now work from home. This change has reduced traffic.</i>|在宅で働く人が増えたこと|this ＋名詞は、直前の内容を名詞でまとめ直したもの。
+translation|和訳で、最初にすることは何か。|動詞を探し、その主語を決める（骨組みを取る）|いきなり訳さない。修飾の関係と指示語は、そのあとで決める。
+summary|字数を超えたとき、削る順番を答えなさい。|重複 → 具体例 → 付随的な修飾語|主語・述語と、「〜の場合に限り」などの条件は残す。
+blank|空所補充で、選択肢を入れる前に決めることを2つ答えなさい。|空所の品詞 ／ 前後の論理関係|最後に、選択肢を入れて次の文まで読み直す。
+content-match|選択肢に all / never / only があったら、どうするか。|言いすぎを疑い、本文に同じ強さの語があるか確かめる|極端な語だけで×と決めない。本文に同じ強さの表現があれば、正解になりうる。
+time|マーク式で問題に詰まったら、どうするか。|仮の答えを塗り、印をつけて次へ進む|塗り忘れを防ぎ、見直しの時間で戻る。
