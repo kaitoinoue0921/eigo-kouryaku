@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f3;color:#192f39;font:16px/1.85 system-ui,sans-serif}
+header{background:#153a40}header div,main{max-width:1140px;margin:auto;padding:0 4%}
+header div,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header a{color:white;padding:13px 0;font-size:14px;text-decoration:none}
+main{padding-block:30px 60px}
+small,#count{color:#446965;font-size:13px}small{letter-spacing:.15em;font-weight:700}
+h1{font-size:clamp(28px,4vw,40px);margin:0 0 14px;letter-spacing:.05em}
+input,article{background:white;border:1px solid #cfdcd6;border-radius:12px;width:100%;padding:14px 18px;font-size:16px}
+input{border-color:#739a91}input:focus{outline:2px solid #087867}
+.bar{margin:15px 0 22px}
+button,summary{cursor:pointer;font:inherit;font-weight:600}
+button{border:0;background:transparent;color:#395957;padding:7px 13px;border-radius:8px;font-size:14px}
+button[aria-pressed=true]{background:#08665b;color:white}
+.grid{display:grid;grid-template-columns:30% 1fr;gap:26px;align-items:start}
+nav{max-height:76vh;overflow:auto;position:sticky;top:12px;font-size:14px}
+details{border-bottom:1px solid #d5dfda}summary{padding:12px 3px}
+nav b{display:block;font-size:12px;color:#607471;margin:10px 8px}
+a{color:#05675c;text-underline-offset:4px}
+nav a{display:block;padding:8px 12px;line-height:1.55;border-radius:6px;text-decoration:none}
+nav a:hover,nav a[aria-current]{background:#dcece6;color:#104941}
+article{min-width:0;padding:clamp(16px,3vw,36px);overflow-wrap:anywhere;scroll-margin:12px;outline:none}
+h2{line-height:1.45;font-size:clamp(21px,3vw,29px);margin:10px 0 22px}
+.focus,.warn,.ex{padding:14px 18px;background:#edf6f3;border-left:3px solid #148276;margin:18px 0}
+.focus b{display:block;color:#08665b;font-size:13px}.warn{background:#fff5df;border-color:#dc9936}
+.ex{background:#f6f7f9;border-color:#92a9bb}.ex p{margin:0}.en{font:21px/1.6 Georgia,serif}.ja{color:#475b66;font-size:15px}
+mark{background:#ffe6a6;color:inherit}
+.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;text-align:left;border:1px solid #dce4df;min-width:6em}th{background:#edf5f1}
+footer{border-top:1px solid #ddd;margin-top:24px;padding-top:16px;font-size:14px}
+@media(max-width:720px){.grid{display:block}nav{position:static;max-height:40vh;margin-bottom:16px}main{padding-top:16px}button{padding:8px 10px}header a{font-size:12px}.bar{margin-bottom:10px}}
