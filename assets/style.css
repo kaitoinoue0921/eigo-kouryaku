@@ -375,3 +375,30 @@ a.mchip:hover{background:var(--edge,var(--ink));color:var(--surface);border-colo
 .tocp summary .tp-name{flex:1}
 .tocp[open]{padding-bottom:12px}
 .tocs{gap:8px}
+
+/* 各項目の1問・採点・復習 */
+.iq{background:var(--surface-2);border:1px solid var(--rule);border-radius:8px;margin:12px 0}
+.iq summary{cursor:pointer;padding:10px 14px;font-weight:500;list-style:none}
+.iq summary::-webkit-details-marker{display:none}
+.iq summary::before{content:"問";display:inline-block;margin-right:8px;background:var(--ink);color:var(--bg);font-size:.72rem;font-weight:700;border-radius:4px;padding:0 6px}
+.iq summary::after{content:"答えを見る ▾";display:block;font-size:.8rem;color:var(--ink-soft);margin-top:4px}
+.iq[open] summary::after{content:"閉じる ▴"}
+.iq[open] summary{border-bottom:1px dashed var(--rule-strong)}
+.iq .ans{padding:8px 14px 12px;font-size:.95rem}
+.iq .ans p{margin:4px 0}
+.iq .ans b.a{color:var(--ok)}
+.q.was-ok,.iq.was-ok{border-left:4px solid var(--ok)}
+.q.was-ng,.iq.was-ng{border-left:4px solid var(--must)}
+.grade{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:.85rem;color:var(--ink-soft)}
+.grade button,.io button,.iobtn{font:inherit;font-size:.9rem;font-weight:700;padding:7px 16px;border:1px solid var(--rule-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.grade .g-ok[aria-pressed="true"]{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.grade .g-ng[aria-pressed="true"]{background:var(--must-soft);border-color:var(--must);color:var(--must)}
+.io{display:flex;flex-wrap:wrap;gap:10px}
+.iobtn input{position:absolute;width:1px;height:1px;opacity:0}
+.iobtn{position:relative}
+.iobtn:focus-within{outline:2px solid var(--must);outline-offset:2px}
+.home-go{display:block;background:var(--ink);color:var(--bg);border-radius:10px;padding:14px 18px;margin:12px 0;text-decoration:none}
+.home-go b{display:block;font-size:1.1rem}
+.home-go b::after{content:" →"}
+.home-go span{font-size:.92rem;opacity:.85}
+.home-go.sub{background:var(--surface);color:var(--ink);border:2px solid var(--must)}

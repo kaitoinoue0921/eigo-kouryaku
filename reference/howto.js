@@ -58,5 +58,6 @@ function howto(){
     });
     box.style.minHeight=Math.max(bottom.L,bottom.R)+'px';
   };
+  draw();
   new ResizeObserver(draw).observe(paper);
 }

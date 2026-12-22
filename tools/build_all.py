@@ -6,7 +6,7 @@
   4. assets/manifest.js（レベル・トロフィー用の項目一覧）を生成
 使い方: python3 tools/build_all.py
 """
-import json, pathlib, re, sys
+import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -17,7 +17,7 @@ TIER_LABEL = {"must": "必須", "core": "差がつく", "skip": "ここまで不
 
 NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("symbols.html", "記号"), ("grammar.html", "文法"),
        ("patterns.html", "構文"), ("before-reading.html", "長文の前に"),
-       ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("progress.html", "記録")]
+       ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("review.html", "復習"), ("progress.html", "記録")]
 
 HEAD = """<!doctype html>
 <html lang="ja">
@@ -250,8 +250,28 @@ def build_manifest():
                 raise SystemExit("data-id が重複しています: %s" % d.group(1))
             ids.add(d.group(1))
             title = re.sub(r"<[^>]+>", "", re.search(r"<h3>(.*?)</h3>", body, re.S).group(1)).strip()
-            items.append({"id": d.group(1), "tier": tier, "page": fname, "title": title})
-    out = "window.EIKO_ITEMS=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.EIKO_PAGES=" + json.dumps(info, ensure_ascii=False) + ";\n"
+            items.append({"id": d.group(1), "a": _id, "tier": tier, "page": fname, "title": title})
+    # 問題：各項目の1問（tools/item_quiz.psv）と、ページ末の確認問題。キーは記録(localStorage)に使うので変えない
+    by_article = {i["a"]: i for i in items}
+    if len(by_article) != len(items):
+        raise SystemExit("項目の id が重複しています")
+    quiz = {}
+    for line in (ROOT / "tools" / "item_quiz.psv").read_text(encoding="utf-8").splitlines():
+        key, q, a, why = line.split("|")
+        if key not in by_article or key in quiz:
+            raise SystemExit("item_quiz.psv の id が不正です: %s" % key)
+        quiz[key] = {"p": by_article[key]["page"], "q": q, "a": '<p><b class="a">%s</b></p><p>%s</p>' % (a, why)}
+    lack = [i["a"] for i in items if i["tier"] == "must" and i["a"] not in quiz]
+    if lack:
+        raise SystemExit("必須の項目に問題がありません: %s" % lack)
+    for fname, _ in pages:
+        html = (ROOT / fname).read_text(encoding="utf-8")
+        found = re.findall(r'<details class="q"><summary>(.*?)</summary>\s*<div class="ans">(.*?)</div></details>', html, re.S)
+        if len(found) != info[fname]["quizzes"]:
+            raise SystemExit("%s: 確認問題の形式が不正です" % fname)
+        for n, (q, a) in enumerate(found):
+            quiz["%s:%d" % (fname, n)] = {"p": fname, "q": q, "a": a}
+    out = "window.EIKO_ITEMS=%s;\nwindow.EIKO_PAGES=%s;\nwindow.EIKO_QUIZ=%s;\n" % tuple(json.dumps(x, ensure_ascii=False) for x in (items, info, quiz))
     (ROOT / "assets" / "manifest.js").write_text(out, encoding="utf-8")
     by = {}
     for i in items:
@@ -287,6 +307,13 @@ def build_search():
             title = _plain(re.search(r"<h3>(.*?)</h3>", body, re.S).group(1))
             text = _plain(body.replace("理解した", ""))
             docs.append({"id": _id, "p": fname, "pn": label, "t": tier, "ti": title, "x": text})
+    # 総合文法書だけにある項目と、動詞別の例文
+    ref = json.loads((ROOT / "reference" / "curriculum.json").read_text(encoding="utf-8"))
+    for r in ref:
+        if not r["source"]:
+            docs.append({"id": r["id"], "p": "reference/", "pn": "総合文法書", "t": "", "ti": r["title"], "x": _plain(r["body"]) + " " + r.get("alias", "")})
+    for v in sorted({v for r in ref for e in r["examples"] for v in e["verbs"]}):
+        docs.append({"id": "verb-" + v, "p": "reference/", "pn": "総合文法書", "t": "", "ti": v + "（動詞別の例文）", "x": "動詞 " + v + " がとる文型と例文"})
     # 分野・ページ単位の検索対象
     for m in PATTERN_PAGES:
         P = m.PAGE
@@ -536,6 +563,7 @@ def build_toc_page():
               '        <li><a href="guide.html">このサイトの使い方</a></li>\n'
               '        <li><a href="patterns.html">構文ライブラリ（8分野の入口）</a></li>\n'
               '        <li><a href="skip-list.html">ここまでは不要（一覧）</a></li>\n'
+              '        <li><a href="review.html">復習（今日やる問題）</a></li>\n'
               '        <li><a href="progress.html">記録（レベル・トロフィー）</a></li>\n'
               '        <li><a href="privacy.html">プライバシーポリシー</a></li>\n      </ul>\n    </section>')
     page = [HEAD.format(title="目次", desc="受験英語 完全攻略ノートの全項目の目次。ページごとの項目一覧から、読みたい項目にすぐ移動できる。"),
@@ -558,6 +586,7 @@ if __name__ == "__main__":
     ads_added = inject_ads()
     skip_rows = build_skip_section()
     n, by, q = build_manifest()
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build_reference.py")], cwd=ROOT, check=True)
     sdocs, ssize = build_search()
     print("構文ページ:", counts, "合計", total, tiers)
     print("不要リストに集計した構文の不要項目:", skip_rows)
