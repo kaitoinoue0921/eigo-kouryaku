@@ -438,3 +438,12 @@ body.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction
 .book .toolbar{position:static}.book .toolbar .wrap{padding:0}
 .book .cards,.book .tiers{grid-template-columns:1fr}
 @media (prefers-reduced-motion: reduce){.book .book-pages{transition:none}}
+/* はみ出しが少しのときに詰める（book.js の fit） */
+.fit1 .book-pages{line-height:1.65}
+.fit1 .book-pages>h2{margin:10px 0 8px}
+.fit1 .item{padding:10px 14px 8px;margin-bottom:10px}
+.fit1 .item p{margin:4px 0}.fit1 .item .ex{margin:6px 0;padding:6px 10px}.fit1 .ex .en,.fit1 .ex .ja{margin:0}
+.fit1 .iq{margin:8px 0}.fit1 .iq summary{padding:7px 12px}
+.fit1 :is(th,td){padding:4px 8px}.fit1 .q{margin:6px 0}.fit1 .card{padding:9px 14px}.fit1 .cards{gap:8px}
+.fit1 footer{margin:16px 0 0;padding-top:8px}
+.fit2 .book-pages{font-size:15px;line-height:1.55}

@@ -43,7 +43,7 @@ HEAD = """<!doctype html>
 """
 FOOT = """</main>
 <script src="assets/manifest.js"></script>
-<script src="assets/book.js"></script>
+<script src="assets/book.js?v=2"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
@@ -223,7 +223,7 @@ def sync_nav():
         for s in ("manifest.js", "app.js"):
             pass
         if "assets/manifest.js" not in t:
-            t = t.replace("</body>", '<script src="assets/manifest.js"></script>\n<script src="assets/book.js"></script>\n<script src="assets/app.js"></script>\n</body>')
+            t = t.replace("</body>", '<script src="assets/manifest.js"></script>\n<script src="assets/book.js?v=2"></script>\n<script src="assets/app.js"></script>\n</body>')
         if 'href="privacy.html"' not in t and "</footer>" in t:
             t = t.replace("</footer>", '  <p class="note"><a href="privacy.html">プライバシーポリシー</a></p>\n  </footer>', 1)
         p.write_text(t, encoding="utf-8")

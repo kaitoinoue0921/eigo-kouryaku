@@ -104,3 +104,18 @@ td .parts{min-width:165px}
 .book .notes{break-before:column}.book .notes+.paper{break-before:column}
 .book article .tablewrap{overflow:visible}.book article :is(th,td){min-width:0;padding:8px;overflow-wrap:break-word}.book article td .parts{min-width:0}
 @media(prefers-reduced-motion:reduce){.book article{transition:none}}
+/* はみ出しが少しのときに詰める（book.js の fit） */
+.fit1 article{line-height:1.65}
+.fit1 article>h2,.fit1 .howto>h2{margin:0 0 8px}
+.fit1 article p{margin-block:8px}
+.fit1 .tags{margin-bottom:10px}
+.fit1 :is(.focus,.warn,.ex){margin:10px 0;padding:9px 14px}
+.fit1 .ex p{margin:0}
+.fit1 .analysis{margin:8px 0 0}.fit1 .parts{margin:5px 0}.fit1 .parts span{padding:4px 10px}.fit1 .parts b{line-height:1.6}
+.fit1 article :is(th,td){padding:6px 8px}
+.fit1 #page>footer{margin-top:10px;padding-top:8px}
+.fit1 .layers section{padding:10px 14px;margin-bottom:10px}.fit1 .layers ul{margin-top:4px}.fit1 .layers li{padding:4px 0}
+.fit2 article{font-size:15px;line-height:1.55}
+.fit2 .en{font-size:19px;line-height:1.45}.fit2 .parts span{font-size:17px;line-height:1.35}
+.fit2 article :is(td,th){font-size:14px}.fit2 .caption{font-size:13px;line-height:1.5}
+.fit2 article>h2,.fit2 .howto>h2{font-size:22px}

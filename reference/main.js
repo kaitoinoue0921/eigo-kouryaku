@@ -33,7 +33,7 @@ function display(item){
   if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(breakdown).join(''));
   if(examples.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<p class="caption">主節を基準に、助動詞を含む動詞句を V と表示。形式主語・目的語とその内容には同じ記号を使います。X は接続語や省略表現などです。</p>');
   tree.querySelectorAll('a').forEach(a=>{
-    if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');a.closest('details').open=true}
+    if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');const d=a.closest('details');if(d)d.open=true}
     else a.removeAttribute('aria-current')
   });
   // 目次の欄の中だけを動かして、今の項目が見えるようにする
