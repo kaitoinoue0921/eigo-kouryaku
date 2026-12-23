@@ -409,3 +409,32 @@ a.mchip:hover{background:var(--edge,var(--ink));color:var(--surface);border-colo
 .parts b{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:.75rem;color:var(--ink-soft)}
 .parts span:nth-child(2){background:var(--core-soft)}
 .parts span:nth-child(2) b{color:var(--core)}
+
+/* 新しい情報（トップ） */
+.news{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin:12px 0;padding:10px 14px;background:var(--ok-soft);border-radius:8px;font-size:.9rem}
+.news b{color:var(--ok)}.news p{margin:0;flex:1 1 220px}
+
+/* 見開き表示（book.js が body に .book を付けたときだけ）。狭い画面では .book-view / .book-pages は箱として扱わない */
+.book-view,.book-pages{display:contents}
+.book-bar{display:none}
+.book .book-bar{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;padding:7px 20px;border-top:1px solid var(--rule);background:var(--surface);position:relative}
+.book-extra{position:absolute;left:20px}
+.book-bar button{font:inherit;font-size:.92rem;font-weight:700;padding:6px 18px;border:1px solid var(--rule-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.book-bar button:disabled{opacity:.35;cursor:default}
+.book-no{min-width:8em;text-align:center;font-size:.88rem}
+body.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+.book .site-head{position:static;flex:none}
+.book .wrap{max-width:1360px;width:100%}
+.book .site-head .wrap{padding-top:5px;padding-bottom:5px}
+.book main.wrap{flex:1;min-height:0;padding:16px 28px}
+.book .book-view{display:block;height:100%;overflow:hidden;overflow:clip;overflow-clip-margin:6px}
+.book .book-pages{display:block;height:100%;columns:2;column-gap:56px;column-rule:1px solid var(--rule-strong);transition:transform .25s ease}
+.book .book-pages h1{margin-top:0;font-size:1.6rem}
+.book .book-pages>h2{margin-top:20px}
+.book h1,.book h2,.book h3{break-after:avoid}
+.book .item,.book .q,.book .ex,.book .card,.book .tier-card,.book .stat,.book .trophy,.book tr,.book .book-pages li{break-inside:avoid}
+.book .item{margin-top:0}
+.book .tablewrap{overflow:visible}
+.book .toolbar{position:static}.book .toolbar .wrap{padding:0}
+.book .cards,.book .tiers{grid-template-columns:1fr}
+@media (prefers-reduced-motion: reduce){.book .book-pages{transition:none}}

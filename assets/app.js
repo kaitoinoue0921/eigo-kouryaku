@@ -515,7 +515,7 @@
     tocEl = document.createElement('details');
     tocEl.className = 'toc';
     tocEl.innerHTML = '<summary>目次（' + n + '項目）</summary><div class="toc-body">' + html + '</div>';
-    anchorNode.parentNode.insertBefore(tocEl, anchorNode);
+    anchorNode.parentNode.insertBefore(tocEl, anchorNode.classList.contains('toolbar') && window.matchMedia('(min-width:900px)').matches ? anchorNode.nextSibling : anchorNode);
   }
   function paintToc() {
     if (!tocEl) return;
@@ -545,6 +545,26 @@
     });
   }
 
+  /* ---------- 見開き表示（book.js） ---------- */
+  var book = null;
+  function mountBook() {
+    var main = document.querySelector('main.wrap');
+    // 構文マップは1枚の大きな図なので、全体目次のページは見開きにしない
+    if (!main || !window.makeBook || document.getElementById('map')) return;
+    var view = document.createElement('div'), pages = document.createElement('div');
+    view.className = 'book-view'; pages.className = 'book-pages';
+    while (main.firstChild) pages.appendChild(main.firstChild);
+    view.appendChild(pages); main.appendChild(view);
+    var top = document.createElement('button');
+    top.type = 'button'; top.textContent = tocEl ? '目次' : '最初へ';
+    top.addEventListener('click', function () { book.go(0); });
+    book = makeBook(view, pages, top);
+    if (tocEl) {
+      var sync = function () { tocEl.open = book.on(); };
+      sync(); window.matchMedia('(min-width:900px)').addEventListener('change', function () { setTimeout(sync, 0); });
+    }
+  }
+
   /* ---------- 項目へ移動（隠れていても表示する） ---------- */
   function revealHash() {
     var id = '';
@@ -557,7 +577,7 @@
     void t.offsetWidth;
     t.classList.add('flash');
     setTimeout(function () { t.classList.remove('flash'); }, 2400);
-    t.scrollIntoView({ block: 'start' });
+    if (book && book.on()) book.show(t); else t.scrollIntoView({ block: 'start' });
   }
 
   /* ---------- 検索 ---------- */
@@ -888,6 +908,7 @@
   window.addEventListener('resize', setHeadH);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(setHeadH);
   refresh(true);
+  mountBook();
   revealHash();
   window.addEventListener('hashchange', revealHash);
   // 総合文法書の検索欄から ?q= つきで来たとき、サイト全体の検索を開く
