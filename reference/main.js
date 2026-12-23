@@ -22,6 +22,7 @@ function display(item){
     (item.source?'<a href="../'+item.source+'">'+(item.quiz?'この項目の問題を解く →':'攻略ノートで開く →')+'</a>':'')+
     (i+1<hits.length?'<a rel="next" href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
   const examples=item.examples;
+  markAll(page,item.id);
   const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
   for(const v of new Set(examples.flatMap(e=>e.verbs)))shortcuts.push('<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>');
   page.querySelector('h2').insertAdjacentHTML('afterend','<div class="tags">'+shortcuts.join('')+'</div>');
@@ -29,8 +30,9 @@ function display(item){
     const group=examples.filter(e=>e.pos===String(j));
     if(group.length)box.insertAdjacentHTML('beforeend',group.map(breakdown).join(''));
   });
-  const extra=examples.filter(e=>e.pos==='t').slice(item.form?1:0);
-  if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(breakdown).join(''));
+  const extra=examples.filter(e=>e.pos==='t').map((e,i)=>({...e,spec:MARKS_T[item.id]?.[i]})).slice(item.form?1:0);
+  if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(e=>'<p class="en">'+escapeText(sentence(e))+'</p>'+breakdown(e)).join(''));
+  if(extra.length)[...page.querySelectorAll('.en')].slice(-extra.length).forEach((el,i)=>markSentence(el,extra[i].spec));
   if(examples.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<p class="caption">主節を基準に、助動詞を含む動詞句を V と表示。形式主語・目的語とその内容には同じ記号を使います。X は接続語や省略表現などです。</p>');
   tree.querySelectorAll('a').forEach(a=>{
     if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');const d=a.closest('details');if(d)d.open=true}
@@ -134,7 +136,9 @@ menu.type='button';menu.textContent='☰ 目次・検索';
 const setMenu=open=>{document.body.classList.toggle('menu',open);menu.setAttribute('aria-expanded',open)};
 menu.onclick=()=>{setMenu(!document.body.classList.contains('menu'));if(document.body.classList.contains('menu'))query.focus()};
 setMenu(innerWidth>=1500);
-const book=makeBook(document.querySelector('#view'),page,menu);
+const extra=document.createElement('div');extra.style.display='contents';extra.append(menu,jaButton(),markButton());
+document.querySelector('.tools').append(jaButton(),markButton());
+const book=makeBook(document.querySelector('#view'),page,extra);
 tree.addEventListener('click',e=>{if(e.target.hash&&innerWidth<1500)setMenu(false)});
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
 fetch('curriculum.json?v=6').then(r=>r.json()).then(data=>{

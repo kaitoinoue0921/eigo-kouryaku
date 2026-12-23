@@ -418,10 +418,9 @@ a.mchip:hover{background:var(--edge,var(--ink));color:var(--surface);border-colo
 .book-view,.book-pages{display:contents}
 .book-bar{display:none}
 .book .book-bar{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;padding:7px 20px;border-top:1px solid var(--rule);background:var(--surface);position:relative}
-.book-extra{position:absolute;left:20px}
-.book-bar button{font:inherit;font-size:.92rem;font-weight:700;padding:6px 18px;border:1px solid var(--rule-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.book-bar button{font:inherit;font-size:.9rem;font-weight:700;white-space:nowrap;padding:6px 14px;border:1px solid var(--rule-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
 .book-bar button:disabled{opacity:.35;cursor:default}
-.book-no{min-width:8em;text-align:center;font-size:.88rem}
+.book-no{white-space:nowrap;min-width:7em;text-align:center;font-size:.88rem}
 body.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .book .site-head{position:static;flex:none}
 .book .wrap{max-width:1360px;width:100%}
@@ -447,3 +446,14 @@ body.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction
 .fit1 :is(th,td){padding:4px 8px}.fit1 .q{margin:6px 0}.fit1 .card{padding:9px 14px}.fit1 .cards{gap:8px}
 .fit1 footer{margin:16px 0 0;padding-top:8px}
 .fit2 .book-pages{font-size:15px;line-height:1.55}
+/* 訳を隠す（book.js の jaButton） */
+.hide-ja .ja:not(.seen){color:transparent;background:var(--rule);border-radius:4px;cursor:pointer;user-select:none}
+.hide-ja .ja:not(.seen) *{color:transparent}
+.book .tools .view-btn,.book .filter .view-btn{display:none}
+.book-extra{display:flex;gap:8px;flex:1}
+/* 英文の記号（book.js の markSentence） */
+.mk{font:700 .95em system-ui,sans-serif;font-style:normal}
+.mk-c{color:var(--must);margin:0 .1em}.mk-p{color:var(--ok);margin:0 .06em}
+.mk-v{text-decoration:underline wavy var(--core) 1.5px;text-underline-offset:.22em}
+.hide-marks .mk{display:none}.hide-marks .mk-v{text-decoration:none}
+.book-bar::after{content:"";flex:1}

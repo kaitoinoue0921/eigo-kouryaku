@@ -20,6 +20,7 @@
 - `progress.html` 記録（レベル・経験値・トロフィー・連続日数）
 - `privacy.html` プライバシーポリシー
 - `assets/book.js` 見開き表示。幅900px以上で本文を2段組にし、2ページずつめくる（攻略ノートと総合文法書で共通。全体目次 `toc.html` だけは構文マップがあるので対象外）
+- `assets/marks.js` 英文に付ける記号（節 < >、句 ( )、動詞の波線）。**自動生成**。元データは `tools/marks.txt`（書き方はファイルの先頭）。例文を足したら、節や句を含む要素をここに書く
 - `assets/style.css` `assets/app.js` 共通、`assets/manifest.js` 項目一覧（自動生成）、`assets/search-index.js` 検索インデックス（自動生成。初めて検索を開いたときに読み込む）
 
 ## ビルド（項目を追加・変更したら必ず実行）

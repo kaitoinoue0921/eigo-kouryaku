@@ -546,7 +546,11 @@
   }
 
   /* ---------- 見開き表示（book.js） ---------- */
+  document.querySelectorAll('.item').forEach(function (it) { if (window.markAll) markAll(it, it.id); });
   var book = null;
+  var ORDER = [['basics.html', '文の基本'], ['symbols.html', '記号'], ['grammar.html', '文法'], ['p-order.html', '語順'], ['p-modifier.html', '修飾'],
+    ['p-clause.html', '節・接続'], ['p-verbal.html', '準動詞'], ['p-compare.html', '比較'], ['p-negation.html', '否定'], ['p-subjunctive.html', '仮定法'],
+    ['p-verbs.html', '動詞の型'], ['before-reading.html', '長文の前に'], ['score-tips.html', '得点のコツ']];
   function mountBook() {
     var main = document.querySelector('main.wrap');
     // 構文マップは1枚の大きな図なので、全体目次のページは見開きにしない
@@ -558,7 +562,25 @@
     var top = document.createElement('button');
     top.type = 'button'; top.textContent = tocEl ? '目次' : '最初へ';
     top.addEventListener('click', function () { book.go(0); });
-    book = makeBook(view, pages, top);
+    var extra = document.createElement('div');
+    extra.style.display = 'contents';
+    extra.appendChild(top);
+    if (pages.querySelector('.ex .ja')) {
+      extra.appendChild(jaButton());
+      extra.appendChild(markButton());
+      var filter = pages.querySelector('.filter');
+      if (filter) { filter.appendChild(jaButton()); filter.appendChild(markButton()); }
+    }
+    // 学ぶ順に、最後の見開きから次のページへ進めるようにする
+    var at = ORDER.findIndex(function (o) { return o[0] === pageFile(); });
+    if (at >= 0) [['prev', ORDER[at - 1]], ['next', ORDER[at + 1]]].forEach(function (r) {
+      if (!r[1]) return;
+      var a = document.createElement('a');
+      a.rel = r[0]; a.href = r[1][0]; a.hidden = true; a.textContent = r[1][1];
+      if (r[0] === 'next') a.dataset.label = '次は「' + r[1][1] + '」→';
+      pages.appendChild(a);
+    });
+    book = makeBook(view, pages, extra);
     if (tocEl) {
       var sync = function () { tocEl.open = book.on(); };
       sync(); window.matchMedia('(min-width:900px)').addEventListener('change', function () { setTimeout(sync, 0); });
