@@ -29,6 +29,13 @@ await go('progress.html');const [dl]=await Promise.all([p.waitForEvent('download
 const xp=await p.textContent('.lv-n');await p.evaluate(()=>localStorage.clear());await go('progress.html');A.match(await p.textContent('.lv-n'),/　0 XP/);
 await p.setInputFiles('#import-file','/tmp/x.json');await p.waitForFunction(x=>document.querySelector('.lv-n').textContent===x,xp);A.deepEqual(await ls('eiko:rev'),r);
 fs.writeFileSync('/tmp/bad.json','{"a":1}');await p.setInputFiles('#import-file','/tmp/bad.json');await p.waitForSelector('text=読み込めませんでした');A.equal(await p.textContent('.lv-n'),xp);
+// 記号：付く・消せる
+await go('p-clause.html');A.equal(await p.locator('#cl-time-cond-present .en').first().textContent(),'I will call you <when I arrive>.');await p.locator('.filter [data-view=hide-marks]').click();A(!await p.locator('.mk').first().isVisible());await p.locator('.filter [data-view=hide-marks]').click();A(await p.locator('.mk').first().isVisible());
+// 訳を隠す：押した1つだけ見える・ページを移っても続く／最後の見開きから次のページへ
+await go('p-compare.html');await p.locator('.filter [data-view=hide-ja]').click();const seen=()=>p.locator('.ja').first().evaluate(e=>getComputedStyle(e).color!=='rgba(0, 0, 0, 0)');
+A(!await seen());await p.locator('.ja').first().click();A(await seen());await go('reference/#cp-as-as');await p.waitForSelector('.ja');A(!await seen());await p.locator('.tools [data-view=hide-ja]').click();A(await seen());
+await p.setViewportSize({width:1163,height:1041});await go('p-compare.html');A(await p.locator('.book-extra [data-view=hide-ja]').isVisible());
+for(let i=0;i<30&&!/否定/.test(await p.textContent('.book-next'));i++)await p.click('.book-next');await p.click('.book-next');await p.waitForURL(/p-negation/);await p.setViewportSize({width:375,height:800});
 // 総合文法書から全体検索
 await go('reference/');await p.waitForSelector('nav a');await p.fill('#search','no sooner');await p.click('#whole');await p.waitForSelector('.search-list li');A.match(await p.textContent('.search-list'),/no sooner/);
 await p.fill('.search-input','suffer');await p.waitForSelector('.search-list a[href="reference/#verb-suffer"]');

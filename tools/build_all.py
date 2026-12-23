@@ -43,8 +43,9 @@ HEAD = """<!doctype html>
 """
 FOOT = """</main>
 <script src="assets/manifest.js"></script>
-<script src="assets/book.js?v=2"></script>
-<script src="assets/app.js"></script>
+<script src="assets/marks.js?v=1"></script>
+<script src="assets/book.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>
 """
@@ -223,7 +224,7 @@ def sync_nav():
         for s in ("manifest.js", "app.js"):
             pass
         if "assets/manifest.js" not in t:
-            t = t.replace("</body>", '<script src="assets/manifest.js"></script>\n<script src="assets/book.js?v=2"></script>\n<script src="assets/app.js"></script>\n</body>')
+            t = t.replace("</body>", '<script src="assets/manifest.js"></script>\n<script src="assets/marks.js?v=1"></script>\n<script src="assets/book.js?v=3"></script>\n<script src="assets/app.js?v=3"></script>\n</body>')
         if 'href="privacy.html"' not in t and "</footer>" in t:
             t = t.replace("</footer>", '  <p class="note"><a href="privacy.html">プライバシーポリシー</a></p>\n  </footer>', 1)
         p.write_text(t, encoding="utf-8")
@@ -617,6 +618,7 @@ if __name__ == "__main__":
     skip_rows = build_skip_section()
     n, by, q = build_manifest()
     subprocess.run([sys.executable, str(ROOT / "tools" / "build_reference.py")], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build_marks.py")], cwd=ROOT, check=True)
     sdocs, ssize = build_search()
     print("構文ページ:", counts, "合計", total, tiers)
     print("不要リストに集計した構文の不要項目:", skip_rows)

@@ -21,6 +21,8 @@ function makeBook(view, pages, extra) {
     pages.style.transform = on() ? 'translateX(' + -cur * step() + 'px)' : '';
     no.textContent = '見開き ' + (cur + 1) + ' / ' + total;
     prevB.disabled = cur === 0 && !link('prev');
+    var last = cur >= total - 1 && link('next');
+    nextB.textContent = last && last.dataset.label || '次へ →';
     nextB.disabled = cur >= total - 1 && !link('next');
   }
   function go(i) {
@@ -38,6 +40,7 @@ function makeBook(view, pages, extra) {
   function cut() {
     var end = pages.getBoundingClientRect().bottom + 3;
     return Array.prototype.some.call(pages.querySelectorAll('p,li,td,summary'), function (e) {
+      if (e.checkVisibility && !e.checkVisibility()) return false; // 閉じた答えの中
       return Array.prototype.some.call(e.getClientRects(), function (r) { return r.bottom > end; });
     });
   }
@@ -86,6 +89,7 @@ function makeBook(view, pages, extra) {
   }).observe(pages, { childList: true, subtree: true, attributes: true, attributeFilter: ['open', 'hidden', 'class'] });
   new MutationObserver(function () { fit(); later(); }).observe(body, { attributes: true, attributeFilter: ['data-mode', 'data-hide-done'] });
   new ResizeObserver(resize).observe(view);
+  document.addEventListener('book-refit', function () { fit(); later(); });
   wide.addEventListener('change', resize);
   window.addEventListener('beforeprint', function () { body.classList.remove('book'); paint(); });
   window.addEventListener('afterprint', resize);
@@ -116,4 +120,76 @@ function makeBook(view, pages, extra) {
   }, { passive: true });
   resize();
   return { show: show, go: go, on: on };
+}
+
+/* 画面の表示を切り替えるボタン。設定はページを移っても続く。同じボタンを何か所に置いてもよい */
+function viewToggle(cls, whenOn, whenOff) {
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'view-btn'; b.dataset.view = cls;
+  function paint() {
+    var on = document.body.classList.contains(cls);
+    document.querySelectorAll('[data-view=' + cls + ']').forEach(function (x) { x.textContent = on ? whenOn : whenOff; });
+  }
+  if (!viewToggle[cls]) {
+    viewToggle[cls] = true;
+    try { if (localStorage.getItem(cls)) document.body.classList.add(cls); } catch (e) {}
+  }
+  b.addEventListener('click', function () {
+    var on = document.body.classList.toggle(cls);
+    document.querySelectorAll('.ja.seen').forEach(function (x) { x.classList.remove('seen'); });
+    try { if (on) localStorage.setItem(cls, '1'); else localStorage.removeItem(cls); } catch (e) {}
+    paint();
+    document.dispatchEvent(new Event('book-refit'));
+  });
+  b.textContent = document.body.classList.contains(cls) ? whenOn : whenOff;
+  return b;
+}
+function jaButton() { return viewToggle('hide-ja', '訳を出す', '訳を隠す'); }
+function markButton() { return viewToggle('hide-marks', '記号を付ける', '記号を消す'); }
+// 隠した訳は、押したものだけ見える
+document.addEventListener('click', function (e) {
+  var ja = document.body.classList.contains('hide-ja') && e.target.closest && e.target.closest('.ja');
+  if (ja) ja.classList.toggle('seen');
+});
+
+/* 英文に記号を付ける：節 < >、句・副詞 ( )、動詞は波線。
+   spec は空白を除いた英文に < > [ ] { } を入れたもの（assets/marks.js）。元の <mark> などはそのまま残す */
+function markSentence(el, spec) {
+  if (!spec) return;
+  var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [], i = 0, verb = false;
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  if (nodes.map(function (n) { return n.data; }).join('').replace(/[\s／]/g, '') !== spec.replace(/[<>\[\]{}]/g, '')) return;
+  nodes.forEach(function (node, k) {
+    var out = document.createDocumentFragment(), run = '';
+    function flush() {
+      if (!run) return;
+      if (verb) { var u = document.createElement('u'); u.className = 'mk-v'; u.textContent = run; out.appendChild(u); }
+      else out.appendChild(document.createTextNode(run));
+      run = '';
+    }
+    function symbols(closing) {
+      for (; i < spec.length && (closing ? '>]}' : '<>[]{}').indexOf(spec[i]) >= 0; i++) {
+        var c = spec[i];
+        flush();
+        if (c === '{' || c === '}') { verb = c === '{'; continue; }
+        var s = document.createElement('i');
+        s.className = 'mk ' + (c === '<' || c === '>' ? 'mk-c' : 'mk-p');
+        s.textContent = c === '[' ? '(' : c === ']' ? ')' : c;
+        out.appendChild(s);
+      }
+    }
+    for (var j = 0; j < node.data.length; j++) {
+      var ch = node.data[j];
+      if (/[\s／]/.test(ch)) { run += ch; continue; }
+      symbols(false);
+      run += ch; i++;
+      symbols(true);
+    }
+    flush();
+    node.parentNode.replaceChild(out, node);
+  });
+}
+function markAll(root, id) {
+  var list = window.MARKS && MARKS[id];
+  if (list) root.querySelectorAll('.en').forEach(function (el, j) { markSentence(el, list[j]); });
 }

@@ -1,0 +1,230 @@
+# 例文に付ける記号のデータ。1行に「文の要素」を1つ。記号を外した文字列が tools/structures.psv の要素と一致する。
+#   <…> 節　　[…] 句・副詞（画面では (…) ）　　{…} 節の中の動詞
+# ここにない要素は自動：V は波線、M は [ ] で囲む、それ以外は記号なし。
+# 「=番号」で始まる行は、要素をまたぐ節がある文。structures.psv の行番号の文全体を書く。
+There
+<when I {arrived}>
+<when he {arrives}>
+<when he {will arrive}>
+[because of the rain]
+<because it {rained}>
+[To read fast]
+a report [to write]
+[to pass the exam]
+<what {is called} a bookworm>
+<What {is} worse>
+[to rain]
+<what she {was} [ten years ago]>
+[by <what they {have}>]
+[What with the rain and the cold]
+<what food {is} [to the body]>
+<If you {are to succeed}>
+nothing [but complain]
+<as she {opened} the door>
+<As it {was} late>
+<As you {learn} more>
+<as you {are told}>
+<Young as he {was}>
+<that sleep {improves} memory>
+The boy [standing there]
+The book [written by him]
+[to check the map]
+[checking the map]
+the town <where I {was born}>
+<that he {take} the test [again]>
+<What {matters} [most] [in reading]>
+[knowing <where the sentence {ends}>]
+<as the authors {admit}>
+[to answer the question quickly]
+[for us to work from home]
+[what to do next]
+<where he {lives}>
+<that his life {was about to change}>
+[Only] <when I {moved} [abroad]>
+<how much I {depended} [on my family]>
+[Only [in this way]]
+those <who {can find} joy [in small things]>
+<Try as he {might}>
+<that {solved} the problem>
+<that I {study} [best]>
+<that the game {was canceled}>
+the very book <I {was looking} for>
+<what {will happen} [tomorrow]>
+the use [of worrying]
+=94 Some people {prefer} tea, <while others {(prefer)} coffee>.
+[read the text aloud]
+[to fix my bike]
+[cross the street]
+[crossing the street]
+[to come]
+[to cancel the game]
+[as a genius]
+[as a hub [of trade]]
+[to review words [on the train]]
+[to get to school]
+<that he {was} right>
+a lot [to be done]
+no telling <what {will happen}>
+<By the time I {arrived}>
+<that she {was} tired>
+[for students to read carefully]
+[to help me]
+[to have made a mistake]
+[to have been a singer]
+too young [to travel alone]
+old enough [to vote]
+kind enough [to help me]
+[only to find the train gone]
+<if you {want to}>
+[not to be late]
+[his staying here]
+proud [of having won the prize]
+[not having studied harder]
+worth [reading twice]
+[Not knowing [what to do]]
+[(Being) written [in simple English]]
+easy [to read]
+[Seen [from the sky]]
+[like a heart]
+[Walking [along the street]]
+[to sing]
+[Judging [from the look [of the sky]]]
+[While walking [in the park]]
+[When asked [about the plan]]
+[to answer]
+surprised [at the result]
+the house <[in which] he {was born}>
+The people <[with whom] I {work}>
+<most of whom {passed} the exam>
+the town <where I {grew up}>
+the day <when we [first] {met}>
+<why he {was} late>
+The book <(that) I {read} [yesterday]>
+The girl [(who is) standing there]
+<who {lives} [in Osaka]>
+<which {made} her angry>
+<What she {said}>
+<what I {wanted}>
+<whatever you {like}>
+<Whatever {happens}>
+<Whenever I {see} him>
+the man <who I {think} {is} the best candidate>
+The idea <that I {thought} {was} impossible>
+[to work]
+The language [spoken [in Brazil]]
+something cold [to drink]
+the best solution [possible]
+the first woman [to win the prize]
+the last person [to tell a lie]
+no chance [to see him]
+a house [to live in]
+The results [of the study [on sleep [in older adults]]]
+The destruction [of the city] [by the enemy]
+<that he {made} a mistake>
+<that we {have} no time>
+<that she {came}>
+<whether he {will come} (or not)>
+<whether this plan {is} realistic>
+<why he {left} [so early]>
+<How we {behave}>
+[more than <what we {say}>]
+<when I {arrive}>
+<If it {rains} [tomorrow]>
+<By the time we {arrived}>
+<The moment she {saw} him>
+<when the train {left}>
+<than the phone {rang}>
+=207 It {was} [not] <until I {lost} my health> <that I {realized} its value>.
+[Not] <until the rain {stopped}>
+<Although he {was} tired>
+<Even if it {rains}>
+<Whether you {like} it or not>
+<However hard he {tried}>
+<No matter how hard you {try}>
+<Now that you {have finished} the work>
+<in that they {use} language>
+<so that everyone {could understand}>
+<that few students {finished} it>
+<that I {gave up}>
+[as to help us]
+<Unless you {hurry}>
+<as long as you {return} it [by Friday]>
+<in case it {rains}>
+<as you {like}>
+<as if he {knew} everything>
+<As far as I {know}>
+<As long as I {live}>
+<while others {prefer} the countryside>
+<because it {was raining}>
+[reading books] and [watching movies]
+<If I {were} you>
+<If I {had} more time>
+<If I {had studied} [harder]>
+<If he {had left} [earlier]>
+<If I {had taken} the medicine>
+<If it {should rain} [tomorrow]>
+<If the sun {were to disappear}>
+<{Had} I {known} the truth>
+<{Were} I [in your position]>
+<{Should} you {need} any help>
+<I {were} taller>
+<I {had studied} [harder]>
+<as if she {knew} everything>
+<as if he {had seen} a ghost>
+time <you {went} [to bed]>
+<you {stayed} [here]>
+<If it {were not} [for water]>
+[To hear him speak]
+<he {was} a native>
+[With more effort]
+proud [of your son]
+[laughing]
+<When I {was} a child>
+used [to getting up early]
+<that he {should say} such a thing>
+<that she {should be} angry>
+[as fast <as I {do}>]
+so difficult <as I {expected}>
+twice as large [as that one]
+much more interesting [than that one]
+even taller [than his father]
+two years older [than I]
+<The more you {read}>
+the tallest girl [in her class]
+by far the best restaurant [in town]
+the most beautiful place <I {have [ever] visited}>
+more important [than health]
+No other city [in Japan]
+as large [as Tokyo]
+taller [than any other boy [in his class]]
+The population [of Tokyo]
+larger [than that [of Osaka]]
+Prices [here]
+higher [than those [in Tokyo]]
+better [than mine]
+[all the more [for his faults]]
+[as fast <as he {could}>]
+superior [to the older one]
+the taller [of the two]
+no more a fish <than a horse {is}>
+[not to memorize rules] but [to use them]
+no rule [without exceptions]
+[without thinking [of my mother]]
+far [from finished]
+[beyond my understanding]
+<he {is} honest>
+<because I {was} angry>
+<because he {was} ill>
+<that he {was} innocent>
+<that sleep {is} important>
+<that he {left}>
+<that the earth {goes} [round the sun]>
+The man <who {lives} [next door]>
+<as if it {will rain}>
+<as if it {is going to rain}>
+The fact <that he {left}>
+The student <who {won} the prize>
+<what he {wants}>
+<that he {wants} a bike>
+the same textbook <as they {do}>
+[from insomnia]*

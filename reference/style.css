@@ -21,9 +21,9 @@ nav a{display:block;padding:8px 12px;line-height:1.55;border-radius:6px;text-dec
 nav a:hover,nav a[aria-current]{background:#dcece6;color:#104941}
 article{min-width:0;padding:clamp(16px,3vw,36px);overflow-wrap:anywhere;scroll-margin:12px;outline:none}
 h2{line-height:1.45;font-size:clamp(21px,3vw,29px);margin:10px 0 22px}
-.focus,.warn,.ex{padding:14px 18px;background:#edf6f3;border-left:3px solid #148276;margin:18px 0}
-.focus b{display:block;color:#08665b;font-size:13px}.warn{background:#fff5df;border-color:#dc9936}
-.ex{background:#f6f7f9;border-color:#92a9bb}.ex p{margin:0}.en{font:21px/1.6 Georgia,serif}.ja{color:#475b66;font-size:15px}
+.focus,.warn,.tip,.ex{padding:14px 18px;background:#edf6f3;border-left:3px solid #148276;margin:18px 0}
+.focus>b{display:block;color:#08665b;font-size:13px}.warn{background:#fff5df;border-color:#dc9936}
+.tip{background:#f1f5e6;border-color:#7d9a3c}.ex{background:#f6f7f9;border-color:#92a9bb}.ex p{margin:0}.en{font:21px/1.6 Georgia,serif}.ja{color:#475b66;font-size:15px}
 mark{background:#ffe6a6;color:inherit}
 .tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;text-align:left;border:1px solid #dce4df;min-width:6em}th{background:#edf5f1}
 footer{border-top:1px solid #ddd;margin-top:24px;padding-top:16px;font-size:14px}
@@ -75,10 +75,9 @@ td .parts{min-width:165px}
 /* 見開き表示（assets/book.js が body に .book を付けたときだけ） */
 .book-bar{display:none}
 .book .book-bar{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;padding:7px 20px;border-top:1px solid #cfdcd6;background:white;position:relative}
-.book-extra{position:absolute;left:20px}
-.book-bar button{font:inherit;font-size:.92rem;font-weight:700;padding:6px 18px;border:1px solid #739a91;border-radius:999px;background:white;color:#153a40;cursor:pointer}
+.book-bar button{font:inherit;font-size:.9rem;font-weight:700;white-space:nowrap;padding:6px 14px;border:1px solid #739a91;border-radius:999px;background:white;color:#153a40;cursor:pointer}
 .book-bar button:disabled{opacity:.35;cursor:default}
-.book-no{min-width:8em;text-align:center;font-size:.88rem}
+.book-no{white-space:nowrap;min-width:7em;text-align:center;font-size:.88rem}
 .book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
 .book header{flex:none}.book header div,.book main{max-width:1360px;width:100%;padding-inline:20px}
 .book header a{padding:7px 0}
@@ -98,7 +97,7 @@ td .parts{min-width:165px}
 .book article{padding:0;border:0;border-radius:0;height:100%;columns:2;column-gap:56px;column-rule:1px solid #cfdcd6;transition:transform .25s ease}
 .book article>h2,.book .howto>h2{font-size:25px;margin:4px 0 14px}
 .book article h2,.book article h3,.book summary{break-after:avoid}
-.book .focus,.book .warn,.book .tip,.book .ex .en,.book .parts,.book .analysis,.book tr,.book .notes,.book .paper,.book .layers section,.book #step{break-inside:avoid}
+.book .focus,.book .warn,.book .tip,.book .ex,.book .parts,.book .analysis,.book tr,.book .notes,.book .paper,.book .layers section,.book #step{break-inside:avoid}
 .book #page>footer a[rel]{display:none}.book #page>footer:not(:has(a:not([rel]))){display:none}
 .book .layers{display:block}.book .layers section{margin-bottom:14px}
 .book .notes{break-before:column}.book .notes+.paper{break-before:column}
@@ -109,7 +108,7 @@ td .parts{min-width:165px}
 .fit1 article>h2,.fit1 .howto>h2{margin:0 0 8px}
 .fit1 article p{margin-block:8px}
 .fit1 .tags{margin-bottom:10px}
-.fit1 :is(.focus,.warn,.ex){margin:10px 0;padding:9px 14px}
+.fit1 :is(.focus,.warn,.tip,.ex){margin:10px 0;padding:9px 14px}
 .fit1 .ex p{margin:0}
 .fit1 .analysis{margin:8px 0 0}.fit1 .parts{margin:5px 0}.fit1 .parts span{padding:4px 10px}.fit1 .parts b{line-height:1.6}
 .fit1 article :is(th,td){padding:6px 8px}
@@ -119,3 +118,16 @@ td .parts{min-width:165px}
 .fit2 .en{font-size:19px;line-height:1.45}.fit2 .parts span{font-size:17px;line-height:1.35}
 .fit2 article :is(td,th){font-size:14px}.fit2 .caption{font-size:13px;line-height:1.5}
 .fit2 article>h2,.fit2 .howto>h2{font-size:22px}
+/* 訳を隠す（book.js の jaButton） */
+.hide-ja .ja:not(.seen){color:transparent;background:#dfe5e2;border-radius:4px;cursor:pointer;user-select:none}
+.hide-ja .ja:not(.seen) *{color:transparent}
+.book .tools .view-btn,.book .filter .view-btn{display:none}
+.book-extra{display:flex;gap:8px;flex:1}
+.tools .view-btn{border:1px solid #739a91;background:white;padding:5px 12px}
+/* 英文の記号（book.js の markSentence） */
+.mk{font:700 .95em system-ui,sans-serif;font-style:normal}
+.mk-c{color:#b0382c;margin:0 .1em}.mk-p{color:#08776a;margin:0 .06em}
+.mk-v{text-decoration:underline wavy #c07a00 1.5px;text-underline-offset:.22em}
+.hide-marks .mk{display:none}.hide-marks .mk-v{text-decoration:none}
+.book-bar::after{content:"";flex:1}
+.howto :is(th,td):first-child{white-space:nowrap}
