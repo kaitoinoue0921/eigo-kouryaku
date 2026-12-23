@@ -18,9 +18,9 @@ function display(item){
   document.title=item.title+'｜総合文法書';
   const i=hits.indexOf(item);
   page.innerHTML=(mode===1||mode===2?'<a href="#'+(mode===1?'form-':'verb-')+encodeURIComponent(choice)+'">← '+choice+' の例文一覧</a><br>':'')+'<small>'+item.chapter+'　/　'+item.group+'</small><h2>'+item.title+'</h2>'+item.body+
-    '<footer>'+(i>0?'<a href="#'+hits[i-1].id+'">← 前の項目</a>':'')+
+    '<footer>'+(i>0?'<a rel="prev" href="#'+hits[i-1].id+'">← 前の項目</a>':'')+
     (item.source?'<a href="../'+item.source+'">'+(item.quiz?'この項目の問題を解く →':'攻略ノートで開く →')+'</a>':'')+
-    (i+1<hits.length?'<a href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
+    (i+1<hits.length?'<a rel="next" href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
   const examples=item.examples;
   const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
   for(const v of new Set(examples.flatMap(e=>e.verbs)))shortcuts.push('<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>');
@@ -36,6 +36,12 @@ function display(item){
     if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');a.closest('details').open=true}
     else a.removeAttribute('aria-current')
   });
+  // 目次の欄の中だけを動かして、今の項目が見えるようにする
+  const now=tree.querySelector('[aria-current]');
+  if(now){
+    const a=now.getBoundingClientRect(),t=tree.getBoundingClientRect();
+    if(a.top<t.top||a.bottom>t.bottom)tree.scrollTop+=a.top-t.top-t.height/3;
+  }
 }
 function overview(){
   const title=mode===1?label(choice):choice;
@@ -108,7 +114,7 @@ function setMode(n,value){
 function route(){
   let key;
   try{key=decodeURIComponent(location.hash.slice(1))}catch{key=''}
-  if(key==='howto'){setMode(0);howto()}
+  if(/^howto(-\d)?$/.test(key)){setMode(0);howto((+key.slice(6)||1)-1)}
   else if(key==='guide'||key==='quiz'){
     setMode(0);document.title=(key==='guide'?'文型判別':'判別演習')+'｜総合文法書';
     key==='guide'?guide():practice();
@@ -122,6 +128,14 @@ function route(){
   }
   page.focus({preventScroll:true});page.scrollIntoView({block:'start'});
 }
+// 見開き表示。目次と検索は左に開閉する欄にする
+const menu=document.createElement('button');
+menu.type='button';menu.textContent='☰ 目次・検索';
+const setMenu=open=>{document.body.classList.toggle('menu',open);menu.setAttribute('aria-expanded',open)};
+menu.onclick=()=>{setMenu(!document.body.classList.contains('menu'));if(document.body.classList.contains('menu'))query.focus()};
+setMenu(innerWidth>=1500);
+const book=makeBook(document.querySelector('#view'),page,menu);
+tree.addEventListener('click',e=>{if(e.target.hash&&innerWidth<1500)setMenu(false)});
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
 fetch('curriculum.json?v=6').then(r=>r.json()).then(data=>{
   all=data.map(x=>{

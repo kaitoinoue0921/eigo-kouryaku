@@ -56,7 +56,6 @@ article button:disabled{opacity:.65}
 td .parts span{font-size:16px}
 td .parts{min-width:165px}
 /* 構成と使い方（howto.js） */
-.grid:has(.howto){display:block}.grid:has(.howto) nav{display:none}
 .howto h3{margin:40px 0 12px;padding-bottom:6px;border-bottom:2px solid #148276;font-size:20px}
 .layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;align-items:start}
 .layers section{border:1px solid #cfdcd6;border-radius:12px;padding:16px}
@@ -64,18 +63,44 @@ td .parts{min-width:165px}
 .layers ul{list-style:none;margin:10px 0 0;padding:0}
 .layers li{border-top:1px solid #dce4df;padding:8px 0;font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px}
 .layers li span{font-size:13px;color:#446965}.layers li p{width:100%;font-size:13px;color:#607471;margin:0}
-.anatomy{position:relative}.anatomy svg{display:none}
-.paper{position:relative;border:1px solid #9fb8b0;border-radius:6px;padding:20px 20px 20px 34px;box-shadow:0 4px 16px #153a4022;font-size:15px}
+.paper{border:1px solid #9fb8b0;border-radius:6px;padding:16px 16px 16px 38px;box-shadow:0 2px 8px #153a4022;font-size:15px;margin-bottom:16px}
 .paper h2{font-size:21px;margin:8px 0 14px}.paper footer a{font-size:13px}
 .paper small{display:block}
-.pin,.anatomy li i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#08665b;color:white;font:700 12px/20px system-ui;text-align:center}
-.pin{position:absolute;left:7px}
-.anatomy ol{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
-.anatomy li{font-size:14px;line-height:1.65}.anatomy li b{display:block;font-size:15px;color:#08665b}.anatomy li i{margin-right:6px}
+.paper .pinned{position:relative}
+.pin,.notes li i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#08665b;color:white;font:700 12px/20px system-ui;letter-spacing:0;text-align:center}
+.pin{position:absolute;left:-29px;top:3px}
+.notes{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:14px}
+.notes li{font-size:15px;line-height:1.7}.notes li b{display:block;font-size:16px;color:#08665b}.notes li i{margin-right:6px}
 .route li{margin:8px 0}
-@media(min-width:1000px){
-.anatomy{padding:0 240px}.paper{padding-right:34px}.pinR{left:auto;right:7px}.anatomy ol{display:block;margin:0}
-.anatomy li{position:absolute;width:200px}.anatomy .sideL{left:0}.anatomy .sideR{right:0}
-.anatomy svg{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-.anatomy path{stroke:#148276;stroke-width:2;stroke-dasharray:1 6;stroke-linecap:round;fill:none}
-}
+/* 見開き表示（assets/book.js が body に .book を付けたときだけ） */
+.book-bar{display:none}
+.book .book-bar{flex:none;display:flex;align-items:center;justify-content:center;gap:16px;padding:7px 20px;border-top:1px solid #cfdcd6;background:white;position:relative}
+.book-extra{position:absolute;left:20px}
+.book-bar button{font:inherit;font-size:.92rem;font-weight:700;padding:6px 18px;border:1px solid #739a91;border-radius:999px;background:white;color:#153a40;cursor:pointer}
+.book-bar button:disabled{opacity:.35;cursor:default}
+.book-no{min-width:8em;text-align:center;font-size:.88rem}
+.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+.book header{flex:none}.book header div,.book main{max-width:1360px;width:100%;padding-inline:20px}
+.book header a{padding:7px 0}
+.book main{flex:1;min-height:0;padding-block:14px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(4,auto) minmax(0,1fr);column-gap:20px}
+.book.menu main{grid-template-columns:300px minmax(0,1fr)}
+.book:not(.menu) main>:not(.grid),.book:not(.menu) nav,.book main>small,.book main>.caption{display:none}
+.book main>*{grid-column:1;min-width:0}
+.book h1{font-size:22px;margin:0 0 8px}
+.book #search{padding:9px 14px}
+.book .bar{margin:8px 0}.book .bar button{padding:5px 9px;font-size:13px}
+.book .tools{margin-bottom:8px;gap:4px 14px;font-size:13px}.book .tools select{width:100%}
+.book .grid{display:contents}
+.book nav{grid-column:1;grid-row:5;position:static;max-height:none;min-height:0;border-top:1px solid #cfdcd6}
+.book #view{grid-column:1;grid-row:1/6;min-width:0;min-height:0;background:white;border:1px solid #cfdcd6;border-radius:12px;padding:24px 26px}
+.book.menu #view{grid-column:2}
+.book #view{overflow:hidden;overflow:clip}
+.book article{padding:0;border:0;border-radius:0;height:100%;columns:2;column-gap:56px;column-rule:1px solid #cfdcd6;transition:transform .25s ease}
+.book article>h2,.book .howto>h2{font-size:25px;margin:4px 0 14px}
+.book article h2,.book article h3,.book summary{break-after:avoid}
+.book .focus,.book .warn,.book .tip,.book .ex .en,.book .parts,.book .analysis,.book tr,.book .notes,.book .paper,.book .layers section,.book #step{break-inside:avoid}
+.book #page>footer a[rel]{display:none}.book #page>footer:not(:has(a:not([rel]))){display:none}
+.book .layers{display:block}.book .layers section{margin-bottom:14px}
+.book .notes{break-before:column}.book .notes+.paper{break-before:column}
+.book article .tablewrap{overflow:visible}.book article :is(th,td){min-width:0;padding:8px;overflow-wrap:break-word}.book article td .parts{min-width:0}
+@media(prefers-reduced-motion:reduce){.book article{transition:none}}
