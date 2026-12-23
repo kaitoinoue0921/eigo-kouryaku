@@ -26,9 +26,11 @@ function howto(n=0){
     const list=all.filter(x=>x.chapter===c);
     return '<li><a href="#'+list[0].id+'">'+c+'</a><span>'+list.length+'項目</span><p>'+[...new Set(list.map(x=>x.group))].join('、')+'</p></li>';
   };
+  // 縦に余裕があれば、見本と説明を1つの見開きに収める。なければ前半と後半に分ける
+  const one=innerHeight>=940;
   const parts=[
    ['全体の構成','<p>文法の項目を1つずつ独立したページにまとめた、調べるための文法書です。全部で'+chapters.length+'章、'+all.length+'項目あります。文法項目からも、文型からも、動詞からも引けます。</p><div class="layers">'+howtoLayers.map(([name,about,list])=>'<section><h4>'+name+'</h4><p>'+about+'</p><ul>'+list.map(chapterRow).join('')+'</ul></section>').join('')+'</div>'],
-   ['1項目の見方','<p>実際の項目です。番号が説明と対応しています。</p>'+[0,1].map(k=>'<div class="paper">'+sample+'</div><ol class="notes" start="'+(k*6+1)+'">'+howtoNotes.slice(k*6,k?9:6).map(([,t,s],i)=>'<li><b><i>'+(k*6+i+1)+'</i>'+t+'</b>'+s+'</li>').join('')+'</ol>').join('')],
+   ['1項目の見方','<p>実際の項目です。番号が説明と対応しています。</p>'+(one?[0]:[0,1]).map(k=>'<div class="paper">'+sample+'</div><ol class="notes" start="'+(k*6+1)+'">'+howtoNotes.slice(k*6,k||one?9:6).map(([,t,s],i)=>'<li><b><i>'+(k*6+i+1)+'</i>'+t+'</b>'+s+'</li>').join('')+'</ol>').join('')],
    ['例文の記号',splitView(['S:だれが・何が','V:どうする・どうである','O:何を・だれに','C:S や O の説明','M:時・場所・様子など','X:接続語・省略など'])+'<p>例文は、主節を基準にこの記号で分けてあります。</p>'],
    ['項目の引き方','<div class="tablewrap"><table><tr><th>ボタン</th><th>使う場面</th></tr>'+
     [['文法項目別','単元名がわかっているとき'],['文型別','同じ文型の例文を並べて見たいとき'],['動詞別','その動詞がどの文型をとるか知りたいとき'],['比較表','似た表現の違いを表で確かめたいとき'],['例外・注意','間違えやすい点だけを見直したいとき']].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('')+'</table></div>'],
@@ -45,9 +47,9 @@ function howto(n=0){
   page.querySelectorAll('.paper').forEach((paper,k)=>{
     paper.querySelectorAll('[rel]').forEach(a=>a.removeAttribute('rel'));
     const kids=[...paper.children],cut=kids.indexOf(paper.querySelector('.ex')),tip=kids.indexOf(paper.querySelector('.tip'));
-    kids.forEach((el,i)=>{if(k?i<tip:i>cut)el.remove()});
+    kids.forEach((el,i)=>{if(k?i<tip:i>cut&&(!one||i<tip||el.matches('.caption')))el.remove()});
     howtoNotes.forEach(([selector],i)=>{
-      const target=(i>=6)===!!k&&paper.querySelector(selector);
+      const target=(one||(i>=6)===!!k)&&paper.querySelector(selector);
       if(target){target.classList.add('pinned');target.insertAdjacentHTML('afterbegin','<i class="pin">'+(i+1)+'</i>')}
     });
   });

@@ -31,6 +31,28 @@ function makeBook(view, pages, extra) {
     paint();
   }
   function measure() { if (on()) total = Math.max(1, Math.ceil((pages.scrollWidth + GAP - 8) / step())); }
+  // 残りが少しだけ次の見開きにはみ出すときは、行間と余白（次に文字の大きさ）を少し詰めて、見開きを1つ減らす。
+  // 詰めても減らないときは、元のゆったりした組み方に戻す
+  function columns() { return Math.round((pages.scrollWidth + GAP) / ((pages.clientWidth + GAP) / 2)); }
+  // ページの下端で文字が切れていないか
+  function cut() {
+    var end = pages.getBoundingClientRect().bottom + 3;
+    return Array.prototype.some.call(pages.querySelectorAll('p,li,td,summary'), function (e) {
+      return Array.prototype.some.call(e.getClientRects(), function (r) { return r.bottom > end; });
+    });
+  }
+  function fit() {
+    view.classList.remove('fit1', 'fit2');
+    if (!on()) return;
+    var c = columns();
+    if (c < 3) return;
+    var want = Math.ceil(c / 2) - 1;
+    for (var k = 1; k <= (c > 4 ? 1 : 2); k++) { // 長いページでは文字は小さくしない
+      view.classList.add('fit' + k);
+      if (Math.ceil(columns() / 2) <= want && !cut()) return;
+    }
+    view.classList.remove('fit1', 'fit2');
+  }
   function update() { queued = false; if (!on()) return; measure(); go(cur); }
   function later() { if (!queued) { queued = true; requestAnimationFrame(update); } }
   function turn(d) {
@@ -49,6 +71,7 @@ function makeBook(view, pages, extra) {
   function resize() {
     var keep = anchor;
     body.classList.toggle('book', wide.matches);
+    fit();
     if (!on()) return paint();
     measure();
     if (keep && keep.isConnected && spreadOf(keep) >= 0) go(spreadOf(keep)); else go(cur);
@@ -58,15 +81,15 @@ function makeBook(view, pages, extra) {
   new MutationObserver(function (list) {
     if (!on()) return;
     if (list.some(function (m) { return m.type === 'childList' && m.target === pages; })) {
-      measure(); go(toEnd ? total - 1 : 0); toEnd = false;
+      fit(); measure(); go(toEnd ? total - 1 : 0); toEnd = false;
     } else later();
   }).observe(pages, { childList: true, subtree: true, attributes: true, attributeFilter: ['open', 'hidden', 'class'] });
-  new MutationObserver(later).observe(body, { attributes: true, attributeFilter: ['data-mode', 'data-hide-done'] });
+  new MutationObserver(function () { fit(); later(); }).observe(body, { attributes: true, attributeFilter: ['data-mode', 'data-hide-done'] });
   new ResizeObserver(resize).observe(view);
   wide.addEventListener('change', resize);
   window.addEventListener('beforeprint', function () { body.classList.remove('book'); paint(); });
   window.addEventListener('afterprint', resize);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(later);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fit(); later(); });
   pages.addEventListener('focusin', function (e) { if (e.target !== pages) show(e.target); });
   document.addEventListener('keydown', function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || body.classList.contains('search-open')) return;

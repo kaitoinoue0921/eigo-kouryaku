@@ -32,8 +32,12 @@ if(width>=900){ // 見開き：縦に伸びない・めくると項目の終わ�
 assert(await p.evaluate(()=>document.documentElement.scrollHeight<=innerHeight));
 await p.evaluate(()=>location.hash='howto');await p.waitForSelector('.layers');
 await p.evaluate(()=>{document.activeElement.blur()});
-const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight')}
+const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight');await p.waitForTimeout(80)}
 assert.equal(new Set(seen).size,5,seen.join());
+// 少しのはみ出しで次の見開きを使わない
+await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
+for(const h of ['howto','howto-2','howto-3','howto-4','howto-5']){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(80);assert.equal(await p.locator('.book-no').textContent(),'見開き 1 / 1',h)}
+await p.setViewportSize({width,height:812});
 await p.evaluate(()=>location.hash='cp-comparative');await p.waitForSelector('nav a[aria-current][href="#cp-comparative"]',{state:'attached'});
 await p.keyboard.press('ArrowLeft');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});
 const [n,m]=(await p.locator('.book-no').textContent()).match(/\d+/g);assert.equal(n,m);}
