@@ -67,6 +67,7 @@
     { id: 'must-subj', icon: '💭', name: '仮定法の魔術師', desc: '「仮定法・助動詞」の必須をすべて理解した', test: mustDone('p-subjunctive.html') },
     { id: 'must-verbs', icon: '🧭', name: '語法の職人', desc: '「動詞の型・語法」の必須をすべて理解した', test: mustDone('p-verbs.html') },
     { id: 'must-patterns', icon: '🧩', name: '構文コンプリート', desc: '構文ライブラリの必須をすべて理解した', test: mustDoneGroup(function (p) { return p.indexOf('p-') === 0; }) },
+    { id: 'must-that', icon: '🔍', name: 'that を見抜く目', desc: '「that の使い分け」の必須をすべて理解した', test: mustDone('that.html') },
     { id: 'must-before', icon: '🧭', name: '長文準備完了', desc: '「長文の前に」の必須をすべて理解した', test: mustDone('before-reading.html') },
     { id: 'must-score', icon: '🎯', name: '得点のコツ習得', desc: '「得点のコツ」の必須をすべて理解した', test: mustDone('score-tips.html') },
     { id: 'all-must', icon: '🏅', name: '必須コンプリート', desc: 'すべてのページの必須を理解した', test: function (s) { return s.byTier.must.t > 0 && s.byTier.must.d === s.byTier.must.t; } },
@@ -550,7 +551,7 @@
   var book = null;
   var ORDER = [['basics.html', '文の基本'], ['symbols.html', '記号'], ['grammar.html', '文法'], ['p-order.html', '語順'], ['p-modifier.html', '修飾'],
     ['p-clause.html', '節・接続'], ['p-verbal.html', '準動詞'], ['p-compare.html', '比較'], ['p-negation.html', '否定'], ['p-subjunctive.html', '仮定法'],
-    ['p-verbs.html', '動詞の型'], ['before-reading.html', '長文の前に'], ['score-tips.html', '得点のコツ']];
+    ['p-verbs.html', '動詞の型'], ['that.html', 'that の使い分け'], ['before-reading.html', '長文の前に'], ['score-tips.html', '得点のコツ']];
   function mountBook() {
     var main = document.querySelector('main.wrap');
     // 構文マップは1枚の大きな図なので、全体目次のページは見開きにしない
