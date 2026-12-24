@@ -140,3 +140,8 @@ details .ja{margin:2px 0 4px;font-size:15px;color:#46605f}
 .fit2 article>.en{margin-top:4px}.fit2 .analysis{margin-top:3px;line-height:1.35}
 .fit2 article>.en~.analysis .parts{margin:3px 0}.fit2 article>.en~.analysis .parts span{padding:2px 9px}
 .book article>.en,.book article>.ja{break-after:avoid}.book article>.analysis{break-inside:avoid}
+/* 語の下の品詞（pos.js） */
+.parts .w{display:inline-block;font-style:normal;text-align:center;vertical-align:top}
+.parts .w em{display:block;font:500 11px/1.25 system-ui,sans-serif;color:#4d6169;white-space:nowrap}
+.hide-pos .parts .w{display:inline}.hide-pos .parts .w em{display:none}
+.fit2 .parts .w em{line-height:1.1}
