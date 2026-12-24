@@ -98,7 +98,7 @@ td .parts{min-width:165px}
 .book article>h2,.book .howto>h2{font-size:25px;margin:4px 0 14px}
 .book article h2,.book article h3,.book summary{break-after:avoid}
 .book .focus,.book .warn,.book .tip,.book .ex,.book .parts,.book .analysis,.book tr,.book .notes,.book .paper,.book .layers section,.book #step{break-inside:avoid}
-.book #page>footer a[rel]{display:none}.book #page>footer:not(:has(a:not([rel]))){display:none}
+.book #page>footer a[rel]{display:none}.book #page>footer:not(:has(a:not([rel]),.done)){display:none}
 .book .layers{display:block}.book .layers section{margin-bottom:14px}
 .book .notes{break-before:column}.book .notes+.paper{break-before:column}
 .book article .tablewrap{overflow:visible}.book article :is(th,td){min-width:0;padding:8px;overflow-wrap:break-word}.book article td .parts{min-width:0}
@@ -145,3 +145,52 @@ details .ja{margin:2px 0 4px;font-size:15px;color:#46605f}
 .parts .w em{display:block;font:500 11px/1.25 system-ui,sans-serif;color:#4d6169;white-space:nowrap}
 .hide-pos .parts .w{display:inline}.hide-pos .parts .w em{display:none}
 .fit2 .parts .w em{line-height:1.1}
+/* that の章（../assets/that.css）で使う色 */
+:root{--must:#a6392a;--must-soft:#fbe9e5;--ok:#148276;--ink:#153a40;--bg:#fff;--surface:#fff;--surface-2:#f1f5f3;--ink-soft:#486266;--rule:#cfdcd6;--rule-strong:#9fb8b0}
+.throot .ten{font-size:20px}.thquiz details{border:1px solid #cfdcd6;border-radius:8px;padding:0 14px;margin:8px 0;break-inside:avoid}
+.thquiz .ans p{margin:4px 0 10px}
+.fit1 .throot p{margin:5px 0}.fit1 .throot .ten{margin:2px 0 8px}
+.book article>.throot+.thflow{break-before:column}
+/* 項目の線引き・問題・記録（study.js） */
+:root{--must:#a6392a;--ok-soft:#e3f2ec}
+.tier{display:inline-block;font:700 12px/1.7 system-ui;padding:0 9px;border-radius:99px;margin-left:10px;white-space:nowrap;letter-spacing:0}
+.caption .tier{margin-left:0}
+.tier-must{background:#f8e3de;color:#a6392a}.tier-core{background:#f3e8cf;color:#7d5c17}.tier-skip{background:#e8ebe8;color:#56615c}
+.iq{border:1px solid #9fb8b0;border-radius:10px;padding:0;margin:14px 0;background:#fff;break-inside:avoid}
+article .iq summary{list-style:none;padding:10px 16px;color:#192f39;font-weight:500}
+.iq summary::-webkit-details-marker{display:none}
+.iq summary::before{content:"問";background:#153a40;color:#fff;font:700 12px/1.7 system-ui;border-radius:4px;padding:1px 7px;margin-right:9px}
+.iq summary::after{content:"答えを見る ▾";display:block;font-size:13px;color:#05675c}
+.iq[open] summary::after{content:"閉じる ▴"}
+.iq summary i{font-family:Georgia,serif;font-size:1.05em}
+.iq .ans{border-top:1px dashed #9fb8b0;padding:8px 16px 12px;font-size:15px}.iq .ans p{margin:4px 0}.iq b.a{color:#08665b}
+.iq.was-ok{border-left:4px solid #148276}.iq.was-ng{border-left:4px solid #a6392a}
+.grade{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:#486266;margin-top:8px}
+article .grade button,article #r-out,.file{margin:0;padding:6px 16px;border:1px solid #739a91;border-radius:99px;background:#fff;color:#153a40;font-weight:700;font-size:14px;cursor:pointer}
+article .grade .g-ok[aria-pressed=true]{background:#d9eee6;border-color:#148276;color:#08665b}
+article .grade .g-ng[aria-pressed=true]{background:#f8e3de;border-color:#a6392a;color:#a6392a}
+.file{display:inline-block;margin-left:8px;position:relative}.file input{position:absolute;width:1px;height:1px;opacity:0;padding:0}.file:focus-within{outline:2px solid #087867}
+.done{cursor:pointer}article .done{display:flex;align-items:center;gap:6px}.done input{width:18px;height:18px;padding:0;accent-color:#148276}
+nav a.done::after{content:" ✓";color:#148276;font-weight:700}
+#due{background:#a6392a;color:#fff;border-radius:99px;padding:0 7px;margin-left:5px;font-weight:700}#due:empty{display:none}
+footer.site{border:0;font-size:13px}.book footer.site{display:none}
+/* トップ */
+.news{background:#edf6f3;border-radius:10px;padding:10px 16px;font-size:14px;line-height:1.65;margin-bottom:14px;break-inside:avoid}
+.news>b{color:#08665b;font-size:13px}.news ul{list-style:none;margin:2px 0 0;padding:0}.news li{padding:3px 0 3px 3.6em;text-indent:-3.6em}.news time{display:inline-block;width:3.6em;text-indent:0;color:#486266}
+.go{display:block;border:1px solid #9fb8b0;border-radius:10px;padding:10px 16px;margin:10px 0;text-decoration:none;color:#153a40;break-inside:avoid;line-height:1.55}
+.go:hover{background:#edf6f3}.go b{display:block}.go span{font-size:14px;color:#486266}
+.go.main{background:#153a40;color:#fff}.go.main span{color:#d3e4df}
+.go2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.go2 .go{margin:0}
+.chapters{list-style:none;margin:0;padding:0}.chapters li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #dce4df;padding:7px 2px;break-inside:avoid}
+.chapters a{text-decoration:none;font-weight:600}.chapters span{font-size:13px;color:#486266;white-space:nowrap}
+.book .ch-h{break-before:column;margin-top:0}
+/* 移してきた章の部品 */
+.steps{list-style:none;counter-reset:s;padding:0;margin:10px 0}.steps li{counter-increment:s;position:relative;padding:4px 0 4px 2.3em;break-inside:avoid}
+.steps li::before{content:counter(s);position:absolute;left:0;top:7px;width:1.7em;height:1.7em;border-radius:50%;background:#153a40;color:#fff;font:700 13px/1.7em system-ui;text-align:center}
+.line{padding:10px 16px;border-left:3px dashed #8b9893;background:#f3f5f3;break-inside:avoid}.note{font-size:14px;color:#486266}
+.fit1 .steps li{padding-block:2px}.fit1 .steps li::before{top:3px}.fit1 .iq{margin:8px 0}.fit1 .iq summary{padding:6px 14px}.fit1 .line{padding:7px 14px;margin:8px 0}
+/* that の章：小さい字と札 */
+.thq small,.thr small,.thpair small{letter-spacing:0;color:inherit}.thr small{color:#486266;font-weight:500}.thpair small{color:#486266;font-weight:400}
+.thr em{white-space:nowrap;font-size:13px}.bag{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:720px){header div{gap:0 14px;justify-content:flex-start}}
+.book #page>footer:has(.done){display:block;border:0;margin-top:6px;padding-top:0}

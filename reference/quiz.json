@@ -1,0 +1,852 @@
+{
+ "comma-list": {
+  "q": "並列されている3つの動詞を答えなさい。<br><i>She washed the dishes, cleaned the table, and turned off the light.</i>",
+  "a": "<p><b class=\"a\">washed / cleaned / turned off</b></p><p>主語 She は1つ。and の前後で同じ形（過去形の動詞）を探す。</p>",
+  "to": "comma-list"
+ },
+ "comma-end": {
+  "q": "主節の主語と動詞を答えなさい。<br><i>Although the weather was bad, the children played outside.</i>",
+  "a": "<p><b class=\"a\">主語：the children ／ 動詞：played</b></p><p>文頭の Although の節はコンマまで。本体はコンマの後ろから始まる。</p>",
+  "to": "comma-end"
+ },
+ "comma-insert": {
+  "q": "挿入を外して、文の骨組みを答えなさい。<br><i>This method, in my opinion, saves a lot of time.</i>",
+  "a": "<p><b class=\"a\">This method saves a lot of time.</b></p><p>コンマ2つではさまれた in my opinion は外せる。</p>",
+  "to": "comma-insert"
+ },
+ "comma-participle": {
+  "q": "疲れを感じたのはだれか。また、訳しなさい。<br><i>Feeling tired, Ken walked home slowly.</i>",
+  "a": "<p><b class=\"a\">Ken。疲れを感じたので、ケンはゆっくり歩いて帰った。</b></p><p>Feeling の意味上の主語も、コンマの後ろの主語 Ken。</p>",
+  "to": "comma-participle"
+ },
+ "semicolon": {
+  "q": "前後の関係は「対比」か「理由」か。<br><i>He stayed home; he had a fever.</i>",
+  "a": "<p><b class=\"a\">理由（彼は家にいた。熱があったのだ）</b></p><p>後ろの文が、前の文の理由を説明している。</p>",
+  "to": "semicolon"
+ },
+ "colon": {
+  "q": "コロンの後ろは、どの語の中身か。<br><i>Good readers share one habit: they predict what comes next.</i>",
+  "a": "<p><b class=\"a\">one habit</b></p><p>前で「1つの習慣」と言い切り、後ろでその中身を見せる。</p>",
+  "to": "colon"
+ },
+ "symbol-choice": {
+  "q": "（　）に入るのは : か ; か。<br><i>You need two skills (　) reading and writing.</i>",
+  "a": "<p><b class=\"a\">:（コロン）</b></p><p>後ろは文ではなく語句で、two skills の中身になっている。</p>",
+  "to": "symbol-choice"
+ },
+ "dash-pair": {
+  "q": "文全体の主語と動詞を答えなさい。<br><i>Water — the source of all life — covers most of the earth.</i>",
+  "a": "<p><b class=\"a\">主語：Water ／ 動詞：covers</b></p><p>ダッシュ2本の間は言い換え。カッコと同じように外す。</p>",
+  "to": "dash-pair"
+ },
+ "dash-single": {
+  "q": "ダッシュの後ろの働きは何か。<br><i>He finally found his glasses — on his own head.</i>",
+  "a": "<p><b class=\"a\">意外な結論（オチ）を付け足す</b></p><p>ダッシュ1本の後ろは、筆者が見せたいことが来やすい。</p>",
+  "to": "dash-single"
+ },
+ "paren": {
+  "q": "カッコの中は何を示しているか。<br><i>Artificial intelligence (AI) is changing our lives.</i>",
+  "a": "<p><b class=\"a\">直前の語の略語</b></p><p>カッコの中は補足。構造を取るときは外して読む。</p>",
+  "to": "paren"
+ },
+ "quote": {
+  "q": "“help” の引用符は何を表しているか。<br><i>His “help” only made the work harder.</i>",
+  "a": "<p><b class=\"a\">皮肉（助けと言っているが、実際は助けになっていない）</b></p><p>普通の語に引用符があり、内容と合わないときは皮肉を疑う。</p>",
+  "to": "quote"
+ },
+ "present-perfect": {
+  "q": "2文の意味の違いを答えなさい。<br><i>He has gone to Canada. ／ He went to Canada last year.</i>",
+  "a": "<p><b class=\"a\">前者：行ってしまい、今ここにいない ／ 後者：去年行った（今のことは述べていない）</b></p><p>現在完了は、過去の出来事が今につながっている。</p>",
+  "to": "present-perfect"
+ },
+ "passive": {
+  "q": "訳しなさい。<br><i>A new bridge is being built near the station.</i>",
+  "a": "<p><b class=\"a\">駅の近くに、新しい橋が建設されているところだ。</b></p><p>is being p.p. は進行形の受動態。「〜されている最中」。</p>",
+  "to": "passive"
+ },
+ "participle-adj": {
+  "q": "正しい形を選びなさい。<br><i>The (speaking / spoken) language in this area is French.</i>",
+  "a": "<p><b class=\"a\">spoken</b></p><p>言語は「話される」側なので、過去分詞。</p>",
+  "to": "participle-adj"
+ },
+ "to-infinitive": {
+  "q": "to 不定詞の用法を答えなさい。<br>① <i>I need something to drink.</i>　② <i>She went out to buy milk.</i>",
+  "a": "<p><b class=\"a\">① 形容詞的（飲むための何か）　② 副詞的（牛乳を買うために）</b></p><p>①は名詞 something にかかり、②は動詞 went out の目的を表す。</p>",
+  "to": "to-infinitive"
+ },
+ "relative-adverb": {
+  "q": "which か where か。<br>① <i>the town (　) I visited</i>　② <i>the town (　) I live</i>",
+  "a": "<p><b class=\"a\">① which　② where</b></p><p>①は visited の目的語が欠けている。② I live は欠けがない。</p>",
+  "to": "relative-adverb"
+ },
+ "od-long-subject": {
+  "q": "文全体の動詞を答えなさい。<br><i>How you spend your free time shows your character.</i>",
+  "a": "<p><b class=\"a\">shows</b></p><p>How から time までが丸ごと主語。spend は節の中の動詞。</p>",
+  "to": "od-long-subject"
+ },
+ "od-insertion": {
+  "q": "文全体の主語と動詞を答えなさい。<br><i>The teacher, who had just arrived, opened the window.</i>",
+  "a": "<p><b class=\"a\">主語：The teacher ／ 動詞：opened</b></p><p>コンマ2つの間を外すと、S と V がつながる。</p>",
+  "to": "od-insertion"
+ },
+ "od-dummy-object": {
+  "q": "it が指すものを答えなさい。<br><i>The noise made it hard to sleep.</i>",
+  "a": "<p><b class=\"a\">to sleep</b></p><p>make it ＋形容詞＋ to do の it は、後ろの to 不定詞の代わり。</p>",
+  "to": "od-dummy-object"
+ },
+ "od-wh-to": {
+  "q": "誤りを直しなさい。<br><i>I don't know where is the station.</i>",
+  "a": "<p><b class=\"a\">I don't know where the station is.</b></p><p>文の一部になった疑問詞節は、疑問詞＋S＋V の語順。</p>",
+  "to": "od-wh-to"
+ },
+ "od-appositive": {
+  "q": "that 節は何の中身を説明しているか。<br><i>The news that he had won surprised us.</i>",
+  "a": "<p><b class=\"a\">The news（彼が勝ったという知らせ）</b></p><p>後ろの he had won は完全な文で、news とイコールの関係。</p>",
+  "to": "od-appositive"
+ },
+ "od-so-neither": {
+  "q": "「私もそうだ」と返しなさい。<br>① <i>I am hungry.</i>　② <i>I don't eat meat.</i>",
+  "a": "<p><b class=\"a\">① So am I.　② Neither do I.</b></p><p>肯定は So、否定は Neither。動詞は前の文に合わせる。</p>",
+  "to": "od-so-neither"
+ },
+ "od-cleft": {
+  "q": "強調されている語句と、元の文を答えなさい。<br><i>It was in this room that we first met.</i>",
+  "a": "<p><b class=\"a\">in this room ／ We first met in this room.</b></p><p>It was と that を外して、文が成り立てば強調構文。</p>",
+  "to": "od-cleft"
+ },
+ "md-rel-basic": {
+  "q": "（　）に入る関係詞を答えなさい。<br><i>I know a girl (　) father is a pilot.</i>",
+  "a": "<p><b class=\"a\">whose</b></p><p>後ろに名詞 father が続き、「その女の子の父」という所有の関係がある。</p>",
+  "to": "md-rel-basic"
+ },
+ "md-prep-rel": {
+  "q": "（　）に入るのは which か、in which か。<br><i>This is the box (　) I keep my letters.</i>",
+  "a": "<p><b class=\"a\">in which</b></p><p>I keep my letters は欠けのない文。「箱の中に」の in が必要。</p>",
+  "to": "md-prep-rel"
+ },
+ "md-rel-adverb": {
+  "q": "正しいほうを選びなさい。<br><i>He was sick. That is (why / because) he didn't come.</i>",
+  "a": "<p><b class=\"a\">why</b></p><p>後ろが結果（来なかった）なら That is why、理由なら That is because。</p>",
+  "to": "md-rel-adverb"
+ },
+ "md-rel-omit": {
+  "q": "関係詞が省略されている場所を答えなさい。<br><i>The movie we saw last night was boring.</i>",
+  "a": "<p><b class=\"a\">The movie と we の間（which / that）</b></p><p>名詞の後ろに S＋V が続いたら、目的格の関係詞の省略。</p>",
+  "to": "md-rel-omit"
+ },
+ "md-nonrestrictive": {
+  "q": "which が指すものを答えなさい。<br><i>She got up late, which made her miss the bus.</i>",
+  "a": "<p><b class=\"a\">前の文全体（彼女が遅く起きたこと）</b></p><p>「バスに乗り遅れさせた」のは出来事なので、名詞1語ではない。</p>",
+  "to": "md-nonrestrictive"
+ },
+ "md-what": {
+  "q": "訳しなさい。<br><i>What he needs is a good rest.</i>",
+  "a": "<p><b class=\"a\">彼に必要なものは、十分な休息だ。</b></p><p>what ＝ the thing which。What he needs が丸ごと主語。</p>",
+  "to": "md-what"
+ },
+ "md-that-what": {
+  "q": "（　）に入るのは that か what か。<br>① <i>I believe (　) he is honest.</i>　② <i>I believe (　) he says.</i>",
+  "a": "<p><b class=\"a\">① that　② what</b></p><p>①は後ろが完全な文。②は says の目的語が欠けていて、先行詞もない。</p>",
+  "to": "md-that-what"
+ },
+ "md-participle-post": {
+  "q": "正しい形を選びなさい。<br><i>The letter (writing / written) in English was from Tom.</i>",
+  "a": "<p><b class=\"a\">written</b></p><p>手紙は「書かれる」側。which was の省略と考える。</p>",
+  "to": "md-participle-post"
+ },
+ "md-prep-phrase": {
+  "q": "with long hair は、どの語にかかるか。<br><i>I spoke to the girl with long hair.</i>",
+  "a": "<p><b class=\"a\">the girl（髪の長い女の子）</b></p><p>まず直前の名詞にかけて、意味が通るか確かめる。</p>",
+  "to": "md-prep-phrase"
+ },
+ "cl-noun-that": {
+  "q": "that 節の役割は S・O・C のどれか。<br><i>The fact is that nobody knows the answer.</i>",
+  "a": "<p><b class=\"a\">C（補語）</b></p><p>The fact ＝ that 以下、という関係。</p>",
+  "to": "cl-noun-that"
+ },
+ "cl-whether-if": {
+  "q": "（　）に入るのは whether か if か。<br><i>(　) he agrees or not is important.</i>",
+  "a": "<p><b class=\"a\">Whether</b></p><p>文頭の主語になる「〜かどうか」は whether。if は主に動詞の目的語で使う。</p>",
+  "to": "cl-whether-if"
+ },
+ "cl-indirect-question": {
+  "q": "文全体の主語を答えなさい。<br><i>Why the ship sank remains unknown.</i>",
+  "a": "<p><b class=\"a\">Why the ship sank</b></p><p>疑問詞＋S＋V が名詞節になり、丸ごと主語になっている。</p>",
+  "to": "cl-indirect-question"
+ },
+ "cl-time-cond-present": {
+  "q": "正しい形を選びなさい。<br><i>Let's start when he (comes / will come).</i>",
+  "a": "<p><b class=\"a\">comes</b></p><p>「彼が来たら」は時の副詞節。未来のことでも現在形。</p>",
+  "to": "cl-time-cond-present"
+ },
+ "cl-time-conj": {
+  "q": "by the time と until のどちらか。<br><i>(　) we arrived, the concert had already started.</i>",
+  "a": "<p><b class=\"a\">By the time</b></p><p>「着くまでには、始まっていた」。until は「〜するまでずっと」。</p>",
+  "to": "cl-time-conj"
+ },
+ "cl-not-until": {
+  "q": "訳しなさい。<br><i>It was not until yesterday that I heard the news.</i>",
+  "a": "<p><b class=\"a\">昨日になって初めて、私はその知らせを聞いた。</b></p><p>「昨日まで聞かなかった」＝「昨日初めて聞いた」。</p>",
+  "to": "cl-not-until"
+ },
+ "cl-concession": {
+  "q": "even if と even though のどちらか。<br><i>He went to work (　) he was really sick.</i>（実際に病気だった）",
+  "a": "<p><b class=\"a\">even though</b></p><p>事実なら even though、仮定なら even if。</p>",
+  "to": "cl-concession"
+ },
+ "cl-purpose": {
+  "q": "訳しなさい。<br><i>I wrote it down so that I would not forget it.</i>",
+  "a": "<p><b class=\"a\">忘れないように、それを書きとめた。</b></p><p>so that の後ろに助動詞があり、「〜するように」という目的を表す。</p>",
+  "to": "cl-purpose"
+ },
+ "cl-result": {
+  "q": "so か such か。<br>① <i>It was (　) cold that we went inside.</i>　② <i>It was (　) a cold day that we went inside.</i>",
+  "a": "<p><b class=\"a\">① so　② such</b></p><p>so ＋形容詞・副詞、such ＋(a)＋形容詞＋名詞。</p>",
+  "to": "cl-result"
+ },
+ "cl-condition": {
+  "q": "訳しなさい。<br><i>I'll take some money in case I need it.</i>",
+  "a": "<p><b class=\"a\">必要になるといけないから、お金を少し持っていく。</b></p><p>in case は「〜するといけないから」。備えを表す。</p>",
+  "to": "cl-condition"
+ },
+ "cl-prep-conj": {
+  "q": "正しいほうを選びなさい。<br><i>(Although / Despite) the rain, the game continued.</i>",
+  "a": "<p><b class=\"a\">Despite</b></p><p>後ろが名詞 the rain だけなので、前置詞。</p>",
+  "to": "cl-prep-conj"
+ },
+ "cl-coordination": {
+  "q": "and がつないでいるものを答えなさい。<br><i>He decided to leave the company and start his own business.</i>",
+  "a": "<p><b class=\"a\">leave the company と start his own business</b></p><p>and の後ろが原形 start なので、前から同じ原形を探す。to が共通。</p>",
+  "to": "cl-coordination"
+ },
+ "cl-correlative": {
+  "q": "正しい形を選びなさい。<br><i>Either you or he (have / has) to go.</i>",
+  "a": "<p><b class=\"a\">has</b></p><p>either A or B では、動詞は B（he）に合わせる。</p>",
+  "to": "cl-correlative"
+ },
+ "vb-sub-inf": {
+  "q": "for か of か。<br>① <i>It was careless (　) him to forget it.</i>　② <i>It is hard (　) him to forget it.</i>",
+  "a": "<p><b class=\"a\">① of　② for</b></p><p>careless は人の性質を表すので of。hard は性質ではないので for。</p>",
+  "to": "vb-sub-inf"
+ },
+ "vb-too-enough": {
+  "q": "訳しなさい。<br><i>This coffee is too hot to drink.</i>",
+  "a": "<p><b class=\"a\">このコーヒーは熱すぎて飲めない。</b></p><p>too ... to は「〜すぎて…できない」。not がなくても否定の意味。</p>",
+  "to": "vb-too-enough"
+ },
+ "vb-gerund-idioms": {
+  "q": "正しい形を選びなさい。<br><i>I look forward to (see / seeing) you.</i>",
+  "a": "<p><b class=\"a\">seeing</b></p><p>この to は前置詞なので、後ろは動名詞。</p>",
+  "to": "vb-gerund-idioms"
+ },
+ "vb-participle-basic": {
+  "q": "接続詞を使って言い換えなさい。<br><i>Living near the sea, he swims every day.</i>",
+  "a": "<p><b class=\"a\">Because he lives near the sea, he swims every day.</b></p><p>意味上の主語は he。文脈から「理由」で読む。</p>",
+  "to": "vb-participle-basic"
+ },
+ "vb-participle-perf-pass": {
+  "q": "正しい形を選びなさい。<br><i>(Seeing / Seen) from a distance, the rock looks like a face.</i>",
+  "a": "<p><b class=\"a\">Seen</b></p><p>主語 the rock は「見られる」側なので、過去分詞。</p>",
+  "to": "vb-participle-perf-pass"
+ },
+ "vb-with-oc": {
+  "q": "正しい形を選びなさい。<br><i>He stood there with his arms (folding / folded).</i>",
+  "a": "<p><b class=\"a\">folded</b></p><p>腕は「組まれる」側。O と C に主語・述語の関係を考える。</p>",
+  "to": "vb-with-oc"
+ },
+ "vb-participle-adj": {
+  "q": "正しい形を選びなさい。<br><i>I was (boring / bored) because the lecture was (boring / bored).</i>",
+  "a": "<p><b class=\"a\">bored ／ boring</b></p><p>感じる人は p.p.、感じさせるものは -ing。</p>",
+  "to": "vb-participle-adj"
+ },
+ "cp-as-as": {
+  "q": "訳しなさい。<br><i>This bag is three times as heavy as mine.</i>",
+  "a": "<p><b class=\"a\">このかばんは、私のかばんの3倍の重さだ。</b></p><p>倍数＋as ... as で「〜の…倍」。</p>",
+  "to": "cp-as-as"
+ },
+ "cp-comparative": {
+  "q": "誤りを直しなさい。<br><i>This question is very more difficult than that one.</i>",
+  "a": "<p><b class=\"a\">very → much（far / even など）</b></p><p>比較級は very で強調できない。</p>",
+  "to": "cp-comparative"
+ },
+ "cp-the-more": {
+  "q": "訳しなさい。<br><i>The older we get, the wiser we become.</i>",
+  "a": "<p><b class=\"a\">年を取れば取るほど、私たちは賢くなる。</b></p><p>the ＋比較級が2つ並ぶ型。前が条件、後ろが結果。</p>",
+  "to": "cp-the-more"
+ },
+ "cp-superlative": {
+  "q": "in か of か。<br>① <i>the oldest (　) the five</i>　② <i>the oldest (　) our school</i>",
+  "a": "<p><b class=\"a\">① of　② in</b></p><p>同類の複数は of、場所・集団は in。</p>",
+  "to": "cp-superlative"
+ },
+ "cp-superlative-equivalent": {
+  "q": "最上級を使って言い換えなさい。<br><i>No other mountain in Japan is as high as Mt. Fuji.</i>",
+  "a": "<p><b class=\"a\">Mt. Fuji is the highest mountain in Japan.</b></p><p>「ほかのどれも〜ほど高くない」＝「いちばん高い」。</p>",
+  "to": "cp-superlative-equivalent"
+ },
+ "cp-no-more-than": {
+  "q": "「多い」と「少ない」のどちらの気持ちか。<br>① <i>no more than 100 yen</i>　② <i>no less than 100 people</i>",
+  "a": "<p><b class=\"a\">① 少ない（100円しか）　② 多い（100人も）</b></p><p>no more than ＝ only、no less than ＝ as many as / as much as。</p>",
+  "to": "cp-no-more-than"
+ },
+ "cp-not-so-much": {
+  "q": "訳しなさい。<br><i>The problem is not so much money as time.</i>",
+  "a": "<p><b class=\"a\">問題は、お金というよりむしろ時間だ。</b></p><p>not so much A as B は「AというよりB」。重いのは B。</p>",
+  "to": "cp-not-so-much"
+ },
+ "cp-than-omitted": {
+  "q": "（　）に入る語を答えなさい。<br><i>The ears of a rabbit are longer than (　) of a cat.</i>",
+  "a": "<p><b class=\"a\">those</b></p><p>比べているのは耳どうし。複数名詞 the ears の代わりなので those。</p>",
+  "to": "cp-than-omitted"
+ },
+ "ng-partial": {
+  "q": "訳しなさい。<br><i>The rich are not always happy.</i>",
+  "a": "<p><b class=\"a\">裕福な人が、いつも幸せだとは限らない。</b></p><p>not ＋ always は部分否定。「いつも〜ない」ではない。</p>",
+  "to": "ng-partial"
+ },
+ "ng-not-a-but-b": {
+  "q": "筆者が言いたいのは、お金と経験のどちらか。<br><i>What matters is not money but experience.</i>",
+  "a": "<p><b class=\"a\">経験</b></p><p>not A but B は「AではなくB」。B に重点がある。</p>",
+  "to": "ng-not-a-but-b"
+ },
+ "ng-semi": {
+  "q": "訳し分けなさい。<br><i>He has little money. ／ He has a little money.</i>",
+  "a": "<p><b class=\"a\">お金がほとんどない ／ お金が少しはある</b></p><p>a がないと否定的、a があると肯定的。</p>",
+  "to": "ng-semi"
+ },
+ "ng-no-noun": {
+  "q": "訳しなさい。<br><i>Nobody is perfect, and no plan is perfect.</i>",
+  "a": "<p><b class=\"a\">完璧な人はいないし、完璧な計画もない。</b></p><p>no ＋名詞が主語なら「どの〜も…ない」。</p>",
+  "to": "ng-no-noun"
+ },
+ "sj-past": {
+  "q": "正しい形を選びなさい。<br><i>If I (know / knew) his number, I would call him.</i>",
+  "a": "<p><b class=\"a\">knew</b></p><p>今の事実（番号を知らない）に反する仮定なので、過去形。</p>",
+  "to": "sj-past"
+ },
+ "sj-past-perf": {
+  "q": "実際には、どうだったか。<br><i>If she had taken the train, she would have arrived on time.</i>",
+  "a": "<p><b class=\"a\">電車に乗らず、時間どおりに着かなかった</b></p><p>had p.p. と would have p.p. は、過去の事実の反対を表す。</p>",
+  "to": "sj-past-perf"
+ },
+ "sj-wish": {
+  "q": "正しい形を選びなさい。<br><i>I wish I (bought / had bought) the ticket yesterday.</i>",
+  "a": "<p><b class=\"a\">had bought</b></p><p>過去への後悔なので had p.p.。今の願望なら過去形。</p>",
+  "to": "sj-wish"
+ },
+ "sj-without": {
+  "q": "if を使って言い換えなさい。<br><i>Without music, my life would be dull.</i>",
+  "a": "<p><b class=\"a\">If it were not for music, my life would be dull.</b></p><p>would be なので今の仮定。were を使う。</p>",
+  "to": "sj-without"
+ },
+ "sj-modal-basic": {
+  "q": "確信が強い順に並べなさい。<br><i>may be ／ must be ／ should be</i>",
+  "a": "<p><b class=\"a\">must be → should be → may be</b></p><p>「ちがいない」→「はずだ」→「かもしれない」。</p>",
+  "to": "sj-modal-basic"
+ },
+ "sj-used-to": {
+  "q": "訳し分けなさい。<br><i>He used to drive. ／ He is used to driving.</i>",
+  "a": "<p><b class=\"a\">以前は運転していた ／ 運転に慣れている</b></p><p>used to ＋原形と、be used to ＋ -ing を区別する。</p>",
+  "to": "sj-used-to"
+ },
+ "vs-svoc": {
+  "q": "文型を答えなさい。<br>① <i>He made me a chair.</i>　② <i>He made me angry.</i>",
+  "a": "<p><b class=\"a\">① 第4文型（SVOO）　② 第5文型（SVOC）</b></p><p>me ＝ angry は成り立つが、me ＝ a chair は成り立たない。</p>",
+  "to": "vs-svoc"
+ },
+ "vs-causative": {
+  "q": "正しい形を選びなさい。<br>① <i>I'll have him (call / to call) you.</i>　② <i>I'll get him (call / to call) you.</i>",
+  "a": "<p><b class=\"a\">① call　② to call</b></p><p>have ＋O＋原形、get ＋O＋to do。</p>",
+  "to": "vs-causative"
+ },
+ "vs-perception": {
+  "q": "正しい形を選びなさい。<br><i>I heard the door (close / closed) by someone.</i>",
+  "a": "<p><b class=\"a\">closed</b></p><p>by someone があり、ドアは「閉められる」側なので p.p.。</p>",
+  "to": "vs-perception"
+ },
+ "vs-svo-to": {
+  "q": "訳しなさい。<br><i>The scholarship enabled her to study abroad.</i>",
+  "a": "<p><b class=\"a\">その奨学金のおかげで、彼女は留学できた。</b></p><p>enable O to do は「Oが〜するのを可能にする」。</p>",
+  "to": "vs-svo-to"
+ },
+ "vs-from-ing": {
+  "q": "（　）に入る形を答えなさい。<br><i>The noise kept me (　) (　).</i>（眠れなかった）　動詞は sleep",
+  "a": "<p><b class=\"a\">from sleeping</b></p><p>keep A from -ing は「Aが〜するのを妨げる」。from がないと「〜させ続ける」。</p>",
+  "to": "vs-from-ing"
+ },
+ "vs-as": {
+  "q": "訳しなさい。<br><i>English is regarded as a common language.</i>",
+  "a": "<p><b class=\"a\">英語は共通語とみなされている。</b></p><p>regard A as B の受動態。as は「として」。</p>",
+  "to": "vs-as"
+ },
+ "vs-inanimate": {
+  "q": "自然な日本語に訳しなさい。<br><i>The heavy snow made us late.</i>",
+  "a": "<p><b class=\"a\">大雪のせいで、私たちは遅れた。</b></p><p>物の主語を「原因」に、目的語の人を「主語」にして訳す。</p>",
+  "to": "vs-inanimate"
+ },
+ "vs-it-pattern": {
+  "q": "訳しなさい。<br><i>It took me two hours to finish the report.</i>",
+  "a": "<p><b class=\"a\">私がレポートを終えるのに、2時間かかった。</b></p><p>It takes ＋人＋時間＋to do の型。</p>",
+  "to": "vs-it-pattern"
+ },
+ "skeleton": {
+  "q": "骨組み（S と V）を答えなさい。<br><i>The number of students studying abroad has increased.</i>",
+  "a": "<p><b class=\"a\">S：The number ／ V：has increased</b></p><p>of 以下は修飾。studying は「留学している」で students にかかる。</p>",
+  "to": "skeleton"
+ },
+ "dummy-it": {
+  "q": "本当の主語を答えなさい。<br><i>It is clear that she was right.</i>",
+  "a": "<p><b class=\"a\">that she was right</b></p><p>It は仮の主語。「彼女が正しかったことは明らかだ」。</p>",
+  "to": "dummy-it"
+ },
+ "cleft": {
+  "q": "形式主語か、強調構文か。<br><i>It was Tom that broke the vase.</i>",
+  "a": "<p><b class=\"a\">強調構文</b></p><p>It was と that を外すと、Tom broke the vase. が成り立つ。</p>",
+  "to": "cleft"
+ },
+ "three-clauses": {
+  "q": "when の節は、名詞節・形容詞節・副詞節のどれか。<br>① <i>I don't know when he left.</i>　② <i>I was asleep when he left.</i>",
+  "a": "<p><b class=\"a\">① 名詞節（目的語）　② 副詞節（時）</b></p><p>①は「これ」に置き換えられる。②は外しても文が成り立つ。</p>",
+  "to": "three-clauses"
+ },
+ "wh-clauses": {
+  "q": "how から始まる節の役割を答えなさい。<br><i>Success depends on how you use your time.</i>",
+  "a": "<p><b class=\"a\">前置詞 on の目的語（名詞節）</b></p><p>how の後ろが S＋V の順なので、間接疑問の名詞節。</p>",
+  "to": "wh-clauses"
+ },
+ "relative-omit": {
+  "q": "文全体の動詞を答えなさい。<br><i>The people I met there were friendly.</i>",
+  "a": "<p><b class=\"a\">were</b></p><p>I met there は The people を説明する節。people と I の間に関係詞を補う。</p>",
+  "to": "relative-omit"
+ },
+ "inanimate": {
+  "q": "自然な日本語に訳しなさい。<br><i>This map shows you the way to the hotel.</i>",
+  "a": "<p><b class=\"a\">この地図を見れば、ホテルへの道がわかる。</b></p><p>主語を手段（〜を見れば）、人を主語にして訳す。</p>",
+  "to": "inanimate"
+ },
+ "discourse": {
+  "q": "筆者の主張は、前半と後半のどちらか。<br><i>Many people like cars. However, trains are better for the environment.</i>",
+  "a": "<p><b class=\"a\">後半（電車のほうが環境によい）</b></p><p>逆接の後ろには、筆者の主張が来やすい。</p>",
+  "to": "discourse"
+ },
+ "reference": {
+  "q": "This change が指す内容を答えなさい。<br><i>More people now work from home. This change has reduced traffic.</i>",
+  "a": "<p><b class=\"a\">在宅で働く人が増えたこと</b></p><p>this ＋名詞は、直前の内容を名詞でまとめ直したもの。</p>",
+  "to": "reference"
+ },
+ "translation": {
+  "q": "和訳で、最初にすることは何か。",
+  "a": "<p><b class=\"a\">動詞を探し、その主語を決める（骨組みを取る）</b></p><p>いきなり訳さない。修飾の関係と指示語は、そのあとで決める。</p>",
+  "to": "translation"
+ },
+ "summary": {
+  "q": "字数を超えたとき、削る順番を答えなさい。",
+  "a": "<p><b class=\"a\">重複 → 具体例 → 付随的な修飾語</b></p><p>主語・述語と、「〜の場合に限り」などの条件は残す。</p>",
+  "to": "summary"
+ },
+ "blank": {
+  "q": "空所補充で、選択肢を入れる前に決めることを2つ答えなさい。",
+  "a": "<p><b class=\"a\">空所の品詞 ／ 前後の論理関係</b></p><p>最後に、選択肢を入れて次の文まで読み直す。</p>",
+  "to": "blank"
+ },
+ "content-match": {
+  "q": "選択肢に all / never / only があったら、どうするか。",
+  "a": "<p><b class=\"a\">言いすぎを疑い、本文に同じ強さの語があるか確かめる</b></p><p>極端な語だけで×と決めない。本文に同じ強さの表現があれば、正解になりうる。</p>",
+  "to": "content-match"
+ },
+ "time": {
+  "q": "マーク式で問題に詰まったら、どうするか。",
+  "a": "<p><b class=\"a\">仮の答えを塗り、印をつけて次へ進む</b></p><p>塗り忘れを防ぎ、見直しの時間で戻る。</p>",
+  "to": "time"
+ },
+ "pattern-1": {
+  "q": "文型を答えなさい。<br><i>The bus stops in front of my house.</i>",
+  "a": "<p><b class=\"a\">第1文型（SV）</b></p><p>S：The bus、V：stops。in front of my house は場所を表す修飾語なので外す。</p>",
+  "to": "pattern-1"
+ },
+ "pattern-2": {
+  "q": "文型を答えなさい。<br><i>The milk went bad.</i>",
+  "a": "<p><b class=\"a\">第2文型（SVC）</b></p><p>The milk ＝ bad の関係。went は「〜になった」。</p>",
+  "to": "pattern-2"
+ },
+ "pattern-3": {
+  "q": "文型を答えなさい。<br><i>She plays the piano every day.</i>",
+  "a": "<p><b class=\"a\">第3文型（SVO）</b></p><p>「何を」の答えが the piano。every day は時を表す修飾語。</p>",
+  "to": "pattern-3"
+ },
+ "pattern-4": {
+  "q": "文型を答えなさい。<br><i>My uncle gave me a watch.</i>",
+  "a": "<p><b class=\"a\">第4文型（SVOO）</b></p><p>me（人）と a watch（物）の2つが目的語。me ＝ a watch ではない。</p>",
+  "to": "pattern-4"
+ },
+ "pattern-5": {
+  "q": "文型を答えなさい。<br><i>The movie made him famous.</i>",
+  "a": "<p><b class=\"a\">第5文型（SVOC）</b></p><p>him ＝ famous の関係（彼が有名になった）が成り立つ。</p>",
+  "to": "pattern-5"
+ },
+ "ref-basics": {
+  "q": "下線部は補語か、目的語か。<br>① <i>He became <u>a doctor</u>.</i>　② <i>He met <u>a doctor</u>.</i>",
+  "a": "<p><b class=\"a\">① 補語　② 目的語</b></p><p>①は He ＝ a doctor。②は He と a doctor が別の人。</p>",
+  "to": "ref-basics"
+ },
+ "ref-objects": {
+  "q": "文型を答えなさい。<br>① <i>They named the cat Momo.</i>　② <i>They gave the cat milk.</i>",
+  "a": "<p><b class=\"a\">① 第5文型（SVOC）　② 第4文型（SVOO）</b></p><p>①は the cat ＝ Momo。②は the cat と milk が別のもの。</p>",
+  "to": "ref-objects"
+ },
+ "ref-articles": {
+  "q": "（　）に a か an を入れなさい。<br>① <i>(　) hour</i>　② <i>(　) university</i>",
+  "a": "<p><b class=\"a\">① an　② a</b></p><p>つづりではなく、直後の音で決める。hour は母音、university は「ユ」の子音で始まる。</p>",
+  "to": "ref-articles"
+ },
+ "ref-count": {
+  "q": "誤りを直しなさい。<br><i>I need many informations.</i>",
+  "a": "<p><b class=\"a\">I need much（a lot of）information.</b></p><p>information は数えられないので、複数形にせず、many も使わない。</p>",
+  "to": "ref-count"
+ },
+ "ref-pronouns": {
+  "q": "（　）に it か one を入れなさい。<br><i>My umbrella is broken. I need to buy a new (　).</i>",
+  "a": "<p><b class=\"a\">one</b></p><p>壊れた傘そのものではなく、同じ種類の別の1本を指す。</p>",
+  "to": "ref-pronouns"
+ },
+ "ref-tense": {
+  "q": "誤りを直しなさい。<br><i>I am knowing his name.</i>",
+  "a": "<p><b class=\"a\">I know his name.</b></p><p>know は状態を表す動詞なので、ふつう進行形にしない。</p>",
+  "to": "ref-tense"
+ },
+ "ref-past": {
+  "q": "どちらが先に起きたか。<br><i>When I got home, my family had eaten dinner.</i>",
+  "a": "<p><b class=\"a\">家族が夕食を食べ終えたこと</b></p><p>had eaten は、got home よりさらに前を表す。</p>",
+  "to": "ref-past"
+ },
+ "ref-future": {
+  "q": "正しい形を選びなさい。<br><i>I don't know when she (comes / will come) back.</i>",
+  "a": "<p><b class=\"a\">will come</b></p><p>when 以下は know の目的語（名詞節）。「いつ〜か」なので未来は will で表す。</p>",
+  "to": "ref-future"
+ },
+ "ref-adverb": {
+  "q": "正しい形を選びなさい。<br><i>He speaks English (fluent / fluently).</i>",
+  "a": "<p><b class=\"a\">fluently</b></p><p>「話し方」を説明し、動詞 speaks にかかるので副詞。</p>",
+  "to": "ref-adverb"
+ },
+ "ref-prep": {
+  "q": "（　）に while か during を入れなさい。<br><i>I fell asleep (　) the movie.</i>",
+  "a": "<p><b class=\"a\">during</b></p><p>後ろが名詞 the movie なので前置詞。while の後ろには S＋V が来る。</p>",
+  "to": "ref-prep"
+ },
+ "th-flow": {
+  "q": "that を見たら、最初にどこを見るか。次にどこを見るか。",
+  "a": "<p><b class=\"a\">最初に後ろ（文に穴があるか）、次に前</b></p><p>後ろで関係代名詞かどうかが決まり、前で残りが決まる。</p>",
+  "to": "th-flow"
+ },
+ "th-pointer": {
+  "q": "that は何の代わりか。<br><i>The tail of a fox is longer than that of a rabbit.</i>",
+  "a": "<p><b class=\"a\">the tail</b></p><p>that of 〜 は、前の「the ＋名詞」の代わり。訳：キツネのしっぽは、ウサギのしっぽより長い。</p>",
+  "to": "th-pointer"
+ },
+ "th-relative": {
+  "q": "穴はどこにあるか。<br><i>The movie that I watched last night was boring.</i>",
+  "a": "<p><b class=\"a\">watched の後ろ（目的語）</b></p><p>the movie を戻すと I watched the movie last night. になる。訳：昨夜私が見た映画は退屈だった。</p>",
+  "to": "th-relative"
+ },
+ "th-noun": {
+  "q": "that 以下は、文の中で S・O・C のどれか。<br><i>The truth is that nobody helped her.</i>",
+  "a": "<p><b class=\"a\">C（補語）</b></p><p>be 動詞の後ろで、主語の中身を言う。訳：本当のところは、だれも彼女を助けなかったのだ。</p>",
+  "to": "th-noun"
+ },
+ "th-apposition": {
+  "q": "どちらが同格か。<br>① <i>the idea that she suggested</i>　② <i>the idea that the earth is round</i>",
+  "a": "<p><b class=\"a\">②</b></p><p>②は穴がなく、考え＝地球は丸い。①は suggested の目的語が穴なので関係代名詞。</p>",
+  "to": "th-apposition"
+ },
+ "th-so": {
+  "q": "訳し分けなさい。<br>① <i>He ran so fast that I lost him.</i>　② <i>He ran so that he could catch the bus.</i>",
+  "a": "<p><b class=\"a\">① とても速く走ったので、私は彼を見失った　② バスに間に合うように走った</b></p><p>① so と that が離れていれば程度。② くっついて could があれば目的。</p>",
+  "to": "th-so"
+ },
+ "th-pairs": {
+  "q": "どちらが強調構文か。<br>① <i>It is certain that she won.</i>　② <i>It was she that won.</i>",
+  "a": "<p><b class=\"a\">②</b></p><p>It was と that を消すと She won. に戻る。①は certain が余るので、It の中身を表す that。</p>",
+  "to": "th-pairs"
+ },
+ "symbols.html:0": {
+  "q": "次の文を、セミコロンの前後で S・V に分けなさい。<br><i>The test was hard; few students finished it.</i>",
+  "a": "<p><b class=\"a\">前半：The test（S）was（V）hard ／ 後半：few students（S）finished（V）it</b></p><p>訳：テストは難しかった。終えた学生はほとんどいなかった。</p>",
+  "to": "quiz-symbols"
+ },
+ "symbols.html:1": {
+  "q": "ダッシュではさまれた部分を外して、文全体の主語と動詞を答えなさい。<br><i>Sleep — a basic need of the body — improves memory.</i>",
+  "a": "<p><b class=\"a\">主語：Sleep ／ 動詞：improves</b></p><p>ダッシュではさまれた a basic need of the body は言い換えの挿入。外しても文が成立する。</p>",
+  "to": "quiz-symbols"
+ },
+ "symbols.html:2": {
+  "q": "（　）に入る形を答えなさい。<br><i>He has a (　　　　　) daughter.</i>（3歳の娘）",
+  "a": "<p><b class=\"a\">three-year-old</b></p><p>ハイフンで名詞の前に置くときは、単位は単数（year）。three-years-old は誤り。</p>",
+  "to": "quiz-symbols"
+ },
+ "symbols.html:3": {
+  "q": "コロンの後ろは何を表しているか。<br><i>There was only one problem: the battery was dead.</i>",
+  "a": "<p><b class=\"a\">「1つの問題」の具体的な内容（電池が切れていたこと）</b></p><p>コロンの前で言い切り、後ろで具体的に説明している。</p>",
+  "to": "quiz-symbols"
+ },
+ "symbols.html:4": {
+  "q": "下線部の for は接続詞か前置詞か。<br><i>She was late, <u>for</u> the bus had not come.</i>",
+  "a": "<p><b class=\"a\">接続詞（というのは〜だから）</b></p><p>for の後ろに S＋V（the bus had not come）が続いている。訳：彼女は遅れた。バスが来なかったからだ。</p>",
+  "to": "quiz-symbols"
+ },
+ "grammar.html:0": {
+  "q": "次の文の ( ) に入る語を選びなさい。<br><i>I ( ) here since 2020.</i>　ア. live　イ. lived　ウ. have lived",
+  "a": "<p><b class=\"a\">ウ. have lived</b></p><p>since 2020 は「〜以来ずっと」＝継続。現在完了（have ＋ 過去分詞）を使う。</p>",
+  "to": "quiz-grammar"
+ },
+ "grammar.html:1": {
+  "q": "下線部の to 不定詞は、3用法のうちどれか。<br><i>He has a lot of work <u>to do</u> today.</i>",
+  "a": "<p><b class=\"a\">形容詞的用法（〜すべき）</b></p><p>to do が名詞 work の後ろにつき、「するべき仕事」と修飾している。</p>",
+  "to": "quiz-grammar"
+ },
+ "grammar.html:2": {
+  "q": "意味の違いを説明しなさい。<br><i>He remembered to lock the door. ／ He remembered locking the door.</i>",
+  "a": "<p><b class=\"a\">前者：忘れずにドアに鍵をかけた ／ 後者：ドアに鍵をかけたことを覚えていた</b></p><p>remember to do は未来（これからすること）、remember -ing は過去（すでにしたこと）。</p>",
+  "to": "quiz-grammar"
+ },
+ "grammar.html:3": {
+  "q": "次の文の正誤を判断しなさい。<br><i>The committee suggested that he attends the meeting.</i>",
+  "a": "<p><b class=\"a\">誤り。attends → attend（原形）</b></p><p>suggest の that 節は、「提案」の内容を表すため、動詞は原形（または should ＋原形）。</p>",
+  "to": "quiz-grammar"
+ },
+ "p-order.html:0": {
+  "q": "次の文を訳しなさい。<br><i>Rarely do we see such honesty these days.</i>",
+  "a": "<p><b class=\"a\">最近、これほどの正直さはめったに見られない。</b></p><p>否定語 Rarely が文頭に出て、do we see と倒置している。</p>",
+  "to": "quiz-p-order"
+ },
+ "p-order.html:1": {
+  "q": "（　）に入る語を答えなさい。<br><i>“I don't like fish.” “(　　　) do I.”</i>",
+  "a": "<p><b class=\"a\">Neither（または Nor）</b></p><p>否定文への「私もだ」は Neither ＋ 助動詞 ＋ S。前の文の動詞が like なので、助動詞は do。</p>",
+  "to": "quiz-p-order"
+ },
+ "p-order.html:2": {
+  "q": "次の文を訳しなさい。<br><i>Only by working together can we solve this problem.</i>",
+  "a": "<p><b class=\"a\">協力することによってのみ、私たちはこの問題を解決できる。</b></p><p>Only ＋ 副詞句が文頭で、can we solve と倒置している。</p>",
+  "to": "quiz-p-order"
+ },
+ "p-order.html:3": {
+  "q": "it の中身を答えなさい。<br><i>She made it clear that she would not attend.</i>",
+  "a": "<p><b class=\"a\">that she would not attend</b></p><p>形式目的語の it。「彼女は出席しないことを明らかにした」。</p>",
+  "to": "quiz-p-order"
+ },
+ "p-order.html:4": {
+  "q": "強調構文か形式主語か答えなさい。<br><i>It was in 1990 that the company was founded.</i>",
+  "a": "<p><b class=\"a\">強調構文</b></p><p>in 1990 を元の位置に戻すと、The company was founded in 1990. と完全な文になる。「その会社が設立されたのは1990年だ」。</p>",
+  "to": "quiz-p-order"
+ },
+ "p-modifier.html:0": {
+  "q": "（　）に入る語を答えなさい。<br><i>The woman (　　　) I spoke to is my aunt.</i>　ア. whose　イ. whom（who / that も可）",
+  "a": "<p><b class=\"a\">イ. whom</b></p><p>人が先行詞で、spoke to の目的語（人）が欠けている。that や who、省略も可。</p>",
+  "to": "quiz-p-modifier"
+ },
+ "p-modifier.html:1": {
+  "q": "次の文を訳しなさい。<br><i>Whenever I visit him, he is cooking.</i>",
+  "a": "<p><b class=\"a\">彼を訪ねるときはいつも、彼は料理をしている。</b></p><p>whenever ＝ 〜するときはいつでも。</p>",
+  "to": "quiz-p-modifier"
+ },
+ "p-modifier.html:2": {
+  "q": "次の文を訳しなさい。<br><i>She is the last person to betray her friends.</i>",
+  "a": "<p><b class=\"a\">彼女は決して友人を裏切るような人ではない。</b></p><p>the last ... to do ＝ 最も〜しそうにない。</p>",
+  "to": "quiz-p-modifier"
+ },
+ "p-modifier.html:3": {
+  "q": "what と that のどちらが入るか。<br><i>This is (　　　) I have been looking for.</i>",
+  "a": "<p><b class=\"a\">what</b></p><p>先行詞がなく、looking for の目的語が欠けている。「これが私が探していたものだ」。</p>",
+  "to": "quiz-p-modifier"
+ },
+ "p-clause.html:0": {
+  "q": "次の文を訳しなさい。<br><i>Not until he left the room did I notice the mistake.</i>",
+  "a": "<p><b class=\"a\">彼が部屋を出て初めて、私はその間違いに気づいた。</b></p><p>Not until が文頭で、did I notice と倒置している。</p>",
+  "to": "quiz-p-clause"
+ },
+ "p-clause.html:1": {
+  "q": "次の2文の意味の違いを説明しなさい。<br><i>She spoke loudly so that everyone could hear her. ／ She spoke so loudly that everyone could hear her.</i>",
+  "a": "<p><b class=\"a\">前者：皆が聞こえるように、大声で話した（目的）／後者：とても大声で話したので、皆に聞こえた（結果）</b></p><p>so that は目的（助動詞を伴う）、so ＋副詞 ＋ that は結果・程度。</p>",
+  "to": "quiz-p-clause"
+ },
+ "p-clause.html:2": {
+  "q": "（　）に入る語を答えなさい。<br><i>The train was delayed (　　　) the heavy snow.</i>　ア. because　イ. because of",
+  "a": "<p><b class=\"a\">イ. because of</b></p><p>後ろが名詞（the heavy snow）なので前置詞。because は後ろに S＋V が必要。</p>",
+  "to": "quiz-p-clause"
+ },
+ "p-clause.html:3": {
+  "q": "言い換えなさい。<br><i>Don't go out unless it stops raining.</i>（if を使って）",
+  "a": "<p><b class=\"a\">Don't go out if it does not stop raining.</b></p><p>unless ＝ if ... not。</p>",
+  "to": "quiz-p-clause"
+ },
+ "p-verbal.html:0": {
+  "q": "（　）に of / for のどちらが入るか。<br><i>It was careless (　　　) him to leave the door open.</i>",
+  "a": "<p><b class=\"a\">of</b></p><p>careless は人の性質を表す形容詞。for ではなく of ＋ 人。</p>",
+  "to": "quiz-p-verbal"
+ },
+ "p-verbal.html:1": {
+  "q": "次の文を訳しなさい。<br><i>He is too tired to go any further.</i>",
+  "a": "<p><b class=\"a\">彼は疲れすぎていて、これ以上先へは行けない。</b></p><p>too ... to do ＝ 〜すぎて…できない。</p>",
+  "to": "quiz-p-verbal"
+ },
+ "p-verbal.html:2": {
+  "q": "次の文を訳しなさい。<br><i>Considering his age, he is very active.</i>",
+  "a": "<p><b class=\"a\">彼の年齢を考えると、彼はとても活動的だ。</b></p><p>considering ＝ 〜を考えると（分詞構文の慣用表現）。</p>",
+  "to": "quiz-p-verbal"
+ },
+ "p-verbal.html:3": {
+  "q": "（　）に入る形を答えなさい。<br><i>I object to (　　　) treated like a child.</i>　ア. be　イ. being",
+  "a": "<p><b class=\"a\">イ. being</b></p><p>object to の to は前置詞なので、後ろは動名詞（being treated）。「子ども扱いされることに反対だ」。</p>",
+  "to": "quiz-p-verbal"
+ },
+ "p-compare.html:0": {
+  "q": "次の文の意味を答えなさい。<br><i>He had no more than 1,000 yen.</i>",
+  "a": "<p><b class=\"a\">1,000円しか持っていなかった。</b></p><p>no more than ＝ 〜しかない（少ないという気持ち）。not more than なら「多くても1,000円」。</p>",
+  "to": "quiz-p-compare"
+ },
+ "p-compare.html:1": {
+  "q": "次の文を訳しなさい。<br><i>He is not so much a scholar as a teacher.</i>",
+  "a": "<p><b class=\"a\">彼は学者というよりむしろ教師だ。</b></p><p>not so much A as B ＝ AというよりB。</p>",
+  "to": "quiz-p-compare"
+ },
+ "p-compare.html:2": {
+  "q": "（　）に入る語を答えなさい。<br><i>The population of Tokyo is larger than (　　　) of Osaka.</i>",
+  "a": "<p><b class=\"a\">that</b></p><p>the population の繰り返しを避ける代名詞。複数名詞なら those。</p>",
+  "to": "quiz-p-compare"
+ },
+ "p-compare.html:3": {
+  "q": "次の文を「最も〜」の形で言い換えなさい。<br><i>Nothing is more important than health.</i>",
+  "a": "<p><b class=\"a\">Health is the most important thing.</b></p><p>否定文で比べる形は最上級と同じ意味。</p>",
+  "to": "quiz-p-compare"
+ },
+ "p-negation.html:0": {
+  "q": "次の文を訳しなさい。<br><i>Not all students like math.</i>",
+  "a": "<p><b class=\"a\">すべての学生が数学を好きなわけではない。</b></p><p>not ＋ all は部分否定。</p>",
+  "to": "quiz-p-negation"
+ },
+ "p-negation.html:1": {
+  "q": "次の文の意味を答えなさい。<br><i>He is anything but a fool.</i>",
+  "a": "<p><b class=\"a\">彼は決して愚か者ではない。</b></p><p>anything but ＝ 決して〜ではない。nothing but（〜だけ）と混同しない。</p>",
+  "to": "quiz-p-negation"
+ },
+ "p-negation.html:2": {
+  "q": "次の文を訳しなさい。<br><i>I never see this picture without thinking of my mother.</i>",
+  "a": "<p><b class=\"a\">この絵を見ると、いつも母を思い出す。</b></p><p>never ... without -ing ＝ 〜すると必ず…する（二重否定）。</p>",
+  "to": "quiz-p-negation"
+ },
+ "p-negation.html:3": {
+  "q": "few と a few の違いを、例文で答えなさい。<br><i>I have few friends. ／ I have a few friends.</i>",
+  "a": "<p><b class=\"a\">前者：友だちがほとんどいない ／ 後者：友だちが少しはいる</b></p><p>a がつくと肯定的（少しある）、つかないと否定的（ほとんどない）。</p>",
+  "to": "quiz-p-negation"
+ },
+ "p-subjunctive.html:0": {
+  "q": "次の文を訳しなさい。<br><i>If I had studied harder, I would have passed the exam.</i>",
+  "a": "<p><b class=\"a\">もっと勉強していれば、試験に合格していたのに。</b></p><p>仮定法過去完了。実際は「勉強しなかった／合格しなかった」。</p>",
+  "to": "quiz-p-subjunctive"
+ },
+ "p-subjunctive.html:1": {
+  "q": "次の文を、if を使った文に書き換えなさい。<br><i>Had I known the truth, I would have told you.</i>",
+  "a": "<p><b class=\"a\">If I had known the truth, I would have told you.</b></p><p>Had I p.p. ＝ If I had p.p.（if の省略による倒置）。</p>",
+  "to": "quiz-p-subjunctive"
+ },
+ "p-subjunctive.html:2": {
+  "q": "次の文を訳しなさい。<br><i>I wish I had studied harder.</i>",
+  "a": "<p><b class=\"a\">もっと勉強しておけばよかった。</b></p><p>wish ＋ had p.p. ＝ 過去への後悔。</p>",
+  "to": "quiz-p-subjunctive"
+ },
+ "p-subjunctive.html:3": {
+  "q": "used to と be used to の違いを、例文で答えなさい。<br><i>I used to get up early. ／ I am used to getting up early.</i>",
+  "a": "<p><b class=\"a\">前者：以前は早起きしていた（今はしない）／後者：早起きに慣れている</b></p><p>used to ＋ 原形は過去の習慣、be used to ＋ -ing は「慣れている」。</p>",
+  "to": "quiz-p-subjunctive"
+ },
+ "p-verbs.html:0": {
+  "q": "次の文を訳しなさい。<br><i>The heavy rain prevented us from going out.</i>",
+  "a": "<p><b class=\"a\">大雨のせいで、私たちは外出できなかった。</b></p><p>prevent A from -ing ＝ Aが〜するのを妨げる。無生物主語は原因として訳す。</p>",
+  "to": "quiz-p-verbs"
+ },
+ "p-verbs.html:1": {
+  "q": "意味の違いを答えなさい。<br><i>I saw him cross the street. ／ I saw him crossing the street.</i>",
+  "a": "<p><b class=\"a\">前者：渡るのを最初から最後まで見た ／ 後者：渡っている途中を見た</b></p><p>原形は動作の全体、-ing は進行中。</p>",
+  "to": "quiz-p-verbs"
+ },
+ "p-verbs.html:2": {
+  "q": "次の文を訳しなさい。<br><i>Many people regard him as a genius.</i>",
+  "a": "<p><b class=\"a\">多くの人が彼を天才だとみなしている。</b></p><p>regard A as B ＝ AをBとみなす。</p>",
+  "to": "quiz-p-verbs"
+ },
+ "p-verbs.html:3": {
+  "q": "it の中身を答えなさい。<br><i>It takes me an hour to get to school.</i>",
+  "a": "<p><b class=\"a\">to get to school（学校に着くこと）</b></p><p>形式主語の It。「学校に着くまで1時間かかる」。</p>",
+  "to": "quiz-p-verbs"
+ },
+ "that.html:0": {
+  "q": "<i>The news <u>that</u> he had passed the exam made us happy.</i>",
+  "a": "<p><b class=\"a\">④ 同格</b></p><p>he had passed the exam に穴がない。知らせ＝彼が合格した。訳：彼が試験に合格したという知らせは、私たちを喜ばせた。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:1": {
+  "q": "<i>The song <u>that</u> she sang was beautiful.</i>",
+  "a": "<p><b class=\"a\">② 関係代名詞</b></p><p>sang の目的語が穴。訳：彼女が歌った歌は美しかった。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:2": {
+  "q": "<i>It is strange <u>that</u> nobody knows him.</i>",
+  "a": "<p><b class=\"a\">③ 名詞のかたまり（It の中身）</b></p><p>穴がなく、It is と that を消すと strange が余る。訳：だれも彼を知らないのは不思議だ。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:3": {
+  "q": "<i>The climate of this city is milder than <u>that</u> of London.</i>",
+  "a": "<p><b class=\"a\">① 指す that（＝ the climate）</b></p><p>後ろは of London で、文が来ない。訳：この街の気候は、ロンドンの気候より穏やかだ。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:4": {
+  "q": "<i>The box was so heavy <u>that</u> I could not lift it.</i>",
+  "a": "<p><b class=\"a\">⑤ 程度</b></p><p>heavy の前に so がある。訳：その箱はとても重かったので、私は持ち上げられなかった。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:5": {
+  "q": "<i>It was in this room <u>that</u> they signed the contract.</i>",
+  "a": "<p><b class=\"a\">⑥ 強調構文</b></p><p>It was と that を消すと、They signed the contract in this room. に戻る。訳：彼らが契約書に署名したのは、この部屋だ。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:6": {
+  "q": "<i>I am afraid <u>that</u> we will be late.</i>",
+  "a": "<p><b class=\"a\">⑦ 形容詞 ＋ that</b></p><p>人が主語で、afraid の中身を言う。訳：私たちは遅れるのではないかと思う。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:7": {
+  "q": "<i>The belief <u>that</u> hard work always pays is not always true.</i>",
+  "a": "<p><b class=\"a\">④ 同格</b></p><p>pays は「報われる」という自動詞で、穴がない。考え＝努力は必ず報われる。訳：努力は必ず報われるという考えは、いつも正しいとは限らない。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:8": {
+  "q": "<i>The problem <u>that</u> we discussed yesterday was not serious.</i>",
+  "a": "<p><b class=\"a\">② 関係代名詞</b></p><p>discussed の目的語が穴。訳：私たちが昨日話し合った問題は、深刻ではなかった。</p>",
+  "to": "quiz-that"
+ },
+ "that.html:9": {
+  "q": "<i>He left early so <u>that</u> he could catch the train.</i>",
+  "a": "<p><b class=\"a\">⑤ 目的</b></p><p>so と that がくっつき、could がある。訳：彼は電車に間に合うように、早く出た。</p>",
+  "to": "quiz-that"
+ },
+ "before-reading.html:0": {
+  "q": "次の文の主語・動詞・補語を答えなさい。<br><i>The reason why many students fail to finish the passage is that they read every word carefully.</i>",
+  "a": "<p><b class=\"a\">S：The reason why many students fail to finish the passage ／ V：is ／ C：that they read every word carefully</b></p><p>動詞 is の直前までが主語のかたまり。訳：多くの学生が文章を最後まで読めない理由は、1語ずつ丁寧に読んでしまうことだ。</p>",
+  "to": "quiz-before-reading"
+ },
+ "before-reading.html:1": {
+  "q": "2つの that は、それぞれ何か。<br><i>I know <u>that</u> he is honest. ／ This is the book <u>that</u> I bought.</i>",
+  "a": "<p><b class=\"a\">前者：接続詞（名詞節） ／ 後者：関係代名詞</b></p><p>前者は that の後ろが完全（he is honest）。後者は bought の目的語が欠けている。</p>",
+  "to": "quiz-before-reading"
+ },
+ "before-reading.html:2": {
+  "q": "次の英文のあとに続く内容は、どちらの向きになるか。<br><i>Many people think it is easy to learn English. However, …</i>",
+  "a": "<p><b class=\"a\">「英語の学習は簡単だ」という考えに反する内容（筆者の主張）</b></p><p>However（逆接）以降が筆者の主張になりやすい。</p>",
+  "to": "quiz-before-reading"
+ },
+ "before-reading.html:3": {
+  "q": "It is difficult to answer this question quickly. の真主語を答えなさい。",
+  "a": "<p><b class=\"a\">to answer this question quickly</b></p><p>形式主語 It の中身は to 不定詞。訳：この質問にすばやく答えるのは難しい。</p>",
+  "to": "quiz-before-reading"
+ }
+}
