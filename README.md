@@ -3,65 +3,34 @@
 長文を解く前に「記号・文法・構文・論理」のルールを全部わかっておき、同時に「ここまでは不要」の線引きも示す静的Webサイト。
 対象は共通テスト〜MARCH・地方国公立。収益化は当面なし（無料公開）。
 
-## 構成（公開物はHTML/CSS/JSのみ。ビルドは手元でPython）
-- `index.html` トップ（3段階の線引き・学ぶ順・使い方）
-- `review.html` 復習（予定日が来た問題と、できなかった問題）
-- `guide.html` 使い方（手書きHTML。ボタン名や機能を変えたら、ここも直す）
-- `basics.html` 文の基本（**自動生成**。元データは `tools/basics_items.py` と `tools/reference.psv`。総合文法書と共通）
-- `reference/` 総合文法書（**自動生成**。攻略ノートの辞書という位置づけ。独自の項目は置かず、必ず攻略ノート側に元の項目を作る）
-- `tools/pos.psv` 総合文法書の例文の品詞（`英文|語ごとの品詞`）。`build_pos.py` が `reference/pos.js` を作る。例文を足したらここにも足す（ないとビルドエラー）
-- `tools/examples_ja.psv` 総合文法書で、表や注意書きから取った例文の訳（`英文|訳`）。`structures.psv` に位置 `t` の例文を足したら、ここにも足す（ないとビルドエラー）
-- `symbols.html` 記号の役割（手書きHTML）
-- `grammar.html` 文法リファレンス（手書きHTML）
-- `patterns.html` 構文ライブラリの入口（**自動生成**）
-- `p-order / p-modifier / p-clause / p-verbal / p-compare / p-negation / p-subjunctive / p-verbs .html` 構文8分野・130項目（**自動生成**。元データは `tools/content/*.py`）
-- `that.html` that の使い分け（手書きHTML。後ろの「穴」→前の語、の順で9つに分ける）
-- `before-reading.html` 長文の前に（手書きHTML）
-- `score-tips.html` 得点のコツ（手書きHTML）
-- `skip-list.html` ここまでは不要（手書き＋構文の不要項目を自動集計）
-- `toc.html` 全体の目次（**自動生成**。全項目へのリンクと、ページ別の完了数）
-- `progress.html` 記録（レベル・経験値・トロフィー・連続日数）
-- `privacy.html` プライバシーポリシー
-- `assets/book.js` 見開き表示。幅900px以上で本文を2段組にし、2ページずつめくる（攻略ノートと総合文法書で共通。全体目次 `toc.html` だけは構文マップがあるので対象外）
-- `assets/marks.js` 英文に付ける記号（節 < >、句 ( )、動詞の波線）。**自動生成**。元データは `tools/marks.txt`（書き方はファイルの先頭）。例文を足したら、節や句を含む要素をここに書く
-- `assets/style.css` `assets/app.js` 共通、`assets/manifest.js` 項目一覧（自動生成）、`assets/search-index.js` 検索インデックス（自動生成。初めて検索を開いたときに読み込む）
+## 構成
+公開しているのは `reference/`（総合文法書）・`map.html`（構文マップ）・`privacy.html`。以前の攻略ノートの URL（`p-*.html` など）は、総合文法書の同じ項目への転送ページ。
+- `reference/index.html` `main.js`（項目・索引）`study.js`（問題・復習・理解した・トップ・NEWS）`howto.js`（使い方）`practice.js`（文型判別）`style.css`
+- `reference/curriculum.json` `quiz.json` `pos.js`、`assets/marks.js`、`map.html`、転送ページは**自動生成**
+- `assets/book.js` 見開き表示。`assets/that.css` that の章の図。`assets/map.js` `assets/style.css` は構文マップとプライバシーポリシー用
 
-## ビルド（項目を追加・変更したら必ず実行）
+## 元データ（`tools/`）
+- `source/*.html` 項目の本文。`symbols / grammar / that / before-reading / score-tips / skip-list` は手書き。`basics` と `p-*` は自動生成
+- `basics_items.py` `reference.psv` 文の基本。`content/*.py` 構文8分野・131項目
+- `structures.psv` 例文の分解。`examples_ja.psv` 表や注意書きから取った例文の訳。`pos.psv` 語ごとの品詞。`marks.txt` 節・句の記号。`item_quiz.psv` 項目ごとの問題
+- 例文を足したら structures・pos（位置 `t` なら examples_ja も）に足す。抜けがあるとビルドが止まる
+- 構文マップの枝と葉は `build_all.py` の `MINDMAP`
+
+## ビルドとテスト
 ```
 python3 tools/build_all.py
+python3 -m http.server 8000
+node tools/test-reference.cjs   # 全項目の表示・品詞・訳・見開き
+node tools/test-study.cjs       # 問題・復習・記録・転送
 ```
-構文ページの生成、ナビの統一、不要リストの構文分の集計、`manifest.js`（レベル・トロフィー用の全項目一覧）の生成を行う。
-構文の項目を足すときは `tools/content/<分野>.py` に `i(...)` を1つ足す（`id` はサイト全体で重複させない）。
-手書きページ（symbols / grammar / before-reading / score-tips）に項目を足したときも、`build_all.py` を実行して `manifest.js` を更新する。
+- 改善したら `reference/study.js` の `NEWS` の先頭に1行足す
+- CSS・JS・JSON を変えたら、`reference/index.html` と `main.js` の `?v=` を上げる
 
-## 英語構文マップ（toc.html の目次の下）
-- 中心の「英文の構造」から、10本の枝（5つの部品：主語S・動詞V・目的語補語・修飾M・副詞節接続／5つの変化：比較・否定・仮定・語順強調・つなぐ論理）が放射状に広がるマインドマップ（SVG）。葉は主要な構文で、クリックで項目へ移動。完了した項目は取り消し線と緑の点になる
-- 枝をクリックすると、その枝だけが強調され、下に構文の一覧が出る。ズーム（＋／－／全体表示）あり。スマホでは横スクロールで見る
-- 枝と葉の定義は `tools/build_all.py` の `MINDMAP`（`leaves` が地図に出る項目、`more` は一覧にだけ出る項目。項目idで書く。存在しないidはビルドエラー）。`STEPS`（読む手順）、`CAT_HUE`（分野別カードの色）もある
-- マップの下に、例文の色分け（文の設計図）、読む手順、分野別（ページ別）の全構文がある
-
-## 検索・目次（app.js）
-- ヘッダーの「検索」ボタン（または `/` キー）で、全項目を横断検索。スペース区切りはAND検索。結果から、隠れている項目（完了済み・「不要」）にも移動できる（一時的に表示して強調する）
-- 各ページの先頭に、そのページの目次（完了した項目には取り消し線と ✓）。全体の目次は `toc.html`
-
-## ゲーム要素（app.js）
-- 「理解した」でチェックした項目は自動で隠れる（ボタンで表示に戻せる。チェック直後は6秒間「元に戻す」が出る）
-- 経験値：必須10・差がつく20・不要5・問題に初めて「できた」5。レベルは全項目の「必須＋差がつく＋ページ末の確認問題」の合計に対する割合で決まる（項目が増えても難しさは変わらない）
-- トロフィーは `app.js` の `TROPHIES` に定義。記録は localStorage（キーは `eiko:` で始まる）
-
-## 問題と復習（app.js）
-- 必須の項目には、項目の下に1問ずつ出す。元データは `tools/item_quiz.psv`（`項目id|問題|答え|理由`）。必須なのに問題がないとビルドエラー
-- 「できた／できなかった」を `eiko:rev` に記録し、1・3・7・14・30日後に `review.html` に出す。できなかった問題は翌日
-- ページ末の確認問題の記録キーは「ファイル名:順番」。途中に差しこむと記録がずれるので、追加は末尾にする
-- 記録ページで、記録をJSONファイルに書き出し・読み込みできる（読み込みは、今ある記録に足す）
-- `build_all.py` は `build_reference.py` も実行する
+## 記録
+localStorage の `eiko:done:<id>`（理解した）、`eiko:rev`（復習の予定）、`eiko:quiz`（できた問題）、`eiko:days`、`eiko:lastItem`。問題のキー（項目 id、`ページ名:順番`）は変えない。復習は 1・3・7・14・30日後。
 
 ## 項目の書き方
-`<article class="item" data-tier="must|core|skip" id="...">` を1項目とする。
-- `must`=必須 / `core`=差がつく / `skip`=ここまで不要
-- 「理解した」チェックの `data-id` はサイト全体で重複させない（localStorage のキーになる）
-- 通し番号(No.)はJSが各ページ内で自動付与する。項目の順序を変えると番号も変わる
-- 図解は `.parse` 内で `.S`(主語) `.V`(動詞) `.O`/`.C`(目的語・補語) `.M`(修飾) `.cl`(節の括弧) を使う
+`<article class="item" data-tier="must|core|skip" id="...">` を1項目とする。`id` と `data-id` はサイト全体で重複させない。必須の項目には `item_quiz.psv` の問題が要る。
 
 ## 制作方針
 - 定評ある英文解釈・構文・文法・長文の参考書に共通する「考え方」（技術を番号で整理／着眼点→図解→訳／前から読む／用法を表で／確認問題／設問別の手順）を取り入れる。
@@ -69,11 +38,3 @@ python3 tools/build_all.py
 - 「不要」の線引きは、共通テスト〜MARCH・地方国公立の一般的な傾向にもとづく目安。志望校の過去問3年分で2回以上出た項目は「必要」に格上げする。
 - 特定の生徒名・個人情報は載せない。
 
-## ローカル確認
-```
-cd ~/eigo-kouryaku && python3 -m http.server 8765
-# http://localhost:8765/
-```
-
-## 公開（未実施）
-GitHub Pages で独立公開する予定。リポジトリ作成・公開は本人の確認後に行う。

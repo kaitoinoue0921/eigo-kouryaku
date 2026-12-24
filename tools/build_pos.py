@@ -1,10 +1,10 @@
 """例文の品詞 reference/pos.js を作る。元データは tools/pos.psv（英文|語ごとの品詞）。
 分け方は学校文法。助＝助動詞（do / have / be が動詞を助ける場合、be to、used to も含む）、to＝不定詞の to、
 関代・関副＝関係代名詞・関係副詞（whatever などの複合関係詞も含む）、疑代・疑副＝疑問代名詞・疑問副詞。
-動名詞・分詞は動、形容詞になった分詞（tired など）は形。my / his などの所有格は代、名詞の前の this / some / no / 数は形。"""
+動名詞・分詞は動、形容詞になった分詞（tired など）は形。my / his などの所有格は代、名詞の前の this / some / no / 数は形。- は品詞のない記号（—）。"""
 import json,re
 from pathlib import Path
-TAGS=set('名 代 動 助 形 副 前 接 冠 to 関代 関副 疑代 疑副'.split())
+TAGS=set('- 名 代 動 助 形 副 前 接 冠 to 関代 関副 疑代 疑副'.split())
 pos={}
 for line in Path('tools/pos.psv').read_text().splitlines():
     s,t=line.split('|')

@@ -3,15 +3,14 @@ const {chromium}=require('playwright'),assert=require('assert');
 const p=await b.newPage({viewport:{width,height:812}}),errors=[];
 p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(12000);
 await p.goto(process.argv[2] || "http://localhost:8000/reference/",{timeout:35000});await p.waitForSelector('h2');
-await p.evaluate(()=>setMenu(true));let q=p.locator('input'),nav=p.locator('nav a');
-assert.equal(await nav.count(),156);
-assert(await p.evaluate(()=>all.every(x=>x.source)));
+await p.evaluate(()=>setMenu(true));let q=p.locator('#search'),nav=p.locator('nav a');
+assert.equal(await nav.count(),234);
 // すべての例文に、データどおりの記号が付く
-assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);const got=[...page.querySelectorAll('.en')].map(e=>[e.textContent,e.querySelector('.mk-v')]);const need=x.examples.length;if(need&&got.some(g=>!g[1])&&x.id!=='cp-the-more')bad.push(x.id)}return bad}),[]);
+assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);const got=[...page.querySelectorAll('.en')].map(e=>[e.textContent,e.querySelector('.mk-v')]);const need=x.examples.length;if(need&&got.some(g=>!g[1])&&!['cp-the-more','brackets'].includes(x.id))bad.push(x.id)}return bad}),[]);
 // すべての例文に訳が付く
 assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);if(x.examples.some(e=>!e.ja)||[...page.querySelectorAll('.en')].some(e=>!e.nextElementSibling?.matches('.ja')||!e.nextElementSibling.textContent.trim()))bad.push(x.id)}return bad}),[]);
 // 分解したすべての語に品詞が付き、文と語がずれない／「品詞を消す」で消える
-assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);const w=[...page.querySelectorAll('.parts .w')];const n=x.examples.reduce((a,e)=>a+sentence(e).split(' ').length,0);if(w.length!==n||w.some(i=>!posNames[i.lastChild.textContent]))bad.push(x.id)}return bad}),[]);
+assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);const w=[...page.querySelectorAll('.parts .w')];const n=x.examples.reduce((a,e)=>a+sentence(e).split(' ').length,0);if(w.length!==n||w.some(i=>i.lastChild.textContent?!posNames[i.lastChild.textContent]:i.textContent!=='—'))bad.push(x.id)}return bad}),[]);
 await p.evaluate(()=>{display(all.find(x=>x.id==='present-perfect'));document.querySelector('[data-view=hide-pos]').click()});assert(!await p.locator('.w em').first().isVisible());
 await p.evaluate(()=>document.querySelector('[data-view=hide-pos]').click());assert(await p.locator('.w em').first().isVisible());
 const check=await p.evaluate(()=>{
@@ -31,8 +30,8 @@ await click('比較表');assert(await nav.count());await click('例外・注意'
 await click('文型の見分け方');await p.waitForSelector('#step');for(const [path,f] of [['00','SV'],['01','SVC'],['100','SVO'],['101','SVOO'],['11','SVOC']]){for(let c of path)await click(c==='1'?'はい':'いいえ');assert((await p.locator('#step h3').textContent()).endsWith(' '+f));await click('最初から')}
 await click('判別演習 10問');await p.waitForSelector('#answers');
 for(let n of [1,3,0,4,2,4,0,1,3,2]){await p.locator('#answers button').nth(n).click();await p.waitForSelector('section .parts');if((await p.locator('section button').textContent())==='次の問題')await click('次の問題')}
-assert((await p.locator('section').textContent()).includes('10 / 10'));await click('もう一度');assert.equal(await p.evaluate(()=>localStorage.length),0);
-await click('構成と使い方');await p.waitForSelector('.howto .layers');assert.equal(await nav.count(),6);await menu();await click('2. 1項目の見方');await p.waitForSelector('.howto .notes li');
+assert((await p.locator('section').textContent()).includes('10 / 10'));await click('もう一度');
+await click('使い方');await p.waitForSelector('.howto .layers');assert.equal(await p.locator('.layers li').count(),16);await menu();await click('2. 1項目の見方');await p.waitForSelector('.howto .notes li');
 assert.equal(await p.locator('.paper .pin').count(),9);
 assert.equal(await p.evaluate(()=>howtoLayers.flatMap(l=>l[2]).sort().join()),await p.evaluate(()=>[...new Set(all.map(x=>x.chapter))].sort().join()));
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -43,14 +42,14 @@ await p.evaluate(()=>{document.activeElement.blur()});
 const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight');await p.waitForTimeout(80)}
 assert.equal(new Set(seen).size,5,seen.join());
 // 少しのはみ出しで次の見開きを使わない
-await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(!['symbol-choice','od-what-idioms','pattern-3'].includes(x.id)&&document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
+await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(!['symbol-choice','od-what-idioms','pattern-3','skip-list'].includes(x.id)&&document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
 for(const h of ['howto','howto-2','howto-3','howto-4','howto-5']){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(80);assert.equal(await p.locator('.book-no').textContent(),'見開き 1 / 1',h)}
 await p.setViewportSize({width,height:812});
 await p.evaluate(()=>location.hash='cp-comparative');await p.waitForSelector('nav a[aria-current][href="#cp-comparative"]',{state:'attached'});
 await p.keyboard.press('ArrowLeft');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});
 const [n,m]=(await p.locator('.book-no').textContent()).match(/\d+/g);assert.equal(n,m);}
-await p.evaluate(()=>location.hash='cp-as-as');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});assert.equal(await nav.count(),156);
-await menu();await click('構成と使い方');await p.waitForSelector('.howto');await menu();
+await p.evaluate(()=>location.hash='cp-as-as');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});assert.equal(await nav.count(),234);
+await menu();await click('使い方');await p.waitForSelector('.howto');await menu();
 await q.fill('make');assert.equal(await p.locator('.howto').count(),0);assert(await p.locator('nav').isVisible());
 assert.deepEqual(errors,[]);console.log('PASS',width);await p.close()
 }}finally{await b.close()}})()

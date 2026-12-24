@@ -9,15 +9,13 @@
 import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SRC = ROOT / "tools" / "source"  # 項目の元データ（公開ページではない）
 sys.path.insert(0, str(ROOT / "tools"))
 from content import order, modifier, clause, verbal, compare, negation, subj, verbs  # noqa: E402
 
 PATTERN_PAGES = [order, modifier, clause, verbal, compare, negation, subj, verbs]
 TIER_LABEL = {"must": "必須", "core": "差がつく", "skip": "ここまで不要"}
 
-NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法"),
-       ("patterns.html", "構文"), ("that.html", "that"), ("before-reading.html", "長文の前に"),
-       ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("review.html", "復習"), ("progress.html", "記録"), ("reference/", "総合文法書")]
 
 HEAD = """<!doctype html>
 <html lang="ja">
@@ -60,7 +58,7 @@ TOOLBAR = """  <div class="toolbar"><div class="wrap"><div class="filter" role="
 
 def write_generated(fname, text):
     """生成ページを書き出す。既存ページの <!-- seo-boost --> 〜 </head>（検索・共有用の設定）は引き継ぐ。"""
-    p = ROOT / fname
+    p = SRC / fname
     if p.exists() and "<!-- seo-boost -->" not in text:
         m = re.search(r"<!-- seo-boost -->.*?(?=</head>)", p.read_text(encoding="utf-8"), re.S)
         if m:
@@ -149,7 +147,7 @@ def build_basics():
     where = {}
     for fname, _ in item_pages():
         if fname != "basics.html":
-            for m in ITEM_RE.finditer((ROOT / fname).read_text(encoding="utf-8")):
+            for m in ITEM_RE.finditer((SRC / fname).read_text(encoding="utf-8")):
                 where[m.group(2)] = fname
     parts = [HEAD.format(title="文の基本", desc="第1〜第5文型の見分け方と、品詞・冠詞・時制・前置詞の基本。例文を主語・動詞・目的語・補語に分けて示す。"),
              "  <h1>文の基本</h1>",
@@ -170,83 +168,11 @@ def build_basics():
     write_generated("basics.html", "\n".join(parts))
 
 
-def build_hub():
-    cards, total, tiers = [], 0, {"must": 0, "core": 0, "skip": 0}
-    for m in PATTERN_PAGES:
-        P = m.PAGE
-        c = {"must": 0, "core": 0, "skip": 0}
-        for _, items in P["sections"]:
-            for it in items:
-                c[it["tier"]] += 1
-        n = sum(c.values())
-        total += n
-        for k in c:
-            tiers[k] += c[k]
-        cards.append(
-            '    <a class="card pcard" href="%s" data-page="%s"><b>%s　%s</b><span>%s</span>'
-            '<span class="pcard-meta">%d項目（必須 %d ／ 差がつく %d ／ 不要 %d）</span>'
-            '<span class="pcard-prog"></span></a>' % (P["file"], P["file"], P["icon"], P["name"], P["summary"], n, c["must"], c["core"], c["skip"]))
-    parts = [HEAD.format(title="構文ライブラリ", desc="受験英語の頻出構文を8分野・約%d項目に整理。着眼点・図解・訳、必須・差がつく・不要の3段階、確認問題つき。" % total),
-             "  <h1>構文ライブラリ</h1>",
-             '  <p class="lead">受験で出る構文を、<b>8分野・%d項目</b>に整理した。1項目は「着眼点 → 例文と訳 → ポイント」の順。</p>' % total,
-             '  <p class="note">全体像は、<a href="toc.html#map">英語構文マップ</a>（文の設計図・分野別の全構文）で見わたせます。</p>',
-             "  <h2>分野を選ぶ</h2>",
-             '  <div class="cards">', "\n".join(cards), "  </div>",
-             "  <h2>網羅の範囲について</h2>",
-             '  <ul>',
-             "    <li>対象は共通テスト〜MARCH・地方国公立で問われる、<b>標準的な構文</b>。難関大の細かい構文は、「不要」または「差がつく」に分けてある。</li>",
-             "    <li>出題される英文は無数にあり、<b>1つ残らず載せることはできない</b>。載せているのは、「出会う頻度が高く、読み方の型として使える」ものを選んだ一覧。</li>",
-             "    <li>過去問で見つけた構文がこの一覧にないときは、<b>近い型の項目に当てはめて読める</b>か確認する。当てはまらなければ、追加の候補にする。</li>",
-             "  </ul>",
-             "  <h2>図解の読み方</h2>",
-             '  <div class="legend"><span class="S">主語（S）</span><span class="V">動詞（V）</span><span class="O">目的語・補語（O・C）</span><span>[ ] 節</span><span>( ) 修飾</span></div>',
-             '  <p class="note">本文では、下線で構造を示す。ノートに書くときも、同じ記法で統一すると、あとで見直しやすい。</p>',
-             "  <footer>\n    <p>まず「必須」だけを表示して、各分野を一通り読み、そのあと「差がつく」に進むのがおすすめ。</p>\n  </footer>",
-             FOOT]
-    write_generated("patterns.html", "\n".join(parts))
-    return total, tiers
 
-
-def sync_nav():
-    def nav(cur, cat=False):
-        lines = ['  <nav class="nav">']
-        for f, n in NAV:
-            a = ' aria-current="page"' if f == cur else ""
-            lines.append('    <a href="%s"%s>%s</a>' % (f, a, n))
-        lines.append("  </nav>")
-        return "\n".join(lines)
-    targets = [f for f, _ in NAV if f.endswith(".html")] + ["privacy.html"] + [m.PAGE["file"] for m in PATTERN_PAGES] + ["before-reading.html"]
-    for f in dict.fromkeys(targets):
-        p = ROOT / f
-        t = p.read_text(encoding="utf-8")
-        cur = "patterns.html" if f.startswith("p-") else f
-        t = re.sub(r'  <nav class="nav">.*?  </nav>', nav(cur), t, count=1, flags=re.S)
-        for s in ("manifest.js", "app.js"):
-            pass
-        if "assets/manifest.js" not in t:
-            t = t.replace("</body>", '<script src="assets/manifest.js"></script>\n<script src="assets/marks.js?v=1"></script>\n<script src="assets/book.js?v=3"></script>\n<script src="assets/app.js?v=3"></script>\n</body>')
-        if 'href="privacy.html"' not in t and "</footer>" in t:
-            t = t.replace("</footer>", '  <p class="note"><a href="privacy.html">プライバシーポリシー</a></p>\n  </footer>', 1)
-        p.write_text(t, encoding="utf-8")
-
-
-def inject_ads():
-    """全ページの <head> に AdSense スクリプトを入れる（既存サイトと同じ方式）。"""
-    snippet = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1744436882685241"\n'
-               '     crossorigin="anonymous"></script>\n')
-    n = 0
-    for p in sorted(ROOT.glob("*.html")):
-        t = p.read_text(encoding="utf-8")
-        if "adsbygoogle" in t:
-            continue
-        t = t.replace("<head>\n", "<head>\n" + snippet, 1)
-        p.write_text(t, encoding="utf-8")
-        n += 1
-    return n
 
 
 def build_skip_section():
-    p = ROOT / "skip-list.html"
+    p = SRC / "skip-list.html"
     t = p.read_text(encoding="utf-8")
     rows = []
     for m in PATTERN_PAGES:
@@ -272,7 +198,7 @@ def build_manifest():
             [("that.html", "that の使い分け"), ("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
     items, info, ids = [], {}, set()
     for fname, label in pages:
-        html = (ROOT / fname).read_text(encoding="utf-8")
+        html = (SRC / fname).read_text(encoding="utf-8")
         info[fname] = {"name": label, "quizzes": len(re.findall(r'<details class="q"', html))}
         for m in re.finditer(r'<article class="item" data-tier="(must|core|skip)" id="([^"]+)">(.*?)</article>', html, re.S):
             tier, _id, body = m.groups()
@@ -298,14 +224,13 @@ def build_manifest():
     if lack:
         raise SystemExit("必須の項目に問題がありません: %s" % lack)
     for fname, _ in pages:
-        html = (ROOT / fname).read_text(encoding="utf-8")
+        html = (SRC / fname).read_text(encoding="utf-8")
         found = re.findall(r'<details class="q"><summary>(.*?)</summary>\s*<div class="ans">(.*?)</div></details>', html, re.S)
         if len(found) != info[fname]["quizzes"]:
             raise SystemExit("%s: 確認問題の形式が不正です" % fname)
         for n, (q, a) in enumerate(found):
             quiz["%s:%d" % (fname, n)] = {"p": fname, "q": q, "a": a}
-    out = "window.EIKO_ITEMS=%s;\nwindow.EIKO_PAGES=%s;\nwindow.EIKO_QUIZ=%s;\n" % tuple(json.dumps(x, ensure_ascii=False) for x in (items, info, quiz))
-    (ROOT / "assets" / "manifest.js").write_text(out, encoding="utf-8")
+    (SRC / "manifest.json").write_text(json.dumps({"items": items, "pages": info, "quiz": quiz}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     by = {}
     for i in items:
         by[i["tier"]] = by.get(i["tier"], 0) + 1
@@ -330,32 +255,6 @@ def item_pages():
 
 ITEM_RE = re.compile(r'<article class="item" data-tier="(must|core|skip)" id="([^"]+)">(.*?)</article>', re.S)
 
-
-def build_search():
-    docs = []
-    for fname, label in item_pages():
-        html = (ROOT / fname).read_text(encoding="utf-8")
-        for m in ITEM_RE.finditer(html):
-            tier, _id, body = m.groups()
-            title = _plain(re.search(r"<h3>(.*?)</h3>", body, re.S).group(1))
-            text = _plain(body.replace("理解した", ""))
-            docs.append({"id": _id, "p": fname, "pn": label, "t": tier, "ti": title, "x": text})
-    # 総合文法書の、動詞別の例文
-    ref = json.loads((ROOT / "reference" / "curriculum.json").read_text(encoding="utf-8"))
-    for v in sorted({v for r in ref for e in r["examples"] for v in e["verbs"]}):
-        docs.append({"id": "verb-" + v, "p": "reference/", "pn": "総合文法書", "t": "", "ti": v + "（動詞別の例文）", "x": "動詞 " + v + " がとる文型と例文"})
-    # 分野・ページ単位の検索対象
-    for m in PATTERN_PAGES:
-        P = m.PAGE
-        docs.append({"id": "", "p": P["file"], "pn": "構文ライブラリ", "t": "", "ti": P["name"] + "（分野）", "x": P["summary"] + " " + P["lead"]})
-    guide = (ROOT / "guide.html").read_text(encoding="utf-8")
-    docs.append({"id": "", "p": "guide.html", "pn": "使い方", "t": "", "ti": "このサイトの使い方", "x": _plain(re.search(r"<main.*?</main>", guide, re.S).group(0))})
-    skip = (ROOT / "skip-list.html").read_text(encoding="utf-8")
-    main = re.search(r"<main.*?</main>", skip, re.S)
-    docs.append({"id": "", "p": "skip-list.html", "pn": "不要リスト", "t": "", "ti": "ここまでは不要（一覧）", "x": _plain(main.group(0))[:6000] if main else ""})
-    out = "window.EIKO_SEARCH=" + json.dumps(docs, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    (ROOT / "assets" / "search-index.js").write_text(out, encoding="utf-8")
-    return len(docs), len(out.encode("utf-8"))
 
 
 # ---------------- 英語構文マップ ----------------
@@ -498,7 +397,7 @@ def build_mindmap_svg(idx):
 def build_map_html():
     idx = {}
     for fname, label in item_pages():
-        html = (ROOT / fname).read_text(encoding="utf-8")
+        html = (SRC / fname).read_text(encoding="utf-8")
         for m in ITEM_RE.finditer(html):
             tier, _id, body = m.groups()
             idx[_id] = {"p": fname, "pn": label, "t": tier, "ti": _plain(re.search(r"<h3>(.*?)</h3>", body, re.S).group(1))}
@@ -559,70 +458,57 @@ def build_map_html():
     return "\n".join(out)
 
 
-def build_toc_page():
-    TL = {"must": "必須", "core": "差がつく", "skip": "不要"}
-    sec = []
-    for fname, label in item_pages():
-        html = (ROOT / fname).read_text(encoding="utf-8")
-        summ = ""
-        for m in PATTERN_PAGES:
-            if m.PAGE["file"] == fname:
-                summ = m.PAGE["summary"]
-        parts, n, ol_open = [], 0, False
-        for m in re.finditer(r'<h2[^>]*>(.*?)</h2>|<article class="item" data-tier="(must|core|skip)" id="([^"]+)">\s*<header>.*?<h3>(.*?)</h3>', html, re.S):
-            if m.group(1) is not None:
-                h = _plain(m.group(1))
-                if h == "確認問題" or "図解の読み方" in h:
-                    continue
-                if ol_open:
-                    parts.append("      </ol>")
-                parts.append('      <p class="toc-h">%s</p>\n      <ol>' % h)
-                ol_open = True
-            else:
-                if not ol_open:
-                    parts.append("      <ol>")
-                    ol_open = True
-                n += 1
-                tier, _id, title = m.group(2), m.group(3), _plain(m.group(4))
-                parts.append('        <li data-id="%s" data-tier="%s"><a href="%s#%s"><span class="tier tier-%s">%s</span><span class="no">No.%02d</span> %s</a></li>' % (_id, tier, fname, _id, tier, TL[tier], n, title))
-        if ol_open:
-            parts.append("      </ol>")
-        sec.append('    <details class="tocp" data-page="%s">\n      <summary><span class="tp-name">%s</span><span class="count"></span></summary>\n      <p class="note"><a href="%s">%sのページを開く →</a>%s</p>\n%s\n    </details>' % (
-            fname, label, fname, label, ("　" + summ) if summ else "", "\n".join(parts)))
-    others = ('    <section class="tocp-other">\n      <h2>そのほか</h2>\n      <ul>\n'
-              '        <li><a href="guide.html">このサイトの使い方</a></li>\n'
-              '        <li><a href="patterns.html">構文ライブラリ（8分野の入口）</a></li>\n'
-              '        <li><a href="skip-list.html">ここまでは不要（一覧）</a></li>\n'
-              '        <li><a href="review.html">復習（今日やる問題）</a></li>\n'
-              '        <li><a href="progress.html">記録（レベル・トロフィー）</a></li>\n'
-              '        <li><a href="privacy.html">プライバシーポリシー</a></li>\n      </ul>\n    </section>')
-    page = [HEAD.format(title="目次", desc="受験英語 完全攻略ノートの全項目の目次。ページごとの項目一覧から、読みたい項目にすぐ移動できる。"),
-            "  <h1>目次</h1>",
-            '  <p><a href="reference/">総合文法書 → 単元目次・比較表・例外を検索</a></p>',
-            '  <p class="lead">全ページの項目の一覧。読みたい項目をクリックすると、その項目に移動する。<b>キーワードで探すときは、右上の「検索」</b>（または <kbd>/</kbd> キー）を使う。</p>',
-            '  <p class="note">↓ 目次の下に、<a href="#map">英語構文マップ</a>（文の設計図・分野別の全構文）があります。</p>',
-            '  <p class="toc-ctl"><button type="button" id="toc-all" class="hd">すべて開く</button></p>',
-            "  <div class=\"tocs\">", "\n".join(sec), others, "  </div>",
-            build_map_html(),
-            "  <footer>\n    <p><a href=\"index.html\">← トップへ戻る</a></p>\n  </footer>", FOOT]
-    write_generated("toc.html", "\n".join(page))
+
+def build_map_page():
+    """英語構文マップ（map.html）。項目へのリンクは総合文法書へ向ける。"""
+    head = HEAD.format(title="英語構文マップ", desc="受験英語の構文を1枚の図で見わたす。枝をクリックすると、その分野の構文が一覧で出る。")
+    head = head.replace('<nav class="nav">\n', '<nav class="nav">\n    <a href="reference/">総合文法書</a>\n    <a href="reference/#review">復習</a>\n')
+    head = head.replace('href="index.html">受験英語 完全攻略ノート', 'href="reference/">総合文法書')
+    body = re.sub(r'href="[\w-]+\.html#', 'href="reference/#', build_map_html())
+    body = body.replace("reference/#that-usage", "reference/#th-flow")
+    ids = {i["a"]: i["id"] for i in json.loads((SRC / "manifest.json").read_text(encoding="utf-8"))["items"]}
+    foot = '</main>\n<script>window.MAP_DONE=' + json.dumps(ids) + '</script>\n<script src="assets/map.js"></script>\n</body>\n</html>\n'
+    (ROOT / "map.html").write_text(head + body + '\n  <footer><p><a href="reference/">← 総合文法書へ</a>　<a href="privacy.html">プライバシーポリシー</a></p></footer>\n' + foot, encoding="utf-8")
+
+
+STUB = """<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>総合文法書｜受験英語 完全攻略ノート</title>
+<link rel="canonical" href="https://kaitoinoue0921.github.io/eigo-kouryaku/reference/">
+<!-- 自動生成：tools/build_all.py。総合文法書の同じ項目へ転送する -->
+<script>(function(){var h=location.hash.slice(1),m=%s;location.replace(m['*']||(h&&m[h])||'reference/#'+(h&&%s?h:'%s'))})()</script>
+<noscript><meta http-equiv="refresh" content="0;url=reference/#%s"></noscript></head>
+<body><p><a href="reference/#%s">総合文法書へ移動します</a></p></body></html>
+"""
+
+
+def build_redirects():
+    """以前の攻略ノートの URL を、総合文法書の同じ項目へ転送する。"""
+    n = 0
+    def stub(fname, to, special=None, keep=False):
+        (ROOT / fname).write_text(STUB % (json.dumps(special or {}), "true" if keep else "false", to, to, to), encoding="utf-8")
+    man = json.loads((SRC / "manifest.json").read_text(encoding="utf-8"))
+    for fname, _ in item_pages():
+        first = next(i["a"] for i in man["items"] if i["page"] == fname)
+        sp = {"that-usage": "reference/#th-flow"}
+        if man["pages"][fname]["quizzes"]:
+            sp["quiz"] = "reference/#quiz-" + fname[:-5]
+        stub(fname, "th-flow" if fname == "that.html" else first, sp, True)
+        n += 1
+    for fname, to in [("index.html", "home"), ("patterns.html", "home"), ("guide.html", "howto"), ("skip-list.html", "skip-list"), ("review.html", "review"), ("progress.html", "review")]:
+        stub(fname, to); n += 1
+    stub("toc.html", "home", {"map": "map.html"}); n += 1
+    return n
 
 
 if __name__ == "__main__":
     counts = [build_category(i) for i in range(len(PATTERN_PAGES))]
     build_basics()
-    total, tiers = build_hub()
-    build_toc_page()
-    sync_nav()
-    ads_added = inject_ads()
     skip_rows = build_skip_section()
     n, by, q = build_manifest()
-    subprocess.run([sys.executable, str(ROOT / "tools" / "build_reference.py")], cwd=ROOT, check=True)
-    subprocess.run([sys.executable, str(ROOT / "tools" / "build_marks.py")], cwd=ROOT, check=True)
-    subprocess.run([sys.executable, str(ROOT / "tools" / "build_pos.py")], cwd=ROOT, check=True)
-    sdocs, ssize = build_search()
-    print("構文ページ:", counts, "合計", total, tiers)
-    print("不要リストに集計した構文の不要項目:", skip_rows)
+    for name in ("build_reference.py", "build_marks.py", "build_pos.py"):
+        subprocess.run([sys.executable, str(ROOT / "tools" / name)], cwd=ROOT, check=True)
+    build_map_page()
+    print("構文:", counts, "合計", sum(counts), "　不要リストへの集計:", skip_rows)
     print("全項目:", n, by, "確認問題:", q)
-    print("検索インデックス:", sdocs, "件", ssize // 1024, "KB")
-    print("広告スクリプトを追加したページ:", ads_added)
+    print("転送ページ:", build_redirects())

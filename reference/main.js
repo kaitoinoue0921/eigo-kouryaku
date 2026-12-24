@@ -10,7 +10,7 @@ const posNames={名:'名詞',代:'代名詞',動:'動詞',助:'助動詞',形:'�
 // 品詞（pos.js）は文全体で引き、語の順に配る
 const splitView=parts=>{
   const tags=(window.POS?.[parts.map(p=>p.slice(2)).join(' ')]||'').split(' ');let k=0;
-  const words=s=>tags[0]?s.split(' ').map(w=>{const t=tags[k++];return '<i class="w">'+escapeText(w)+'<em title="'+posNames[t]+'">'+t+'</em></i>'}).join(' '):escapeText(s);
+  const words=s=>tags[0]?s.split(' ').map(w=>{const t=tags[k++];return '<i class="w">'+escapeText(w)+(t==='-'?'<em></em>':'<em title="'+posNames[t]+'">'+t+'</em>')+'</i>'}).join(' '):escapeText(s);
   return '<div class="parts">'+parts.map(p=>'<span class="r'+p[0]+'"><b>'+p[0]+' '+roles[p[0]]+'</b>'+words(p.slice(2))+'</span>').join('')+'</div>';
 };
 const sentence=e=>e.parts.map(p=>p.slice(2)).join(' ');
@@ -23,13 +23,14 @@ function display(item){
   if(!item){page.textContent='該当する項目がありません。検索語を減らすか、別の索引を選んでください。';return}
   document.title=item.title+'｜総合文法書';
   const i=hits.indexOf(item);
-  page.innerHTML=(mode===1||mode===2?'<a href="#'+(mode===1?'form-':'verb-')+encodeURIComponent(choice)+'">← '+choice+' の例文一覧</a><br>':'')+'<small>'+item.chapter+'　/　'+item.group+'</small><h2>'+item.title+'</h2>'+item.body+
+  page.innerHTML=(mode===1||mode===2?'<a href="#'+(mode===1?'form-':'verb-')+encodeURIComponent(choice)+'">← '+choice+' の例文一覧</a><br>':'')+'<small>'+item.chapter+'　/　'+item.group+'</small>'+tierChip(item.tier)+'<h2>'+item.title+'</h2>'+item.body+
     '<footer>'+(i>0?'<a rel="prev" href="#'+hits[i-1].id+'">← 前の項目</a>':'')+
-    (item.source?'<a href="../'+item.source+'">'+(item.quiz?'この項目の問題を解く →':'攻略ノートで開く →')+'</a>':'')+
     (i+1<hits.length?'<a rel="next" href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
   const examples=item.examples;
   if(item.form)page.querySelector('.parts').outerHTML=splitView(examples[0].parts);
   markAll(page,item.id);
+  // 「穴」は節の中に入れる
+  page.querySelectorAll('.en .hole').forEach(h=>{let p=h.previousSibling;if(p&&p.nodeType===3&&!p.data.trim())p=p.previousSibling;if(p?.classList?.contains('mk-c'))p.before(h)});
   const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
   for(const v of new Set(examples.flatMap(e=>e.verbs)))shortcuts.push('<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>');
   page.querySelector('h2').insertAdjacentHTML('afterend','<div class="tags">'+shortcuts.join('')+'</div>');
@@ -41,6 +42,7 @@ function display(item){
   if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(e=>'<p class="en">'+escapeText(sentence(e))+'</p><p class="ja">'+escapeText(e.ja)+'</p>'+breakdown(e)).join(''));
   if(extra.length)[...page.querySelectorAll('.en')].slice(-extra.length).forEach((el,i)=>markSentence(el,extra[i].spec));
   if(examples.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<p class="caption">主節を基準に、助動詞を含む動詞句を V と表示。形式主語・目的語とその内容には同じ記号を使います。X は接続語や省略表現などです。</p>');
+  mountStudy(item);
   tree.querySelectorAll('a').forEach(a=>{
     if(a.hash==='#'+item.id){a.setAttribute('aria-current','page');const d=a.closest('details');if(d)d.open=true}
     else a.removeAttribute('aria-current')
@@ -76,7 +78,7 @@ function filter(selected){
   const words=verbs.some(v=>norm(v)===full)||forms.some(f=>norm(f)===full)?[full]:query.value.trim().split(/\s+/).filter(Boolean).map(norm);
   matched.clear();
   hits=all.filter(x=>{
-    if(mode===3&&!x.table||mode===4&&!x.warn)return false;
+    if(mode===3&&!x.table||mode===4&&!x.warn||mode===5&&x.tier!=='must')return false;
     let examples=x.examples;
     if(mode===1)examples=examples.filter(e=>e.form===choice);
     if(mode===2)examples=examples.filter(e=>e.verbs.includes(choice));
@@ -90,7 +92,6 @@ function filter(selected){
     matched.set(x,examples);return true;
   });
   tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
-  document.querySelector('#whole').href='../toc.html'+(query.value.trim()?'?q='+encodeURIComponent(query.value.trim()):'');
   count.textContent=hits.length+' / '+all.length+' 項目';
   tree.replaceChildren();
   const branches=new Map();
@@ -105,7 +106,7 @@ function filter(selected){
     if(mode!==2&&d.dataset.group!==x.group){
       d.dataset.group=x.group;let h=document.createElement('b');h.textContent=x.group;d.append(h)
     }
-    let a=document.createElement('a');a.href='#'+x.id;a.textContent=x.title;d.append(a)
+    let a=document.createElement('a');a.href='#'+x.id;a.innerHTML=x.title;a.className=isDone(x)?'done':'';d.append(a)
   }
   if(!selected&&hits.length&&(mode===1||mode===2))overview();
   else display(selected||hits[0]);
@@ -120,10 +121,12 @@ function setMode(n,value){
   }
   query.value='';filter();
 }
+const unmark=()=>tree.querySelectorAll('[aria-current]').forEach(a=>a.removeAttribute('aria-current'));
 function route(){
   let key;
   try{key=decodeURIComponent(location.hash.slice(1))}catch{key=''}
-  if(/^howto(-\d)?$/.test(key)){setMode(0);howto((+key.slice(6)||1)-1)}
+  if(!key||key==='home'||key==='review'){setMode(0);unmark();key==='review'?review():home()}
+  else if(/^howto(-\d)?$/.test(key)){setMode(0);howto((+key.slice(6)||1)-1)}
   else if(key==='guide'||key==='quiz'){
     setMode(0);document.title=(key==='guide'?'文型判別':'判別演習')+'｜総合文法書';
     key==='guide'?guide():practice();
@@ -131,9 +134,9 @@ function route(){
   else if(key.startsWith('form-')&&[...forms,'特殊'].includes(key.slice(5)))setMode(1,key.slice(5));
   else{
     const item=all.find(x=>x.id===key);
-    if(!item){setMode(0);return}
+    if(!item){setMode(0);unmark();home();return}
     if(!hits.includes(item)){setMode(0)}
-    display(item)
+    display(item);store.set('eiko:lastItem',item.id)
   }
   page.focus({preventScroll:true});page.scrollIntoView({block:'start'});
 }
@@ -148,7 +151,8 @@ document.querySelector('.tools').append(jaButton(),markButton(),posButton());
 const book=makeBook(document.querySelector('#view'),page,extra);
 tree.addEventListener('click',e=>{if(e.target.hash&&innerWidth<1500)setMenu(false)});
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
-fetch('curriculum.json?v=7').then(r=>r.json()).then(data=>{
+Promise.all(['curriculum.json?v=9','quiz.json?v=1'].map(u=>fetch(u).then(r=>r.json()))).then(([data,quiz])=>{
+  QUIZ=quiz;
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
     return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id,...x.examples.map(sentence)].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
@@ -175,5 +179,5 @@ fetch('curriculum.json?v=7').then(r=>r.json()).then(data=>{
   picker.onchange=()=>{clearHash();setMode(mode,picker.value)};
   window.addEventListener('hashchange',route);
   document.addEventListener('click',e=>{if(e.target.hash&&e.target.hash===location.hash)route()});
-  route()
-}).catch(()=>page.innerHTML='読み込めませんでした。<a href="../toc.html">教材一覧へ</a>');
+  paintDue();route()
+}).catch(e=>{console.error(e);page.textContent='読み込めませんでした。ページを再読み込みしてください。'});

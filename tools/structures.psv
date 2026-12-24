@@ -373,3 +373,68 @@ ng-question|t|like|SVO|S:You|V:like|O:tea,|X:don't you?
 symbol-choice|0|buy|SVO|S:She|V:bought|O:three things: milk, eggs, and bread.
 symbol-choice|1|like|SVO|S:Some people|V:like|O:coffee;|S:others|V:prefer|O:tea.
 symbol-choice|2|suffer|SV|S:He|V:suffers|M:from insomnia*.
+th-pointer|0|be|SVC|S:That|V:is|C:a good idea.
+th-pointer|1|know|SVO|S:I|V:know|O:that man.
+th-pointer|2|be|SVC|S:The population of Tokyo|V:is|C:larger than that of Osaka.
+th-relative|0|be|SVC|S:This|V:is|C:the book that I bought.
+th-relative|1|be|SVC|S:The man that lives next door|V:is|C:a doctor.
+th-noun|t|think|SVO|S:I|V:think|O:that he is right.
+th-noun|t|be|SVC|S:The problem|V:is|C:that we have no time.
+th-noun|t|be|SVC|S:That he is honest|V:is|C:clear.
+th-noun|t|be|SVC|S:It|V:is|C:clear|S:that he is honest.
+th-apposition|0|know|SVO|S:I|V:know|O:the fact that he left.
+th-apposition|1|be|SV|M:There|V:is|S:a possibility that it will rain.
+th-so|0|be|SVC|S:He|V:was|C:so tired|M:that he fell asleep.
+th-so|1|be|SVC|S:It|V:was|C:such a good book|M:that I read it twice.
+th-so|2|speak|SV|V:Speak|M:slowly|M:so that everyone can understand.
+th-cleft|0|be|特殊|S:It|V:was|C:Tom|X:that broke the window.
+th-cleft|1|be|特殊|S:It|V:was|M:yesterday|X:that Tom broke the window.
+th-adj|0|be|SVC|S:I|V:am|C:glad|M:that you came.
+th-adj|1|be|SVC|S:I|V:am|C:sure|M:that he will win.
+th-way|0|like|SVO|S:I|V:like|O:the way that she talks.
+th-way|1|remember|SVO|S:I|V:remember|O:the day that we met.
+th-set|t|vote|SV|M:Now that you are eighteen,|S:you|V:can vote.
+th-set|t|differ|SV|S:Humans|V:differ|M:from animals|M:in that they use language.
+th-set|t|be|SVC|S:It|V:was|C:perfect|M:except that it rained.
+th-set|t|read|SV|M:Given that he is ten,|S:he|V:reads|M:well.
+th-other|0|be|SVC|S:This|V:is|C:the town which I visited.
+th-other|1|be|SVC|S:This|V:is|C:the town where I was born.
+th-relative|2|be|SVC|S:She|V:is|C:the only person that can solve this problem.
+th-apposition|2|surprise|SVO|S:The news that he won|V:surprised|O:us.
+th-cleft|2|be|特殊|S:It|V:was|C:this book|X:that changed my life.
+th-adj|2|be|SVC|S:I|V:am|C:afraid|M:that it will rain.
+th-way|2|be|SVC|S:That|V:was|C:the first time that I saw snow.
+comma-list|0|open|特殊|S:He|V:opened|O:the door,|V:looked|M:around,|X:and|V:stepped|M:inside.
+comma-end|0|find|SVO|M:If you read the question first,|S:you|V:can find|O:the answer|M:faster.
+comma-insert|0|be|SVC|S:The plan,|M:as far as I know,|V:is|M:still|C:secret.
+comma-apposition|0|write|SVO|S:My teacher, Mr. Sato,|V:wrote|O:this book.
+comma-which|0|pass|SVO|S:He|V:passed|O:the exam,|M:which surprised everyone.
+comma-participle|0|find|SVO|M:Opening the door,|S:he|V:found|O:a letter|M:on the floor.
+comma-for|0|be|SVC|S:She|V:was|C:tired,|M:for she had studied all night.
+semicolon|0|build|SVO|S:Reading|V:builds|O:vocabulary;
+semicolon|0|make|SVOC|S:writing|V:makes|O:it|C:stick.
+semicolon|1|be|SVC|S:He|V:was|C:late;
+semicolon|1|stop|SV|S:the train|V:had stopped.
+semicolon-however|0|sound|SVC|S:The plan|V:sounded|C:perfect;
+semicolon-however|0|check|SVO|X:however,|S:nobody|V:had checked|O:the budget.
+semicolon-list|0|come|SV|S:The members|V:came|M:from Osaka, Japan; Seoul, Korea; and Taipei, Taiwan.
+colon|0|have|SVO|S:She|V:had|O:only one goal: to win the national championship.
+colon|1|be|SVC|S:The results|V:were|C:clear:
+colon|1|prefer|SVO|S:most students|V:preferred|O:short passages.
+dash-pair|0|live|SV|S:Bacteria — tiny organisms invisible to the naked eye —|V:live|M:almost everywhere.
+dash-single|0|study,pay|SV|S:Many students|V:study|M:late|M:at night|X:— and|V:pay|M:for it|M:the next day.
+paren|0|announce|SVO|S:The World Health Organization (WHO)|V:announced|O:a new guideline.
+quote|0|come|SV|S:The so-called “free” gift|V:came|M:with a monthly fee.
+self-qa|0|matter|SV|M:Why|V:does|S:sleep|V:matter?
+self-qa|0|repair|SVO|X:Because|S:the brain|V:repairs|O:itself|M:at night.
+brackets|0|say|SVO|O:“It [the new law] will change everything,”|S:she|V:said.
+dummy-it|0|be|SVC|S:It|V:is|C:important|S:to check your answers.
+dummy-it|1|show|SV|S:It|V:has been shown|S:that sleep improves memory.
+cleft|0|be|特殊|S:It|V:was|C:the teacher|X:that solved the problem.
+wh-clauses|0|reflect|SVO|S:How a person writes|V:reflects|O:what he himself is.
+conj-prep|0|wait|SV|S:We|V:waited|M:until the rain stopped.
+conj-prep|0|wait|SV|S:We|V:waited|M:until late at night.
+ellipsis-omit|0|meet|SVO|M:While (I was) walking home,|S:I|V:met|O:an old friend.
+inversion|0|understand|SVO|M:Only then|V:did|S:I|V:understand|O:the rule.
+subjunctive|0|read|SVO|M:If I had more time,|S:I|V:would read|O:the passage|M:twice.
+inanimate|0|bring|SVO|S:Ten minutes' drive|V:brought|O:us|M:to the lake.
