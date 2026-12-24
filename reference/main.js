@@ -6,7 +6,13 @@ const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s・＋+]/g,'')
 const verbKeys=new Map();
 const roles={S:'主語',V:'動詞',O:'目的語',C:'補語',M:'修飾語',X:'その他'};
 const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-const splitView=parts=>'<div class="parts">'+parts.map(p=>'<span class="r'+p[0]+'"><b>'+p[0]+' '+roles[p[0]]+'</b>'+escapeText(p.slice(2))+'</span>').join('')+'</div>';
+const posNames={名:'名詞',代:'代名詞',動:'動詞',助:'助動詞',形:'形容詞',副:'副詞',前:'前置詞',接:'接続詞',冠:'冠詞',to:'不定詞の to',関代:'関係代名詞',関副:'関係副詞',疑代:'疑問代名詞',疑副:'疑問副詞'};
+// 品詞（pos.js）は文全体で引き、語の順に配る
+const splitView=parts=>{
+  const tags=(window.POS?.[parts.map(p=>p.slice(2)).join(' ')]||'').split(' ');let k=0;
+  const words=s=>tags[0]?s.split(' ').map(w=>{const t=tags[k++];return '<i class="w">'+escapeText(w)+'<em title="'+posNames[t]+'">'+t+'</em></i>'}).join(' '):escapeText(s);
+  return '<div class="parts">'+parts.map(p=>'<span class="r'+p[0]+'"><b>'+p[0]+' '+roles[p[0]]+'</b>'+words(p.slice(2))+'</span>').join('')+'</div>';
+};
 const sentence=e=>e.parts.map(p=>p.slice(2)).join(' ');
 let all=[],hits=[],verbs=[],mode=0,choice='',matched=new Map();
 function breakdown(e){
@@ -22,6 +28,7 @@ function display(item){
     (item.source?'<a href="../'+item.source+'">'+(item.quiz?'この項目の問題を解く →':'攻略ノートで開く →')+'</a>':'')+
     (i+1<hits.length?'<a rel="next" href="#'+hits[i+1].id+'">次の項目 →</a>':'')+'</footer>';
   const examples=item.examples;
+  if(item.form)page.querySelector('.parts').outerHTML=splitView(examples[0].parts);
   markAll(page,item.id);
   const shortcuts=[...new Set(examples.map(e=>e.form))].map(f=>'<a href="#form-'+f+'">'+label(f)+'</a>');
   for(const v of new Set(examples.flatMap(e=>e.verbs)))shortcuts.push('<a href="#verb-'+encodeURIComponent(v)+'">'+v+'</a>');
@@ -136,8 +143,8 @@ menu.type='button';menu.textContent='☰ 目次・検索';
 const setMenu=open=>{document.body.classList.toggle('menu',open);menu.setAttribute('aria-expanded',open)};
 menu.onclick=()=>{setMenu(!document.body.classList.contains('menu'));if(document.body.classList.contains('menu'))query.focus()};
 setMenu(innerWidth>=1500);
-const extra=document.createElement('div');extra.style.display='contents';extra.append(menu,jaButton(),markButton());
-document.querySelector('.tools').append(jaButton(),markButton());
+const extra=document.createElement('div');extra.style.display='contents';extra.append(menu,jaButton(),markButton(),posButton());
+document.querySelector('.tools').append(jaButton(),markButton(),posButton());
 const book=makeBook(document.querySelector('#view'),page,extra);
 tree.addEventListener('click',e=>{if(e.target.hash&&innerWidth<1500)setMenu(false)});
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}

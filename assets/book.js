@@ -145,6 +145,7 @@ function viewToggle(cls, whenOn, whenOff) {
   return b;
 }
 function jaButton() { return viewToggle('hide-ja', '訳を出す', '訳を隠す'); }
+function posButton() { return viewToggle('hide-pos', '品詞を出す', '品詞を消す'); }
 function markButton() { return viewToggle('hide-marks', '記号を付ける', '記号を消す'); }
 // 隠した訳は、押したものだけ見える
 document.addEventListener('click', function (e) {

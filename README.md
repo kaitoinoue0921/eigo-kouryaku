@@ -9,6 +9,7 @@
 - `guide.html` 使い方（手書きHTML。ボタン名や機能を変えたら、ここも直す）
 - `basics.html` 文の基本（**自動生成**。元データは `tools/basics_items.py` と `tools/reference.psv`。総合文法書と共通）
 - `reference/` 総合文法書（**自動生成**。攻略ノートの辞書という位置づけ。独自の項目は置かず、必ず攻略ノート側に元の項目を作る）
+- `tools/pos.psv` 総合文法書の例文の品詞（`英文|語ごとの品詞`）。`build_pos.py` が `reference/pos.js` を作る。例文を足したらここにも足す（ないとビルドエラー）
 - `tools/examples_ja.psv` 総合文法書で、表や注意書きから取った例文の訳（`英文|訳`）。`structures.psv` に位置 `t` の例文を足したら、ここにも足す（ないとビルドエラー）
 - `symbols.html` 記号の役割（手書きHTML）
 - `grammar.html` 文法リファレンス（手書きHTML）

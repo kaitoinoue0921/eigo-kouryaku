@@ -619,6 +619,7 @@ if __name__ == "__main__":
     n, by, q = build_manifest()
     subprocess.run([sys.executable, str(ROOT / "tools" / "build_reference.py")], cwd=ROOT, check=True)
     subprocess.run([sys.executable, str(ROOT / "tools" / "build_marks.py")], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "build_pos.py")], cwd=ROOT, check=True)
     sdocs, ssize = build_search()
     print("構文ページ:", counts, "合計", total, tiers)
     print("不要リストに集計した構文の不要項目:", skip_rows)
