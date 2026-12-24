@@ -194,3 +194,16 @@ footer.site{border:0;font-size:13px}.book footer.site{display:none}
 .thr em{white-space:nowrap;font-size:13px}.bag{box-decoration-break:clone;-webkit-box-decoration-break:clone}
 @media(max-width:720px){header div{gap:0 14px;justify-content:flex-start}}
 .book #page>footer:has(.done){display:block;border:0;margin-top:6px;padding-top:0}
+/* 動詞別・文型別：使い方の種類 */
+.use{break-inside:avoid;margin:4px 0 14px}.use>b{display:inline-block;font-size:14px;color:#08665b;background:#e8f3ef;border-radius:6px;padding:1px 10px}
+/* 見開き1枚に収まらない長いページは、縦にスクロールする */
+.book.long #view{overflow-y:auto;overscroll-behavior:contain}
+.book.long article{height:auto;columns:1;max-width:820px;margin:0 auto}
+.book.long .ch-h,.book.long article>.throot+.thflow{break-before:auto}
+/* 時間の流れの図と、例文の横のイラスト（figures.js） */
+figure{margin:0}.time{margin:14px 0;border:1px solid #cfdcd6;border-radius:10px;padding:10px 14px;break-inside:avoid;background:#fff}
+.time svg{display:block;width:100%}.time text{font-family:system-ui,sans-serif;font-size:13px}.time .n{font-weight:700;font-size:14px;fill:#153a40}.time .d{fill:#395957;font-size:13px}.time .b{font-weight:700}
+.ill{float:right;width:132px;margin:0 0 4px 12px}.ill svg{display:block;width:100%}
+article>.ill{clear:right}article>.en,article>.analysis,.ex .analysis{overflow:visible}
+.fit1 .ill{width:116px}.fit2 .ill{width:100px}.fit1 .time{margin:8px 0;padding:6px 12px}
+.time text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}

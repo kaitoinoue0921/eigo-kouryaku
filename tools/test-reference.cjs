@@ -39,6 +39,7 @@ if(width>=900){ // 見開き：縦に伸びない・めくると項目の終わ�
 assert(await p.evaluate(()=>document.documentElement.scrollHeight<=innerHeight));
 await p.evaluate(()=>location.hash='howto');await p.waitForSelector('.layers');
 await p.evaluate(()=>{document.activeElement.blur()});
+assert.equal(await p.evaluate(()=>document.body.classList.contains('long')),false);
 const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight');await p.waitForTimeout(80)}
 assert.equal(new Set(seen).size,5,seen.join());
 // 少しのはみ出しで次の見開きを使わない
@@ -47,7 +48,14 @@ for(const h of ['howto','howto-2','howto-3','howto-4','howto-5']){await p.evalua
 await p.setViewportSize({width,height:812});
 await p.evaluate(()=>location.hash='cp-comparative');await p.waitForSelector('nav a[aria-current][href="#cp-comparative"]',{state:'attached'});
 await p.keyboard.press('ArrowLeft');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});
-const [n,m]=(await p.locator('.book-no').textContent()).match(/\d+/g);assert.equal(n,m);}
+const [n,m]=(await p.locator('.book-no').textContent()).match(/\d+/g);assert.equal(n,m);
+// 長いページは縦にスクロールし、最後まで見える。次の項目では見開きに戻る
+await p.evaluate(()=>location.hash='skip-list');await p.waitForFunction(()=>document.body.classList.contains('long'));
+await p.locator('#view').hover();await p.mouse.wheel(0,9000);await p.waitForTimeout(400);assert(await p.evaluate(()=>{const v=document.querySelector('#view');return v.scrollTop>200&&v.scrollTop+v.clientHeight>=v.scrollHeight-2}));
+await p.evaluate(()=>location.hash='cl-noun-that');await p.waitForTimeout(300);assert(!await p.evaluate(()=>document.body.classList.contains('long')));
+// 動詞別：同じ種類の例は1つだけ
+await p.evaluate(()=>location.hash='verb-be');await p.waitForTimeout(300);assert(await p.evaluate(()=>{const u=[...document.querySelectorAll('.use')];return u.length>=8&&u.every(x=>x.querySelectorAll('.parts').length===1)}));await p.evaluate(()=>location.hash='home');await p.waitForTimeout(200);}
+assert.deepEqual(await p.evaluate(()=>{const s=new Set(all.flatMap(x=>x.examples.map(sentence)));return Object.keys(ILLUST).filter(k=>!s.has(k)).concat(Object.keys(FIGURES).filter(k=>!all.some(x=>x.id===k)))}),[]);
 await p.evaluate(()=>location.hash='cp-as-as');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});assert.equal(await nav.count(),234);
 await menu();await click('使い方');await p.waitForSelector('.howto');await menu();
 await q.fill('make');assert.equal(await p.locator('.howto').count(),0);assert(await p.locator('nav').isVisible());
