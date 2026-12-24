@@ -15,6 +15,7 @@
 - `grammar.html` 文法リファレンス（手書きHTML）
 - `patterns.html` 構文ライブラリの入口（**自動生成**）
 - `p-order / p-modifier / p-clause / p-verbal / p-compare / p-negation / p-subjunctive / p-verbs .html` 構文8分野・130項目（**自動生成**。元データは `tools/content/*.py`）
+- `that.html` that の使い分け（手書きHTML。後ろの「穴」→前の語、の順で9つに分ける）
 - `before-reading.html` 長文の前に（手書きHTML）
 - `score-tips.html` 得点のコツ（手書きHTML）
 - `skip-list.html` ここまでは不要（手書き＋構文の不要項目を自動集計）

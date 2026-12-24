@@ -457,3 +457,41 @@ body.book{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction
 .mk-v{text-decoration:underline wavy var(--core) 1.5px;text-underline-offset:.22em}
 .hide-marks .mk{display:none}.hide-marks .mk-v{text-decoration:none}
 .book-bar::after{content:"";flex:1}
+/* that の使い分け（that.html） */
+.th{color:var(--must)}
+.thc{border-bottom:2px solid var(--ok);padding-bottom:1px}
+.hole{font:700 .68em/1 "Zen Kaku Gothic New",sans-serif;display:inline-block;padding:3px 7px;border:1.5px dashed var(--must);border-radius:4px;color:var(--must);background:var(--must-soft);vertical-align:.12em}
+.thn{font-size:1.35rem;font-weight:700;line-height:1;color:var(--must)}
+[data-tier=core] .thn{color:var(--core)}
+.item .thsee{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.92rem}
+.thsee span>b:first-child{font-size:.78rem;background:var(--ink);color:var(--bg);border-radius:4px;padding:1px 8px;margin-right:7px}
+.thflow{display:grid;gap:7px;margin:10px 0}
+.thq{background:var(--ink);color:var(--bg);border-radius:8px;padding:7px 12px;font-weight:700;line-height:1.5}
+.thq>b{display:inline-block;width:1.6em;height:1.6em;line-height:1.6em;border-radius:50%;background:var(--bg);color:var(--ink);text-align:center;font-size:.85rem;margin-right:8px}
+.thq small{display:block;font-weight:400;font-size:.8rem;opacity:.85;padding-left:2.4em}
+.thq:not(:first-child){margin-top:5px}
+.thr{display:grid;grid-template-columns:6.2em repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}
+.thr em{font-style:normal;font-size:.84rem;font-weight:700;align-self:center;text-align:right}
+.thr em::after{content:" →"}
+.thr a{border:1px solid var(--rule-strong);border-radius:8px;padding:5px 10px;color:var(--ink);text-decoration:none;line-height:1.45;background:var(--surface-2)}
+.thr a:hover{border-color:var(--must)}
+.thr a:only-of-type{grid-column:2/4}
+.thr a b{display:block;font-size:.95rem}.thr a span{font-size:.82rem;color:var(--ink-soft)}
+.thpair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0;break-inside:avoid}
+.thpair>div{background:var(--surface-2);border-radius:6px;padding:7px 11px;font:1rem/1.7 Georgia,serif}
+.thpair small{display:block;font:.82rem/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--ink-soft)}
+.item .thpair p{grid-column:1/3;margin:0;font-size:.92rem;font-weight:700}
+td .en{font-family:Georgia,"Times New Roman",serif}td .ja{font-size:.88rem;color:var(--ink-soft)}
+@media(max-width:520px){.thpair{grid-template-columns:1fr}.item .thpair p{grid-column:1}.thr{grid-template-columns:5em minmax(0,1fr)}.thr a,.thr a:only-of-type{grid-column:2}}
+.that-page .toc,.that-page h3[data-no]::before{display:none!important}
+.thr a.m{border:2px solid var(--must);background:var(--must-soft)}
+.thr a{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+.throot{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:8px 18px 12px;margin:12px 0}
+.throot p{margin:10px 0}.throot>p>b:first-child:not(.th){display:block;font-size:1.05rem}
+.throot .en{font:1.2rem/1.9 Georgia,serif;margin:4px 0 18px}
+.bag{border:2px solid var(--ok);border-radius:8px;padding:3px 10px}
+.src{border-bottom:2px dashed var(--must)}
+.hide-marks .thc{border:0}.hide-marks .hole{display:none}
+.book.that-page #th-flow,.book.that-page .quiz{break-before:column}
+.book .thflow{gap:5px}.book .thq{padding:5px 12px}.book .thq:not(:first-child){margin-top:3px}
+.book.that-page .quiz h2{margin-top:0}

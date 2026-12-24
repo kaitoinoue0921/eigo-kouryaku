@@ -106,3 +106,10 @@ ref-past|どちらが先に起きたか。<br><i>When I got home, my family had 
 ref-future|正しい形を選びなさい。<br><i>I don't know when she (comes / will come) back.</i>|will come|when 以下は know の目的語（名詞節）。「いつ〜か」なので未来は will で表す。
 ref-adverb|正しい形を選びなさい。<br><i>He speaks English (fluent / fluently).</i>|fluently|「話し方」を説明し、動詞 speaks にかかるので副詞。
 ref-prep|（　）に while か during を入れなさい。<br><i>I fell asleep (　) the movie.</i>|during|後ろが名詞 the movie なので前置詞。while の後ろには S＋V が来る。
+th-flow|that を見たら、最初にどこを見るか。次にどこを見るか。|最初に後ろ（文に穴があるか）、次に前|後ろで関係代名詞かどうかが決まり、前で残りが決まる。
+th-pointer|that は何の代わりか。<br><i>The tail of a fox is longer than that of a rabbit.</i>|the tail|that of 〜 は、前の「the ＋名詞」の代わり。訳：キツネのしっぽは、ウサギのしっぽより長い。
+th-relative|穴はどこにあるか。<br><i>The movie that I watched last night was boring.</i>|watched の後ろ（目的語）|the movie を戻すと I watched the movie last night. になる。訳：昨夜私が見た映画は退屈だった。
+th-noun|that 以下は、文の中で S・O・C のどれか。<br><i>The truth is that nobody helped her.</i>|C（補語）|be 動詞の後ろで、主語の中身を言う。訳：本当のところは、だれも彼女を助けなかったのだ。
+th-apposition|どちらが同格か。<br>① <i>the idea that she suggested</i>　② <i>the idea that the earth is round</i>|②|②は穴がなく、考え＝地球は丸い。①は suggested の目的語が穴なので関係代名詞。
+th-so|訳し分けなさい。<br>① <i>He ran so fast that I lost him.</i>　② <i>He ran so that he could catch the bus.</i>|① とても速く走ったので、私は彼を見失った　② バスに間に合うように走った|① so と that が離れていれば程度。② くっついて could があれば目的。
+th-pairs|どちらが強調構文か。<br>① <i>It is certain that she won.</i>　② <i>It was she that won.</i>|②|It was と that を消すと She won. に戻る。①は certain が余るので、It の中身を表す that。

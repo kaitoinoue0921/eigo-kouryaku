@@ -16,7 +16,7 @@ PATTERN_PAGES = [order, modifier, clause, verbal, compare, negation, subj, verbs
 TIER_LABEL = {"must": "必須", "core": "差がつく", "skip": "ここまで不要"}
 
 NAV = [("index.html", "トップ"), ("guide.html", "使い方"), ("toc.html", "目次"), ("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法"),
-       ("patterns.html", "構文"), ("before-reading.html", "長文の前に"),
+       ("patterns.html", "構文"), ("that.html", "that"), ("before-reading.html", "長文の前に"),
        ("score-tips.html", "得点のコツ"), ("skip-list.html", "不要リスト"), ("review.html", "復習"), ("progress.html", "記録"), ("reference/", "総合文法書")]
 
 HEAD = """<!doctype html>
@@ -269,7 +269,7 @@ def build_skip_section():
 def build_manifest():
     pages = [("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法")] + \
             [(m.PAGE["file"], m.PAGE["name"]) for m in PATTERN_PAGES] + \
-            [("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
+            [("that.html", "that の使い分け"), ("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
     items, info, ids = [], {}, set()
     for fname, label in pages:
         html = (ROOT / fname).read_text(encoding="utf-8")
@@ -325,7 +325,7 @@ def item_pages():
     """項目を持つページ（順序つき）: (ファイル名, 表示名)"""
     return [("basics.html", "文の基本"), ("symbols.html", "記号"), ("grammar.html", "文法")] + \
            [(m.PAGE["file"], m.PAGE["name"]) for m in PATTERN_PAGES] + \
-           [("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
+           [("that.html", "that の使い分け"), ("before-reading.html", "長文の前に"), ("score-tips.html", "得点のコツ")]
 
 
 ITEM_RE = re.compile(r'<article class="item" data-tier="(must|core|skip)" id="([^"]+)">(.*?)</article>', re.S)
