@@ -5,6 +5,7 @@
 
 ## 構成
 公開しているのは `reference/`（総合文法書）・`map.html`（構文マップ）・`privacy.html`。以前の攻略ノートの URL（`p-*.html` など）は、総合文法書の同じ項目への転送ページ。
+- `reference/figures.js` 時間の流れの図（`FIGURES`：項目 id）と例文のイラスト（`ILLUST`：英文）
 - `reference/index.html` `main.js`（項目・索引）`study.js`（問題・復習・理解した・トップ・NEWS）`howto.js`（使い方）`practice.js`（文型判別）`style.css`
 - `reference/curriculum.json` `quiz.json` `pos.js`、`assets/marks.js`、`map.html`、転送ページは**自動生成**
 - `assets/book.js` 見開き表示。`assets/that.css` that の章の図。`assets/map.js` `assets/style.css` は構文マップとプライバシーポリシー用

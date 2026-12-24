@@ -1,5 +1,6 @@
 /* 見開き表示（広い画面だけ）。中身を2段組で横に流し、2ページずつめくる。
    view: 見える枠 / pages: 中身。狭い画面では何もせず、ふつうの縦1列のまま。
+   見開き1枚に収まらない長いページは、めくらずに縦1列のスクロールにする（body.long）。
    pages の中に a[rel=prev] / a[rel=next] があれば、端まで来たときにそこへ進む。 */
 function makeBook(view, pages, extra) {
   var wide = window.matchMedia('screen and (min-width:900px) and (min-height:560px)');
@@ -11,6 +12,7 @@ function makeBook(view, pages, extra) {
   if (extra) bar.firstChild.appendChild(extra);
   var prevB = bar.querySelector('.book-prev'), nextB = bar.querySelector('.book-next'), no = bar.querySelector('.book-no');
   function on() { return body.classList.contains('book'); }
+  function long() { return body.classList.contains('long'); }
   function step() { return pages.clientWidth + GAP; }
   function link(rel) { return pages.querySelector('a[rel=' + rel + ']'); }
   function spreadOf(el) {
@@ -18,8 +20,8 @@ function makeBook(view, pages, extra) {
     return r ? Math.floor((r.left - pages.getBoundingClientRect().left + 4) / step()) : -1;
   }
   function paint() {
-    pages.style.transform = on() ? 'translateX(' + -cur * step() + 'px)' : '';
-    no.textContent = '見開き ' + (cur + 1) + ' / ' + total;
+    pages.style.transform = on() && !long() ? 'translateX(' + -cur * step() + 'px)' : '';
+    no.textContent = long() ? '↓ スクロール' : '見開き ' + (cur + 1) + ' / ' + total;
     prevB.disabled = cur === 0 && !link('prev');
     var last = cur >= total - 1 && link('next');
     nextB.textContent = last && last.dataset.label || '次へ →';
@@ -32,7 +34,7 @@ function makeBook(view, pages, extra) {
     for (var a = pages.querySelectorAll('h2,h3,p,li,tr,.parts'), k = 0; k < a.length; k++) if (spreadOf(a[k]) >= cur) { anchor = a[k]; break; }
     paint();
   }
-  function measure() { if (on()) total = Math.max(1, Math.ceil((pages.scrollWidth + GAP - 8) / step())); }
+  function measure() { if (long()) { total = 1; cur = 0; } else if (on()) total = Math.max(1, Math.ceil((pages.scrollWidth + GAP - 8) / step())); }
   // 残りが少しだけ次の見開きにはみ出すときは、行間と余白（次に文字の大きさ）を少し詰めて、見開きを1つ減らす。
   // 詰めても減らないときは、元のゆったりした組み方に戻す
   function columns() { return Math.round((pages.scrollWidth + GAP) / ((pages.clientWidth + GAP) / 2)); }
@@ -45,12 +47,20 @@ function makeBook(view, pages, extra) {
     });
   }
   function fit() {
+    var was = long(), top = view.scrollTop;
+    squeeze();
+    if (on() && !view.classList.contains('fit1') && columns() > 2) body.classList.add('long');
+    if (was && long()) view.scrollTop = top;
+  }
+  function squeeze() {
     view.classList.remove('fit1', 'fit2');
+    body.classList.remove('long');
     if (!on()) return;
     var c = columns();
     if (c < 3) return;
     var want = Math.ceil(c / 2) - 1;
-    for (var k = 1; k <= (c > 4 ? 1 : 2); k++) { // 長いページでは文字は小さくしない
+    if (want > 1) return; // 長いページは詰めずにスクロールにする
+    for (var k = 1; k <= 2; k++) {
       view.classList.add('fit' + k);
       if (Math.ceil(columns() / 2) <= want && !cut()) return;
     }
@@ -67,6 +77,7 @@ function makeBook(view, pages, extra) {
   }
   function show(el) {
     if (!on()) return;
+    if (long()) return el.scrollIntoView({ block: 'nearest' });
     measure();
     var i = spreadOf(el);
     if (i >= 0) go(i);
@@ -84,7 +95,12 @@ function makeBook(view, pages, extra) {
   new MutationObserver(function (list) {
     if (!on()) return;
     if (list.some(function (m) { return m.type === 'childList' && m.target === pages; })) {
-      fit(); measure(); go(toEnd ? total - 1 : 0); toEnd = false;
+      fit(); view.scrollTop = 0; measure(); go(toEnd ? total - 1 : 0); toEnd = false;
+    } else if (list.some(function (m) { return m.attributeName === 'open'; })) {
+      // 答えを開いて収まらなくなったら、詰めるかスクロールにして、開いたところを見せる
+      var opened = list.filter(function (m) { return m.attributeName === 'open' && m.target.open; })[0];
+      fit(); update();
+      if (opened) show(opened.target);
     } else later();
   }).observe(pages, { childList: true, subtree: true, attributes: true, attributeFilter: ['open', 'hidden', 'class'] });
   new MutationObserver(function () { fit(); later(); }).observe(body, { attributes: true, attributeFilter: ['data-mode', 'data-hide-done'] });
@@ -99,12 +115,12 @@ function makeBook(view, pages, extra) {
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || body.classList.contains('search-open')) return;
     if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) && e.target.type !== 'checkbox') return;
     var d = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key];
-    if (d && on()) { e.preventDefault(); turn(d); }
+    if (d && on() && !(long() && /^Page/.test(e.key))) { e.preventDefault(); turn(d); }
   });
   // ホイール・トラックパッド：ひと続きの操作で1回だけめくる
   var quiet = 0, busy = false;
   view.addEventListener('wheel', function (e) {
-    if (!on() || e.ctrlKey) return;
+    if (!on() || long() || e.ctrlKey) return;
     var side = Math.abs(e.deltaX) > Math.abs(e.deltaY);
     for (var n = e.target; side && n && n !== pages; n = n.parentElement) if (n.scrollWidth > n.clientWidth + 1 && getComputedStyle(n).overflowX !== 'visible') return;
     e.preventDefault();

@@ -85,7 +85,10 @@ for x in items:
         if e['pos']=='t':
             assert ja.get(en),('訳がない例文。tools/examples_ja.psv に足す',x['id'],en)
             e['ja']=ja[en];used.add(en)
-        else:e['ja']=text(boxes[int(e['pos'])])
+        else:
+            # 「A ／ B」のように2文が並ぶ例は、訳も1文ずつに分ける
+            same=[y for y in x['examples'] if y['pos']==e['pos']];part=re.split(r'\s*／\s*',text(boxes[int(e['pos'])]))
+            e['ja']=part[same.index(e)] if len(part)==len(same) else text(boxes[int(e['pos'])])
 assert used==set(ja),('使われていない訳',set(ja)-used)
 Path('reference/curriculum.json').write_text(json.dumps(items,ensure_ascii=False,indent=1)+'\n')
 # 問題。キーは記録（localStorage）に使うので変えない。to は読み直す項目
