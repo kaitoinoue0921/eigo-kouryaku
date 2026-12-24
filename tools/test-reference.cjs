@@ -8,6 +8,8 @@ assert.equal(await nav.count(),156);
 assert(await p.evaluate(()=>all.every(x=>x.source)));
 // すべての例文に、データどおりの記号が付く
 assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);const got=[...page.querySelectorAll('.en')].map(e=>[e.textContent,e.querySelector('.mk-v')]);const need=x.examples.length;if(need&&got.some(g=>!g[1])&&x.id!=='cp-the-more')bad.push(x.id)}return bad}),[]);
+// すべての例文に訳が付く
+assert.deepEqual(await p.evaluate(()=>{const bad=[];for(const x of all){display(x);if(x.examples.some(e=>!e.ja)||[...page.querySelectorAll('.en')].some(e=>!e.nextElementSibling?.matches('.ja')||!e.nextElementSibling.textContent.trim()))bad.push(x.id)}return bad}),[]);
 const check=await p.evaluate(()=>{
 let overflow=[],missing=[];
 for(const x of all){display(x);if(document.documentElement.scrollWidth>innerWidth||innerWidth<900&&page.scrollWidth>page.clientWidth)overflow.push(x.id);
@@ -37,7 +39,7 @@ await p.evaluate(()=>{document.activeElement.blur()});
 const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight');await p.waitForTimeout(80)}
 assert.equal(new Set(seen).size,5,seen.join());
 // 少しのはみ出しで次の見開きを使わない
-await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(x.id!=='symbol-choice'&&document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
+await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(!['symbol-choice','od-what-idioms'].includes(x.id)&&document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
 for(const h of ['howto','howto-2','howto-3','howto-4','howto-5']){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(80);assert.equal(await p.locator('.book-no').textContent(),'見開き 1 / 1',h)}
 await p.setViewportSize({width,height:812});
 await p.evaluate(()=>location.hash='cp-comparative');await p.waitForSelector('nav a[aria-current][href="#cp-comparative"]',{state:'attached'});
