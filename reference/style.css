@@ -207,3 +207,9 @@ figure{margin:0}.time{margin:14px 0;border:1px solid #cfdcd6;border-radius:10px;
 article>.ill{clear:right}article>.en,article>.analysis,.ex .analysis{overflow:visible}
 .fit1 .ill{width:116px}.fit2 .ill{width:100px}.fit1 .time{margin:8px 0;padding:6px 12px}
 .time text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+/* 使い方 */
+.g-btn{display:inline-block;border:1px solid #739a91;border-radius:99px;padding:0 10px;font-size:13px;font-weight:700;line-height:1.7;margin:1px 3px;background:#fff;white-space:nowrap}
+.steps .tier{margin:0 4px}
+.g-flow{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.g-flow li{background:#edf6f3;border-radius:8px;padding:8px 10px;break-inside:avoid}.g-flow b{display:block;font-size:14px;color:#08665b}.g-flow span{font-size:13px;line-height:1.5;display:block}
+@media(max-width:520px){.g-flow{grid-template-columns:1fr 1fr}}
+.howto .steps{break-inside:avoid}.book .howto h3{margin-top:22px}

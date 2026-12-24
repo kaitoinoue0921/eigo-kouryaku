@@ -31,20 +31,20 @@ await click('文型の見分け方');await p.waitForSelector('#step');for(const 
 await click('判別演習 10問');await p.waitForSelector('#answers');
 for(let n of [1,3,0,4,2,4,0,1,3,2]){await p.locator('#answers button').nth(n).click();await p.waitForSelector('section .parts');if((await p.locator('section button').textContent())==='次の問題')await click('次の問題')}
 assert((await p.locator('section').textContent()).includes('10 / 10'));await click('もう一度');
-await click('使い方');await p.waitForSelector('.howto .layers');assert.equal(await p.locator('.layers li').count(),16);await menu();await click('2. 1項目の見方');await p.waitForSelector('.howto .notes li');
+await p.evaluate(()=>location.hash='howto-3');await p.waitForSelector('.howto .layers');assert.equal(await p.locator('.layers li').count(),16);await menu();await click('4. 1項目の見方');await p.waitForSelector('.howto .notes li');
 assert.equal(await p.locator('.paper .pin').count(),9);
 assert.equal(await p.evaluate(()=>howtoLayers.flatMap(l=>l[2]).sort().join()),await p.evaluate(()=>[...new Set(all.map(x=>x.chapter))].sort().join()));
 assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 if(width>=900){ // 見開き：縦に伸びない・めくると項目の終わりから次の項目へ進み、戻ると前の項目の最後に出る
 assert(await p.evaluate(()=>document.documentElement.scrollHeight<=innerHeight));
-await p.evaluate(()=>location.hash='howto');await p.waitForSelector('.layers');
+await p.evaluate(()=>location.hash='howto');await p.waitForSelector('.g-flow');
 await p.evaluate(()=>{document.activeElement.blur()});
 assert.equal(await p.evaluate(()=>document.body.classList.contains('long')),false);
 const seen=[];for(let i=0;i<20;i++){seen.push(await p.locator('#page h2').first().textContent());if(await p.locator('.book-next').isDisabled())break;await p.keyboard.press('ArrowRight');await p.waitForTimeout(80)}
-assert.equal(new Set(seen).size,5,seen.join());
+assert.equal(new Set(seen).size,7,seen.join());
 // 少しのはみ出しで次の見開きを使わない
 await p.setViewportSize({width:1163,height:1041});const spill=await p.evaluate(async()=>{const r=[];for(const x of all){display(x);await new Promise(f=>setTimeout(f));if(!['symbol-choice','od-what-idioms','pattern-3','skip-list'].includes(x.id)&&document.querySelector('.book-no').textContent!=='見開き 1 / 1')r.push(x.id)}return r});assert.deepEqual(spill,[]);
-for(const h of ['howto','howto-2','howto-3','howto-4','howto-5']){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(80);assert.equal(await p.locator('.book-no').textContent(),'見開き 1 / 1',h)}
+for(const h of ['howto','howto-2','howto-3','howto-4','howto-5','howto-6','howto-7']){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(80);assert.equal(await p.locator('.book-no').textContent(),'見開き 1 / 1',h)}
 await p.setViewportSize({width,height:812});
 await p.evaluate(()=>location.hash='cp-comparative');await p.waitForSelector('nav a[aria-current][href="#cp-comparative"]',{state:'attached'});
 await p.keyboard.press('ArrowLeft');await p.waitForSelector('nav a[aria-current][href="#cp-as-as"]',{state:'attached'});
