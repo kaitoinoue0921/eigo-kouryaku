@@ -39,6 +39,19 @@ for item in items:
     for j,en in enumerate(originals):
         annotated=''.join(p[2:] for e in item['examples'] if e['pos']==str(j) for p in e['parts'])
         assert compact(en)==compact(annotated),(item['id'],en,annotated)
+# 例文の訳：英文と訳が組で載る例（.ex）は本文の訳、それ以外は examples_ja.psv。訳のない例文があればここで止まる。
+ja_rows=[l.split('|') for l in Path('tools/examples_ja.psv').read_text().splitlines()]
+ja=dict(ja_rows);assert len(ja)==len(ja_rows),'examples_ja.psv に重複'
+used=set()
+for item in items:
+    boxes=re.findall('<p class="ja">(.*?)</p>',item['body'],re.S)
+    for e in item['examples']:
+        en=' '.join(p[2:] for p in e['parts'])
+        if e['pos']=='t':
+            assert ja.get(en),('訳がない例文。tools/examples_ja.psv に足す',item['id'],en)
+            e['ja']=ja[en];used.add(en)
+        else:e['ja']=re.sub('<[^>]+>','',boxes[int(e['pos'])])
+assert used==set(ja),('使われていない訳',set(ja)-used)
 quiz_ids={l.split('|')[0] for l in Path('tools/item_quiz.psv').read_text().splitlines()}
 for item in items:
     assert item['source'],item['id']

@@ -131,3 +131,12 @@ td .parts{min-width:165px}
 .hide-marks .mk{display:none}.hide-marks .mk-v{text-decoration:none}
 .book-bar::after{content:"";flex:1}
 .howto :is(th,td):first-child{white-space:nowrap}
+/* 分解する例文の訳 */
+article>.en{margin-bottom:0}
+article>.ja{margin:2px 0 0;font-size:15px;color:#46605f}
+details .ja{margin:2px 0 4px;font-size:15px;color:#46605f}
+.fit1 article>.ja{margin-block:0}
+.fit1 article>.ja{line-height:1.4}.fit2 article>.ja{font-size:14px;line-height:1.3}
+.fit2 article>.en{margin-top:4px}.fit2 .analysis{margin-top:3px;line-height:1.35}
+.fit2 article>.en~.analysis .parts{margin:3px 0}.fit2 article>.en~.analysis .parts span{padding:2px 9px}
+.book article>.en,.book article>.ja{break-after:avoid}.book article>.analysis{break-inside:avoid}

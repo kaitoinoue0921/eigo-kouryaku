@@ -31,7 +31,7 @@ function display(item){
     if(group.length)box.insertAdjacentHTML('beforeend',group.map(breakdown).join(''));
   });
   const extra=examples.filter(e=>e.pos==='t').map((e,i)=>({...e,spec:MARKS_T[item.id]?.[i]})).slice(item.form?1:0);
-  if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(e=>'<p class="en">'+escapeText(sentence(e))+'</p>'+breakdown(e)).join(''));
+  if(extra.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<h3>例文を分解する</h3>'+extra.map(e=>'<p class="en">'+escapeText(sentence(e))+'</p><p class="ja">'+escapeText(e.ja)+'</p>'+breakdown(e)).join(''));
   if(extra.length)[...page.querySelectorAll('.en')].slice(-extra.length).forEach((el,i)=>markSentence(el,extra[i].spec));
   if(examples.length)page.querySelector('footer').insertAdjacentHTML('beforebegin','<p class="caption">主節を基準に、助動詞を含む動詞句を V と表示。形式主語・目的語とその内容には同じ記号を使います。X は接続語や省略表現などです。</p>');
   tree.querySelectorAll('a').forEach(a=>{
@@ -62,7 +62,7 @@ function overview(){
   const entries=[...groups];
   if(mode===2)entries.sort(([a],[b])=>a.localeCompare(b,'ja'));
   page.insertAdjacentHTML('beforeend','<p class="caption">収録例の主節での使い方です。下の項目名から文法解説に進めます。</p>'+
-    entries.map(([k,rows])=>'<details '+(entries.length<=6||!!query.value?'open':'')+'><summary>'+k+'　'+rows.length+'例</summary>'+rows.map(({x,e})=>splitView(e.parts)+'<a href="#'+x.id+'">'+x.title+' →</a>').join('')+'</details>').join(''));
+    entries.map(([k,rows])=>'<details '+(entries.length<=6||!!query.value?'open':'')+'><summary>'+k+'　'+rows.length+'例</summary>'+rows.map(({x,e})=>splitView(e.parts)+'<p class="ja">'+escapeText(e.ja)+'</p><a href="#'+x.id+'">'+x.title+' →</a>').join('')+'</details>').join(''));
 }
 function filter(selected){
   const full=norm(query.value);
@@ -141,7 +141,7 @@ document.querySelector('.tools').append(jaButton(),markButton());
 const book=makeBook(document.querySelector('#view'),page,extra);
 tree.addEventListener('click',e=>{if(e.target.hash&&innerWidth<1500)setMenu(false)});
 function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
-fetch('curriculum.json?v=6').then(r=>r.json()).then(data=>{
+fetch('curriculum.json?v=7').then(r=>r.json()).then(data=>{
   all=data.map(x=>{
     let el=document.createElement('div');el.innerHTML=x.body;
     return {...x,text:norm([x.chapter,x.group,x.title,x.alias,el.textContent,x.id,...x.examples.map(sentence)].join(' ')),table:!!el.querySelector('table'),warn:!!el.querySelector('.warn')}
