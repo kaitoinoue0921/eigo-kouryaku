@@ -65,4 +65,6 @@
   }
   initMindmap();
   paint();
+  window.addEventListener('storage', paint);
+  try { if (localStorage.getItem('marks-sync:v1')) { var s = document.createElement('script'); s.src = '/assets/marks.js'; document.head.appendChild(s); } } catch (e) {}
 })();

@@ -1,4 +1,5 @@
-// 問題・復習・「理解した」・トップ。記録はこの端末の localStorage だけに置く。
+// 問題・復習・「理解した」・トップ。記録はこの端末の localStorage に置く。
+// 合言葉を設定した端末だけ、/assets/marks.js（kaitoinoue0921.github.io）が印を預けて、ほかの端末とそろえる（/juken/sync/）。
 // キーは以前の攻略ノートと同じ（eiko:done:… / eiko:rev / eiko:quiz / eiko:days）なので、記録はそのまま続く。
 //   eiko:rev = { 問題: { s:段階, d:次に出す日, r:1できた|0できなかった|null未回答 } }
 let QUIZ={};
@@ -31,6 +32,7 @@ function quizEl(key,fresh){
     d.classList.toggle('was-ok',e?.r===1);d.classList.toggle('was-ng',e?.r===0);
   };
   ok.onclick=()=>paint(grade(key,true));ng.onclick=()=>paint(grade(key,false));
+  d.repaint=()=>{if(!fresh)paint(jget('eiko:rev',{})[key])};
   paint(fresh?null:jget('eiko:rev',{})[key]);
   return d;
 }
@@ -42,7 +44,7 @@ function mountStudy(item){
   if(!item.done)return;
   const l=document.createElement('label');l.className='done';
   l.innerHTML='<input type="checkbox"> 理解した';
-  const c=l.firstChild;c.checked=isDone(item);
+  const c=l.firstChild;c.checked=isDone(item);l.repaint=()=>{c.checked=isDone(item)};
   c.onchange=()=>{
     store.set('eiko:done:'+item.done,c.checked?'1':'0');
     if(c.checked){studied();const rev=jget('eiko:rev',{});if(QUIZ[item.id]&&!rev[item.id]){rev[item.id]={s:0,d:day(3),r:null};jset('eiko:rev',rev);paintDue()}}
@@ -67,7 +69,7 @@ function review(){
     '今日の復習はありません。'+(L.next?'次は'+jpDate(L.next)+'です。':'各項目の問題を解くか、「理解した」にチェックすると、ここに出てきます。'))+'</p><div id="r-due"></div>'+
     (L.ng.length?'<h3>前回できなかった問題</h3><p class="caption">'+L.ng.length+'問。予定日より先に、解き直してもよい。</p><div id="r-ng"></div>':'')+
     '<h3>記録</h3><p>理解した項目：<b>'+done+'</b>（必須 '+must.filter(isDone).length+' / '+must.length+'）　できた問題：<b>'+Object.keys(jget('eiko:quiz',{})).filter(k=>QUIZ[k]).length+' / '+Object.keys(QUIZ).length+'</b></p>'+
-    '<p class="caption">記録は、このブラウザの中だけに残る。別の端末で続けるときは、書き出したファイルをその端末で読み込む。</p>'+
+    '<p class="caption">記録は、このブラウザの中に残る。<a href="/juken/sync/">合言葉でつないだとき</a>だけ、印を預けてほかの端末とそろえる。ファイルに書き出して、別の端末で読み込むこともできる。</p>'+
     '<p><button type="button" id="r-out">記録を書き出す</button><label class="file">記録を読み込む<input type="file" id="r-in" accept="application/json,.json"></label> <span id="r-msg" role="status"></span></p>';
   L.due.forEach(k=>page.querySelector('#r-due').append(quizEl(k,true)));
   L.ng.forEach(k=>page.querySelector('#r-ng').append(quizEl(k,true)));
@@ -100,6 +102,7 @@ function importData(o){
 }
 // 新しい情報（NEWS）は、新しいものを上に足す
 const NEWS=[
+  ['12/30','「理解した」と問題の記録を、<a href="/juken/sync/">合言葉</a>でほかの端末とそろえられるようにしました。'],
   ['12/24','<a href="#howto">使い方</a>に「はじめの手順」「目的から選ぶ」「困ったとき」を戻しました。'],
   ['12/24','<a href="#present-perfect">現在完了</a>などの時制に、時間の流れの図を付けました。基本の例文にはイラストも付けています。長いページは縦にスクロールできます。'],
   ['12/24','「動詞別」「文型別」は、使い方の種類ごとに代表の例だけを載せる形にしました。'],
@@ -121,3 +124,13 @@ function home(){
     '<h3 class="ch-h">章から選ぶ</h3><ul class="chapters">'+chapters.map(c=>{const l=all.filter(x=>x.chapter===c),m=l.filter(x=>x.tier==='must');
       return '<li><a href="#'+l[0].id+'">'+c+'</a><span>'+(m.length?'必須 '+m.filter(isDone).length+' / '+m.length:l.length+'章分')+'</span></li>'}).join('')+'</ul><footer><a rel="next" href="#'+all[0].id+'">最初の項目 →</a></footer>';
 }
+// ほかのタブや、合言葉でそろえたほかの端末から届いた記録を、いまの画面に映す（開いている問題は閉じない）
+window.addEventListener('storage',()=>{
+  if(!all.length)return;
+  paintDue();
+  document.querySelectorAll('#page .iq,#page .done').forEach(e=>e.repaint?.());
+  tree.querySelectorAll('a[href^="#"]').forEach(a=>{const x=all.find(y=>'#'+y.id===a.getAttribute('href'));if(x)a.classList.toggle('done',isDone(x))});
+  const h=location.hash;
+  if(!h||h==='#home')home();else if(h==='#review'&&!document.querySelector('#page .iq[open]'))review();
+});
+try{if(localStorage.getItem('marks-sync:v1')){const s=document.createElement('script');s.src='/assets/marks.js';document.head.append(s)}}catch{}
