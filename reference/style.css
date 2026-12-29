@@ -250,3 +250,4 @@ th{color:var(--k-sub);font-weight:500}
 article .grade .g-ok[aria-pressed=true]{background:none;border-color:var(--k-ok);color:var(--k-ok);outline-color:var(--k-ok)}article .grade .g-ng[aria-pressed=true]{background:none;border-color:var(--k-ng);color:var(--k-ng);outline-color:var(--k-ng)}
 .hide-ja .ja:not(.seen){background:var(--k-line2)}.mk-p{color:var(--k-ok)}
 :root[data-theme=dark] .parts [class^=r]{color:#121212}:root[data-theme=dark] .parts [class^=r] b{color:#4a4a4a}
+header .look-th{border:0;padding:4px 0;font-size:14px;text-decoration:underline;text-underline-offset:4px}
